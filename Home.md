@@ -1,4 +1,4 @@
-Willkommen zum openHCAN wiki!
+Willkommen zum openHCAN [wiki](http://wiki.openhcan.org)
 
 # Neuigkeiten:
 
