@@ -1,0 +1,56 @@
+# Funktion des Hostinterfaces per CAN-Controller des Bananapi 
+
+Das Hostinterface verbindet das LAN mit dem HCAN Bus. Es leitet HCAN
+Frames transparent in beiden Richtungen weiter - es besitzt keine eigene HCAN
+Adresse.
+
+Der Bananapi bietet sich als Hostinterface an, da seine "Cortex-A7 A20" CPU einen CAN-Controller integriert hat. 
+Somit wird zum Anschluss an den CAN-Bus lediglich ein CAN-Bus-Transceiver (hier: SN65HVD230D) benötigt, welcher an CON3 angeschlossen wird. 
+
+{{:pin_def_gpio.jpg|}}
+
+#   CON3 GPIO Header
+
+ | wiringPi | GPIO | Funktion        | Pin    | Pin    | Funktion         | GPIO     | wiringPi | 
+ | -------- | ---- | --------        | ---    | ---    | --------         | ----     | -------- | 
+ |          |      | VCC-3V3         | 1      | 2      | VCC-5V           |         
+ | 8        | PB21 | TWI2-SDA        | 3      | 4      | VCC-5V           |         
+ | 9        | PB20 | TWI2-SCK        | 5      | 6      | GND              |         
+ | 7        | PI3  | GPCLK           | 7      | 8      | UART3-TX         | PH0      | 15       | 
+ |          |      | GND             | 9      | 10     | UART3-RX         | PH1      | 15       | 
+ | 0        | PI19 | IO-0(UART2-RX)  | 11     | 12     | IO-1             | PH2      | 1        | 
+ | 2        | PI18 | IO-2(UART2-TX)  | 13     | **14** | **	GND **        |          |          | 
+ | 3        | PI17 | IO-3(UART2-CTS) | 15     | **16** | **IO-4(CAN_TX)** | **PH20** | **4**    | 
+ |          |      | **VCC-3V3**     | **17** | **18** | **IO-5(CAN_RX)** | **PH21** | **5**    | 
+ | 12       | PI12 | SPI0_MOSI       | 19     | 20     | GND              |          |          | 
+ | 13       | PI13 | SPI0-MISO       | 21     | 22     | IO-6(UART2_RTS)  | PI16     | 6        | 
+ | 14       | PI11 | SPI0_CLK        | 23     | 24     | SPI0_CS0         | PI10     | 10       | 
+ |          |      | GND             | 25     | 26     | SPI0_CS1         | PI14     | 11       | 
+
+# Verbindung zum CAN-Transceiver
+
+ | SN65HVD230D               | Bananapi-CON3-Pin | 
+ | -----------               | ----------------- | 
+ | Pin 1 - CAN_TX            | 16                | 
+ | Pin 2 - GND               | 14                | 
+ | Pin 3 - 3.3V              | 17                | 
+ | Pin 4 - CAN_RX            | 18                | 
+ | Pin 5 - Vref: offen       | -                 | 
+ | Pin 6 - CANL              | -                 | 
+ | Pin 7 - CANH              | -                 | 
+ | Pin 8 - Rs: 10 k zu Pin 2 | -                 | 
+
+CAN-Transceiver Breakout-Board, z. B.: 
+"SN65HVD230 CAN bus transceiver communication module For Arduino". Oder selbst löten :-)
+
+# Betriebssystem: Bananian 15.04
+
+In Bananian 15.04 fehlt aktuell das can4linux-Kernelmodul, welches den CAN-Controller des Bananapi unterstützt. Daher muss ein Kernel mit can4linux nach dieser [Anleitung](Anleitung) erstellt werden.
+
+Auf dem Bananapi werden noch die benötigten hcan-Dienste [installiert](installationDesHcan4linuxd). Fertig. Der Dienst [hcan4linuxd](hcan4linuxd) ist der hcanhid-Ersatz.
+
+# Anhang
+
+[Wenn der CAN-Transceiver falsch angeschlossen ist...](fehlerCanTransceiver)
+
+[Bananapi-HW-Details](bananapiDetails)
