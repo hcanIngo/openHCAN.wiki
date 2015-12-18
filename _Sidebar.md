@@ -48,3 +48,5 @@
       * [EDS - EEPROM Data System](eds)
     * [Patches](patch/index)
     * [HCAN Protokoll](hcan-protocol)
+
+*  [HCAN Mailingliste](http://groups.google.com/group/hcan_list?hl=de)
