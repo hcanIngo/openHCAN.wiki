@@ -2,7 +2,7 @@
 
 ![logo](https://cloud.githubusercontent.com/assets/4243148/11906546/aa26f62e-a5cd-11e5-9f51-9ae772fecefe.jpg)
 
-Das HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
+Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 
 *  [Einfuehrung](einfuehrung)
@@ -42,8 +42,6 @@ Das HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
       * [hcanhid](hcanhid) oder [hcan4linuxd](hcan4linuxd)
       * [hcanaddressd](hcanaddressd)
       * [telican](telican)
-      * [telicanAnyremoteWebinterface](telicanAnyremoteWebinterface)
-      * [telicanPerlCgiWebinterface](telicanPerlCgiWebinterface)
       * [hcanweb](hcanweb){{:qr-code-hcanweb.png?50|}}
       * [hcanswd](hcanswd)
       * [hcandq](hcandq)
@@ -59,5 +57,3 @@ Das HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
     * [HCAN Protokoll](hcan-protocol)
 
 *  [HCAN Mailingliste](http://groups.google.com/group/hcan_list?hl=de)
-
-*  [openHCAN Webseite (mit Downloadbereich)](http://openhcan.org)
