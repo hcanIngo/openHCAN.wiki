@@ -1,4 +1,4 @@
-Willkommen zum [openHCAN Wiki](https://github.com/hcanIngo/openHCAN/wiki/Start)
+Willkommen zum [openHCAN Wiki](https://github.com/hcanIngo/openHCAN/wiki/Inhalt)
 
 ehemals: http://wiki.openhcan.org
 
