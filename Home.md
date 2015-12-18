@@ -1,6 +1,6 @@
-Willkommen zum [openHCAN Wiki](http://wiki.openhcan.org)
+Willkommen zum [openHCAN Wiki](https://github.com/hcanIngo/openHCAN/wiki/Start)
 
-[Willkommen zum openHCAN Wiki](https://github.com/hcanIngo/openHCAN/wiki/Start)
+ehemals: http://wiki.openhcan.org
 
 # Neuigkeiten:
 
