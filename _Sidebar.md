@@ -1,6 +1,6 @@
-[Einfuehrung](einfuehrung)
+*  [Einfuehrung](einfuehrung)
 
-[Neues in HCAN 2.0](neu20){{hcan20.jpg}}
+*  [Neues in HCAN 2.0](neu20){{hcan20.jpg}}
 
 *  [Ziele, Anforderungen und Features](features)
 
