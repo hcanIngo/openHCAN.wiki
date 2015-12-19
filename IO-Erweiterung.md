@@ -48,14 +48,14 @@ Pinbelegung/Index-Belegung (Port-Index 16 ... 79). Die MCP23017-IC's liegen unte
       +-----------------------------------------------------------------------------------------------------+
     | --- Adr 7, Port A --- |  | --- Adr 6, Port A --- |  | --- Adr 5, Port A --- |  | --- Adr 4, Port A --- | 
     | --------------------- |  | --------------------- |  | --------------------- |  | --------------------- | 
-            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-   
-            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	    ->`A-IC3-B`<-		  ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	    ->`A-IC3-B`<-		  ->`A-IC2-B`<-		    ->`A-IC1-B<-   
+            ->A-IC4-B`<-	    ->`A-IC3-B`<-		  ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	    ->`A-IC3-B`<-		  ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	    ->`A-IC3-B`<-		  ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	    ->`A-IC3-B`<-		  ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	    ->`A-IC3-B`<-		  ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	    ->`A-IC3-B`<-		  ->`A-IC2-B`<-		    ->`A-IC1-B<-
 
 
 Sollte ein MCP23017-IC mit der Initialisierung beim Systemstart des C1612-Controllers als nicht erreichbar gemeldet werden, so kann mit der obigen Adressbelegung das ggf. defekte IC gezielt ausgetauscht werden.
