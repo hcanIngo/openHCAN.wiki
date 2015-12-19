@@ -33,9 +33,6 @@ wie ein Stratum-1 Server, aber wichtig ist, dass alle Module die gleiche
 Zeit-Referenz haben.  Sobald er wieder Botschaften mit hoeherem Rang empfaengt,
 geht er wieder in der passiven Zustand ueber.
 
-{{hcan20.jpg}}Es ist geplant, ein DCF77-Empfaengermodul an den Controller-1612
-anzuschliessen.
-
 Ein Beispiel fuer eine timeservice Konfiguration: Nach 80 Sekunden
 uebernimmt das Device, d.h. wird aktiv. Dann sendet es im 60-Sekunden Interval.
 
