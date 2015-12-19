@@ -17,9 +17,9 @@ Mit der hier vorgestellten Lösung wird die HCAN-Homeautomation um ein Webinterf
 
 ### Download
 
-*  hcanweb.apk für ein Anroid-Smartphone {{::hcanweb-1.1b.apk.zip|}} oder \\
+*  hcanweb.apk für ein Anroid-Smartphone [hcanweb-1.1b.apk.zip](https://github.com/hcanIngo/openHCAN/files/67561/hcanweb-1.1b.apk.zip) oder \\
 
-*  app.zip um für z.B. einen HTML5 fähigen Internetbrowser {{::app_1.1b.zip|}} und \\
+*  app.zip um für z.B. einen HTML5 fähigen Internetbrowser [app_1.1b.zip](https://github.com/hcanIngo/openHCAN/files/67559/app_1.1b.zip) und \\
 
 *  C1612-Server-Firmware [c1612server_atmega466.hex.zip](https://github.com/hcanIngo/openHCAN/files/67560/c1612server_atmega466.hex.zip)
 
