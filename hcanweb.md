@@ -78,7 +78,7 @@ Wenn man mit dem Slider eine neue Position für einen Rolladen auswählt, spring
 
 ### Entwicklung
 
-Zur Weiterentwicklung von hcanweb werden [hier](hier) Hinweise zur Verwendung der Projektstruktur gegeben.
+Zur Weiterentwicklung von hcanweb werden [hier](https://github.com/hcanIngo/openHCAN/wiki/hcanweb-Entwicklung) Hinweise zur Verwendung der Projektstruktur gegeben.
 
 ### Hinweise
 
