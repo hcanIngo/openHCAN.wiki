@@ -19,9 +19,9 @@ Die folgende Graphik zeigt den Protokoll-Stapel (Stack) der HCAN
 Protokoll-Familie; die violetten Protokolle sind schon existierende und
 standardisierte Protokolle, die weissen Protokolle sind von HCAN definiert.
 
-{{:hcan-protokoll-stack.png|}}
+![hcan-protokoll-stack](https://cloud.githubusercontent.com/assets/4243148/11914679/d602d9ac-a686-11e5-8e6d-55076c18caec.png)
 
-======= HCAN Protokoll ======
+# HCAN Protokoll
 
 Das HCAN Protkoll (mittlere Schicht) entspricht in etwa dem IP-Protokoll im
 Netzwerk: seine Aufgabe ist es, die Daten in HCAN Frames zu packen und mit
