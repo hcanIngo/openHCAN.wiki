@@ -26,9 +26,9 @@ Der Sender mit dem höchten Priorität ist der Zeit-Master und darf senden.
 
 Die Priorität wird durch ein Level-Attribut ausgedrückt. Hier gilt: je niedriger der Level gewählt ist, desto höher die Priorität (Level 0 entspricht daher der höchsten Priorität). Jede Zeitinformations-Nachricht enthält neben den eigentlichen Zeit- bzw. Datumsangaben daher stets eine Levelinformation. Jedes Device, daß eine Zeitinformation senden kann, wird mit mindestens drei Parametern konfiguriert:
 
-    * Level (level, Priorität)
-    * Übernahme Intervall (takeover_time, wie lange akzptiert das Device, das kein Device höherer Priorität gesendet hat, bevor es selbst sendet)
-    * Sendeintervall (interval,in welchen Zeitabständen sendet das Device, wenn es Master ist) 
+   * Level (_level_, Priorität)
+   * Übernahme Intervall (_takeover_time_, wie lange akzptiert das Device, das kein Device höherer Priorität gesendet hat, bevor es selbst sendet)
+   * Sendeintervall (_interval_,in welchen Zeitabständen sendet das Device, wenn es Master ist) 
 
 Zur Umsetzung dieses Konzepts müssen diese Devices erkennen, daß Zeitinformationen mit höherer Priorität gesendet werden oder ausbleiben. Dazu wird in die HCAN-Nachrichtenverabeitung ein Callback eingehängt (main.c), hier am Beispiel des Timeservice Devices:
 
