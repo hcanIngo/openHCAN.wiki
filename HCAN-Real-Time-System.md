@@ -8,7 +8,8 @@ Jedes Controller-Element stellt u.a. den angelegten [Devices](device) des Contro
 
 Im Detail: Die Funktion canix_SFP_RTS_handler() verarbeitet die HCAN-Nachrichten vom Typ HCAN_RTS_DATE_INFO bzw. HCAN_RTS_TIME_INFO und setzt die interne Uhr, die durch die Datenstruktur canix_rtc_clock dargestellt wird. Zwischen dem Empfang zweier Zeitinformations-Nachrichten sorgt die Funktion canix_date_time() als Taktgeber der internen Uhr dafür, daß die Datenstruktur canix_rtc_clock hochgezählt wird.  
 
-{{:modul_rts3.jpg|}}
+![modul_rts3](https://cloud.githubusercontent.com/assets/4243148/11914687/d66a3962-a686-11e5-9ccd-48e4c1edcee3.jpg)
+![modul_rts3.jpg]
 
 ## Wer sendet Zeitinformationen, auf die sich ein Controller-Element synchronisieren kann?
 
