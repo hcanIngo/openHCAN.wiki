@@ -54,7 +54,7 @@ Der Ausdruck stellt eine Liste von Operanden und Operatoren dar. Jeder
 Operand wird auf den Stack geschoben, und jeder Operator fuehrt eine Operation
 auf dem Stack aus.
 
-     | Operand  | Beschreibung           
+      | Operand  | Beschreibung           
       | -------  | ------------            
       | src      | Quelladresse            
       | dst      | Zieladresse             
