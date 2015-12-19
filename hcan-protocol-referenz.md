@@ -1,8 +1,8 @@
 
 # HCAN Protokoll Referenz
 
-**ACHTUNG: Diese Datei wird automatisch generiert! Aenderungen gehen
-verloren!**
+**ACHTUNG: Diese Datei koennte automatisch generiert werden! Aenderungen gehen
+ggf. verloren!**
 
 		
 # HMS - HCAN Management Service (1)
