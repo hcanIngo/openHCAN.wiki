@@ -5,9 +5,7 @@ koennen folgende Sensoren angeschlossen werden:
 
 
 *  Taster
-
 *  Reedkontakte
-
 *  1-Wire DS18B20 Temperatursensoren
 
 Ueber die Ausgaenge (24V Darlington-Treiber) lassen sich kleine 24V Verbraucher
@@ -19,7 +17,6 @@ schalten:
     * Lampen
     * Steckdose
     * Rollaeden
-
 *  24V Heizungsventil-Stellglieder (hier verwendet: Heimeier EMO-TEC 24)
 
 ![controller1612-1](https://cloud.githubusercontent.com/assets/4243148/11914670/d5d5d74a-a686-11e5-839b-28596430adf8.jpg)
@@ -30,37 +27,23 @@ schalten:
 Belegung der oberen Klemmleiste (von links nach rechts):
 
 *  CAN-Hi
-
 *  CAN-Lo
-
 *  Eingang 15
-
 *  Eingang 14
-
 *  ...
-
 *  Eingang 0
 
 Belegung der unteren Klemmleiste (von links nach rechts):
 
 *  Vcc (24V) Stromversorgung vom Bus
-
 *  Vdd (GND)
-
 *  Ausgang 8
-
 *  Ausgang 9
-
 *  Ausgang 10
-
 *  Ausgang 11
-
 *  Ausgang 0
-
 *  Ausgang 1
-
 *  ...
-
 *  Ausgang 7
 
 Belegung der Jumperleisten:
