@@ -34,7 +34,7 @@ Wert des Pullup-Widerstandes ist sehr wichtig: ist er zu gross, bekommen die
 Sensoren nicht genug Strom, ist er zu klein, uebernehmen sie sich beim Ziehen
 gegen Masse (siehe Datenblatt des DS18B20).
 
-![anschlussplan-ds18b20](https://cloud.githubusercontent.com/assets/4243148/11914656/beb57534-a686-11e5-8458-1e
+![anschlussplan-ds18b20](https://cloud.githubusercontent.com/assets/4243148/11915518/0c1c41b8-a6aa-11e5-96ef-00e1e091ce1a.png)
 
 Es wird eine kleine Buchsenleiste (ggfls. kuerzen) auf die Jumperleiste
 gesteckt. Die 1Wire-Eingaenge werden direkt mit den dazugehoerigen Klemmen
