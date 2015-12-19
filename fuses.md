@@ -25,7 +25,7 @@ Zum Programmieren der Fuses und des Bootloaders wird das
 [ISP-Programmierkabel](isp) in den ISP Sockel auf dem Board gesteckt. Dabei
 ist das graue Kabel an Pin 1, das gruene Kabel an Pin 5 zu stecken.
 
-{{:belegung-isp-buchse.jpg|}}
+![controller-1612-4|ISP-Buchse](https://cloud.githubusercontent.com/assets/4243148/11914673/d5def3a2-a686-11e5-842a-41ca35096a73.jpg)
 
 {{:isp-kabel-am-controller.jpg|}}
 
