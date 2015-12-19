@@ -143,19 +143,19 @@ Problem liegt:
           p->pressed = 0;
       }
     
-    +   // eddie-60ms Patch:
-    +   //
-    +   // Die Standard-Entprellzeit auf 60ms aendern
+    + // eddie-60ms Patch:
+    + //
+    + // Die Standard-Entprellzeit auf 60ms aendern
       if (p->config.feature & 0x01)
           time = 100;
       else
     +       time = 6; // Wert in 1/100s, somit 60ms
     
-    +   if (p->pressed == time) // mind. 60msec gedrueckt
+    + if (p->pressed == time) // mind. 60msec gedrueckt
       {
           message.data[1] = HCAN_HES_TASTER_DOWN;
           canix_frame_send_with_prio(&message, HCAN_PRIO_HI);
-
+    
     
 Nun muss Eddie Hand anlegen und seine Aenderungen gegen die Version 3.0
 durchfuehren.
