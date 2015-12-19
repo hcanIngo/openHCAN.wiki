@@ -27,16 +27,13 @@ Ein I2C-Strang hat maximal 8 MCP23017-IC's (= 16 MCP23017-Ports).
 
 ### A: IN/OUT-Erweiterung für den Hutschienengehäuseboden (Erweiterung um 32 Ein-/Ausgänge)
 
-Hier der Schaltplan: 
-[io-expander32_eeprom_final_int.pdf](https://github.com/hcanIngo/openHCAN/files/67562/io-expander32_eeprom_final_int.pdf)
+Hier der Schaltplan: [io-expander32_eeprom_final_int.pdf](https://github.com/hcanIngo/openHCAN/files/67562/io-expander32_eeprom_final_int.pdf)
 
 TODO Beschreibung
 
 ### B: IN-Erweiterung für den Hutschienengehäusedeckel (Erweiterung um 64-Eingänge)
 
-Hier der Schaltplan: 
-
-![io-expander64-4-osv.pdf](https://github.com/hcanIngo/openHCAN/files/67563/io-expander64-4-osv.pdf)
+Hier der Schaltplan: [io-expander64-4-osv.pdf](https://github.com/hcanIngo/openHCAN/files/67563/io-expander64-4-osv.pdf)
 
 ![in-erweiterung_64eingaenge](https://cloud.githubusercontent.com/assets/4243148/11914686/d667709c-a686-11e5-9ab1-53657a607243.jpg)
 
@@ -51,14 +48,14 @@ Pinbelegung/Index-Belegung (Port-Index 16 ... 79). Die MCP23017-IC's liegen unte
       +-----------------------------------------------------------------------------------------------------+
     | --- Adr 7, Port A --- |  | --- Adr 6, Port A --- |  | --- Adr 5, Port A --- |  | --- Adr 4, Port A --- | 
     | --------------------- |  | --------------------- |  | --------------------- |  | --------------------- | 
-            ->A-IC4-B`<-		 ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-		 ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-   
-            ->A-IC4-B`<-		 ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-		 ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-		 ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-		 ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-		 ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
-            ->A-IC4-B`<-		 ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-   
+            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
+            ->A-IC4-B`<-	  ->`A-IC3-B`<-		    ->`A-IC2-B`<-		    ->`A-IC1-B<-
 
 
 Sollte ein MCP23017-IC mit der Initialisierung beim Systemstart des C1612-Controllers als nicht erreichbar gemeldet werden, so kann mit der obigen Adressbelegung das ggf. defekte IC gezielt ausgetauscht werden.
