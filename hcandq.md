@@ -54,34 +54,34 @@ Der Ausdruck stellt eine Liste von Operanden und Operatoren dar. Jeder
 Operand wird auf den Stack geschoben, und jeder Operator fuehrt eine Operation
 auf dem Stack aus.
 
- | Operand  | Beschreibung           | 
- | -------  | ------------           | 
- | src      | Quelladresse           | 
- | dst      | Zieladresse            | 
- | proto    | Protokoll-ID           | 
- | size     | Anzahl der Daten-Bytes | 
- | d0       | Datenbyte 0            | 
- | d1       | ..                     | 
- | d2       | ..                     | 
- | d3       | ..                     | 
- | d4       | ..                     | 
- | d5       | ..                     | 
- | d6       | ..                     | 
- | d7       | ..                     | 
- | Ganzzahl | Wert der Zahl          | 
+     | Operand  | Beschreibung           
+      | -------  | ------------            
+      | src      | Quelladresse            
+      | dst      | Zieladresse             
+      | proto    | Protokoll-ID            
+      | size     | Anzahl der Daten-Bytes  
+      | d0       | Datenbyte 0             
+      | d1       | ..                      
+      | d2       | ..                      
+      | d3       | ..                      
+      | d4       | ..                      
+      | d5       | ..                      
+      | d6       | ..                      
+      | d7       | ..                      
+      | Ganzzahl | Wert der Zahl           
 
- | Operator | Beschreibung                                                               |                                                                     
- | -------- | ------------                                                               |                                                                     
- | =        | vergleicht stack[top] mit stack[top-1] und legt das Ergebnis auf den Stack |                                                                     
- | !=       | negierter Vergleich                                                        |                                                                     
- | !        | schreibt den logisch negierten Wert von stack[top] auf den Stack           |                                                                     
- | &        | bitweises AND von stack[top] mit stack[top-1], Ergebnis auf den Stack      |                                                                     
- | &&       | logisches AND von stack[top] mit stack[top-1], Ergebnis auf den Stack      |                                                                     
- | `<html>`   | `</html>`                                                                    | bitweises OR von stack[top] mit stack[top-1], Ergebnis auf den Stack |                                                                     
- | `<html>`   |                                                                            | `</html>`                                                              | logisches OR von stack[top] mit stack[top-1], Ergebnis auf den Stack | 
+      | Operator | Beschreibung
+      | -------- | ------------
+      | =        | vergleicht stack[top] mit stack[top-1] und legt das Ergebnis auf den Stack
+      | !=       | negierter Vergleich                                                       
+      | !        | schreibt den logisch negierten Wert von stack[top] auf den Stack          
+      | &        | bitweises AND von stack[top] mit stack[top-1], Ergebnis auf den Stack     
+      | &&       | logisches AND von stack[top] mit stack[top-1], Ergebnis auf den Stack     
+      | `<html>`   | `</html>`                                                                    | bitweises OR von stack[top] mit stack[top-1], Ergebnis auf den Stack |                                                                     
+      | `<html>`   |                                                                            | `</html>`                                                              | logisches OR von stack[top] mit stack[top-1], Ergebnis auf den Stack | 
 
-//Hinweis: Alle Operatoren nehmen die Operanden vom Stack, bevor sie das
-Ergebnis draufschieben!//
+_Hinweis: Alle Operatoren nehmen die Operanden vom Stack, bevor sie das_
+_Ergebnis draufschieben!_
 
 **Und wo bekommt man nun die Infos zu den Frames her?**
 
