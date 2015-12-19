@@ -114,3 +114,5 @@ Diese Konfiguration erzeugt folgenden Menu-Baum:
 Die spezielle ID 0 stellt quasi einen Null-Pointer dar, und wird z.B. fuer
 Ende oder Anfang einer Page-Liste (siehe die Pages 2 und 3) verwendet. Ebenso
 hat die screensaver_page (1) kein Parent, daher wird hier auch die 0 verwendet.
+
+Uebrigens: Bei den Konfigurationen der Bedienfelder hilft [mkuserpanelconf](mkuserpanelconf).
