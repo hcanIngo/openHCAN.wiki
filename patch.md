@@ -133,13 +133,13 @@ Problem liegt:
       if (p->config.feature & 0x01)
           time = 100;
       else
- 1.        time = 3;
+    -     time = 3;
     
- 2.    if (p->pressed == time) // mind. 30msec gedrueckt
+    - if (p->pressed == time) // mind. 30msec gedrueckt
       {
           message.data[1] = HCAN_HES_TASTER_DOWN;
           canix_frame_send_with_prio(&message, HCAN_PRIO_HI);
- 3. -- 56,70 ----
+    -- 56,70 ----
           p->pressed = 0;
       }
     
