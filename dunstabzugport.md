@@ -19,6 +19,7 @@ die Dunstabzugshaube Strom bekommt.
     set freischalt_zeit 60
     exit
 
+
     | Feldname          | Bit | Beschreibung                                          
     | --------          | --- | ------------                                           
     | port              |     | Ausgang, an dem das Relais angeschlossen ist           
