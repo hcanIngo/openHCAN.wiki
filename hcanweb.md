@@ -43,7 +43,8 @@ Nach Verdrahtung des ENC28J60-Mini-3-3V-5V-Ethernet-Module an das C1612-Board [V
 
 *  ggf. Filter festlegen (z.B. EG,OG,--, wobei -- nicht filtert und EG nach Erdgeschoß)
 
-{{:screenshot_hcanweb_Einstellungen.png?200|}}\\
+![screenshot_hcanweb_einstellungen](https://cloud.githubusercontent.com/assets/4243148/11914690/d68484ac-a686-11e5-8c64-b05c12ef278a.png)
+\\
 Die Konfiguration eurer Anlage (installation.xml) liegt lokal auf dem Smartphone. 
 So ist es z.B. möglich auf unterschiedlichen Geräten angepasste/reduzierte Konfigurationen zu betreiben. Mit dem Zurückpfeil, in der oberen linken Ecke werden die Einstellungen übernommen und zur jeweiligen Device-Seite zurückgekehrt. 
 
@@ -51,26 +52,28 @@ So ist es z.B. möglich auf unterschiedlichen Geräten angepasste/reduzierte Kon
 
 Die Navigation zwischen den Seiten erfolgt über Klick auf einen Seitenbutton im Fußteil der jeweiligen Seite oder per Wischen nach rechts oder links. Zur Einstellungsseite gelangen wir über das Symbol in der rechten oberen Ecke.
 
-{{:screenshot_hcanweb_licht1.png?200|}}\\
+![screenshot_hcanweb_licht1](https://cloud.githubusercontent.com/assets/4243148/11914693/d692f6ae-a686-11e5-9fec-09bf1bd6c5df.png)
+
+![screenshot_hcanweb_sonstige]\\
 Die Symbole links vor dem jeweiligen Device zeigen den Istzustand an (z.B. Licht ist eingeschaltet). \\
 Mit Anklicken der Devices werden alle angezeigten Zustände der Seite aktualisiert (vom Server und CAN-Bus abgerufen).\\
 In den Seiten Licht und Sonstige wird mit Klick auf das Symbol abhängig vom Zustand ein- oder ausgeschaltet. 
 Zur Filterung, z.B. nach Gebäudestockwerken steht im Header eine Selektionsbox zur Verfügung. Diese zeigt auf der jeweiligen Seite immer nur Filter an, welche mindestens zur Auflistung eines Devices führen. 
 
-{{:screenshot_hcanweb_licht2.png?199|}}
+![screenshot_hcanweb_licht2](https://cloud.githubusercontent.com/assets/4243148/11914694/d6943df2-a686-11e5-88b4-afdd32c7ac25.png)
 
 {{:screenshot_hcanweb_sonstige.png?199|}}
 
-{{:screenshot_hcanweb_heizungen.png?199|}}\\
+![screenshot_hcanweb_heizungen](https://cloud.githubusercontent.com/assets/4243148/11914692/d68f306e-a686-11e5-8794-31704bf0772b.png)\\
 Die Temperaturen links vor den Devices zeigen die Solltemperatur für den jeweiligen Raum an. \\
 Mit Veränderung des Schiebereglers wird die neu eingestellte Temperatur als Solltemperatur vorgegeben. \\
 Mit 'Therm' wird für drei Stunden 19°C als Solltemperatur vorgegeben. Mit '*' wird für drei Stunden 10°C als Frostschutz vorgegeben. Nach Zeitablauf geht die Anlage wieder in Automatik. Das kann auch sofort mit 'Auto' erreicht werden. Mit 'Aus' wird die Automatik deaktiviert. 
 
-{{:screenshot_hcanweb_rollladen.png?199|}}\\
+![screenshot_hcanweb_rollladen](https://cloud.githubusercontent.com/assets/4243148/11914695/d69e85f0-a686-11e5-8efd-037ff9f6ebec.png)\\
 Wie auf allen Deviceseiten können die aktuellen Zustände explizit durch Wechsel der Devicemarkierung für alle Devices aktualisiert werden. Eine automatische Aktualisierung ist nicht vorgesehen.
 Wenn man mit dem Slider eine neue Position für einen Rolladen auswählt, springt der Slider dennoch zuerst wieder auf die aktuelle Position. Der Rolladen bewegt sich aber und eine manuelle Aktualisierung zeigt dann auch die aktuelle Rolladenposition an.
 
-{{:screenshot_hcanweb_fenster.png?199|}}
+![screenshot_hcanweb_fenster](https://cloud.githubusercontent.com/assets/4243148/11914691/d68d578a-a686-11e5-8223-d38a862c4ea5.png)
 
 ### Entwicklung
 
