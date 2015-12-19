@@ -1,7 +1,5 @@
 *  [Einfuehrung](einfuehrung)
 
-*  [Neues in HCAN 2.0](neu20){{hcan20.jpg}}
-
 *  [Ziele, Anforderungen und Features](features)
 
 *  [Ueberblick ueber das Gesamtsystem](systemueberblick)
