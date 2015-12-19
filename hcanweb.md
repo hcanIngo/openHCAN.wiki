@@ -54,7 +54,7 @@ Die Navigation zwischen den Seiten erfolgt über Klick auf einen Seitenbutton im
 
 ![screenshot_hcanweb_licht1](https://cloud.githubusercontent.com/assets/4243148/11914693/d692f6ae-a686-11e5-9fec-09bf1bd6c5df.png)
 
-![screenshot_hcanweb_sonstige]
+![screenshot_hcanweb_sonstige](https://cloud.githubusercontent.com/assets/4243148/11914696/d6a735ce-a686-11e5-8055-2d580f33b720.png)
 Die Symbole links vor dem jeweiligen Device zeigen den Istzustand an (z.B. Licht ist eingeschaltet). 
 Mit Anklicken der Devices werden alle angezeigten Zustände der Seite aktualisiert (vom Server und CAN-Bus abgerufen).
 In den Seiten Licht und Sonstige wird mit Klick auf das Symbol abhängig vom Zustand ein- oder ausgeschaltet. 
@@ -62,7 +62,7 @@ Zur Filterung, z.B. nach Gebäudestockwerken steht im Header eine Selektionsbox 
 
 ![screenshot_hcanweb_licht2](https://cloud.githubusercontent.com/assets/4243148/11914694/d6943df2-a686-11e5-88b4-afdd32c7ac25.png)
 
-{{:screenshot_hcanweb_sonstige.png?199|}}
+![screenshot_hcanweb_sonstige](https://cloud.githubusercontent.com/assets/4243148/11914696/d6a735ce-a686-11e5-8055-2d580f33b720.png)
 
 ![screenshot_hcanweb_heizungen](https://cloud.githubusercontent.com/assets/4243148/11914692/d68f306e-a686-11e5-8794-31704bf0772b.png)
 Die Temperaturen links vor den Devices zeigen die Solltemperatur für den jeweiligen Raum an. 
