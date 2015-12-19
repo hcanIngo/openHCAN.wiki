@@ -83,7 +83,7 @@ wird der Timerwert in Minuten interpretiert (max. 2 Stunden und 12 Minuten).
 
 
 
-**__Beispiel verzögert_ein:__**
+    **__Beispiel verzögert_ein:__**
     create powerport
     set port 4       # Badezimmerlüfter
     set feature 2    # Bit1(2) gesetzt: verzögert ein 
@@ -94,7 +94,7 @@ wird der Timerwert in Minuten interpretiert (max. 2 Stunden und 12 Minuten).
     exit
 
 
-**__Beispiel AUTO_AUS:__**
+    **__Beispiel AUTO_AUS:__**
     create powerport
     set port 12      # Haustuerklingel
     set feature 4    # Bit2(4) gesetzt: AUTO_AUS 
@@ -105,7 +105,7 @@ wird der Timerwert in Minuten interpretiert (max. 2 Stunden und 12 Minuten).
     exit
 
 
-**__Beispiel NACHLAUF:__**
+    **__Beispiel NACHLAUF:__**
     create powerport
     set port 31      # Hauseingangs-Kamera
     set feature 8    # Bit3(8) gesetzt: NACHLAUF aktiv
