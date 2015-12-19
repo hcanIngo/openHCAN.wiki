@@ -219,11 +219,8 @@ Befehle des Atmega32 Drivers und die EDS Befehle.
 
 ## Control Modus
 
-{{hcan20.jpg}}
-
 Im Control-Modus kann die HCAN Installation von telican aus bedient/gesteuert
-werden. Das wurde beim HCAN 1.0 noch per Scripts geloest, ist jetzt aber
-in telican integriert.
+werden. 
 
 Wird kein Paramter bei telican angegeben, so startet telican automatisch
 in den Control-Modus. Durch die Tab-Expansion (Druecken der Tabulator-Taste
@@ -251,23 +248,23 @@ bequem bedienen:
      6     ein      hobbyraum
     ...
     > heizung 
- | ID | Modus | T(ist) | T(soll) | StGrd | Dauer | Ort
- | -- | ----- | ------ | ------- | ----- | ----- | ---
+    | ID | Modus | T(ist) | T(soll) | StGrd | Dauer | Ort
+    | -- | ----- | ------ | ------- | ----- | ----- | ---
     +-----+---------+--------+---------+-------+-----------+----------
- | 001 | auto   | 09.0 | 00.0 |  |           | hobbyraum   
- | --- | ----   | ---- | ---- |  |           | ---------   
- | 002 | therm. | 14.6 | 20.0 |  | 579:53min | werkstatt   
- | 064 | auto   | 17.4 | 19.0 |  |           | buegelzimmer
- | 065 | auto   | 19.4 | 19.2 |  |           | bad-EG      
- | 066 | auto   | 15.5 | 15.5 |  |           | schlafzimmer
- | 067 | auto   | 20.4 | 20.5 |  |           | wohnzimmer  
- | 069 | aus    | 16.2 |      |  |           | treppenhaus 
+    | 001 | auto   | 09.0 | 00.0 |  |           | hobbyraum   
+    | --- | ----   | ---- | ---- |  |           | ---------   
+    | 002 | therm. | 14.6 | 20.0 |  | 579:53min | werkstatt   
+    | 064 | auto   | 17.4 | 19.0 |  |           | buegelzimmer
+    | 065 | auto   | 19.4 | 19.2 |  |           | bad-EG      
+    | 066 | auto   | 15.5 | 15.5 |  |           | schlafzimmer
+    | 067 | auto   | 20.4 | 20.5 |  |           | wohnzimmer  
+    | 069 | aus    | 16.2 |      |  |           | treppenhaus 
     ...
     
     
 Folgende Befehle sind zur Zeit implementiert:
 
- | Befehl                                     | Aktion                                                                                                                                          | 
+    | Befehl                                     | Aktion                                                                                                                                                  | 
  | ------                                     | ------                                                                                                                                          | 
  | lampe                                      | zeigt eine Liste aller Lampen und deren Status an                                                                                               | 
  | lampe `<name>` `<status>`                      | schaltet die Lampe; status = ein,aus,0,1,on.off                                                                                                 | 
@@ -327,4 +324,3 @@ Datei */etc/hcan/installation.xml* existieren. Die DTD dazu liegt in
 Fuer Scripte lassen sich die Befehle Unix-typisch per stdin einfuettern:
 
     $ echo "lampe hobbyraum ein" | telican
-
