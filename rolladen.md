@@ -96,12 +96,12 @@ oberen Anschlag kalibriert wird.
 Der Rolladen kann natuerlich auch ueber den HCAN Bus gesteuert werden; im
 Folgenden ist beschrieben auf welche Frames er wie reagiert:
 
-    | empfangenes Frame         | Bedingung                                              | Reaktion                                                                                                                                             | 
-    | -----------------         | ---------                                              | --------                                                                                                                                             | 
-    | TASTER_DOWN, TASTER_UP    | gruppe im Frame gleich *taster*                      | Start/Stop/Richtungswechsel                                                                                                                          | 
-    | ROLLADEN_POSITION_SET     | gruppe im Frame gleich einer der Felder *gruppe0..3* | Rolladen faehrt, sofern er nicht gerade in Bewegung ist, an die gewuenschte Position                                                                 | 
-    | ROLLADEN_DEFINE_POSITION  | gruppe im Frame gleich einer der Felder *gruppe0..3* | die Postitionsvariable im rolladen-Device wird entsprechend gesetzt, der Rolladen aber nicht bewegt. Dies wird in der Praxis nicht haeufig benoetigt | 
-    | ROLLADEN_POSITION_REQUEST | gruppe im Frame gleich einer der Felder *gruppe0..3* | das rolladen-Device antwortet mit der aktuellen Position mittels dem ROLLADEN_POSITION_REPLAY Frame                                                  | 
+    | empfangenes Frame         | Bedingung                                            | Reaktion
+    | -----------------         | ---------                                            | --------
+    | TASTER_DOWN, TASTER_UP    | gruppe im Frame gleich *taster*                      | Start/Stop/Richtungswechsel
+    | ROLLADEN_POSITION_SET     | gruppe im Frame gleich einer der Felder *gruppe0..3* | Rolladen faehrt, sofern er nicht gerade in Bewegung ist, an die gewuenschte Position
+    | ROLLADEN_DEFINE_POSITION  | gruppe im Frame gleich einer der Felder *gruppe0..3* | die Postitionsvariable im rolladen-Device wird entsprechend gesetzt, der Rolladen aber nicht bewegt. Dies wird in der Praxis nicht haeufig benoetigt
+    | ROLLADEN_POSITION_REQUEST | gruppe im Frame gleich einer der Felder *gruppe0..3* | das rolladen-Device antwortet mit der aktuellen Position mittels dem ROLLADEN_POSITION_REPLAY Frame 
 
 ## Genaue Funktionsweise, State-Machine
 
