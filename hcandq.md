@@ -124,7 +124,7 @@ Dann wird gnuplot verwendet, um eine Graphik zu erzeugen:
 
 Das Ergebnis:
 
-{{:aussentemp.png|}}
+![aussentemp](https://cloud.githubusercontent.com/assets/4243148/11914662/d5a61352-a686-11e5-9b84-87827b1a824a.png)
 
 Auch eine Uebersicht ueber den Januar ist kein Problem:
 
@@ -143,7 +143,7 @@ Auch eine Uebersicht ueber den Januar ist kein Problem:
     plot "temp.log" using 3:9 title "Aussentemperatur im Januar 2009" with lines
     EOF
 
-{{:aussentemp-januar.png|}}
+![aussentemp-januar](https://cloud.githubusercontent.com/assets/4243148/11914663/d5b5001a-a686-11e5-8dc9-023316feba40.png)
 
 
 Wenn man das Ganze jetzt noch in einen Cronjob und etwas HTML verpackt, hat man
