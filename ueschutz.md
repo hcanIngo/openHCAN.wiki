@@ -14,7 +14,7 @@ wird sie vermutlich nicht ausreichen.
 
 Hier ein Aufbau im Hutschienengehaeuse auf Lochtaster-Platine:
 
-{{:hcan-ueschutz-modul.jpg|}}
+![hcan-ueschutz-modul](https://cloud.githubusercontent.com/assets/4243148/11915051/0de4a2ec-a696-11e5-88c2-a43e0d8c36ed.jpg)
 
 ## Schutz der 24V Versorgung
 
