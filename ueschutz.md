@@ -10,7 +10,7 @@ Die im Folgenden beschriebene Schutzschaltung schuetzt hoffentlich gegen
 Ueberspannungen (8/20us Impuls), bei direktem Blitzeinschlag (10/350us Impuls)
 wird sie vermutlich nicht ausreichen.
 
-{{:hcan-ueberspannungsschutz.png|}}
+![hcan-ueberspannungsschutz](https://cloud.githubusercontent.com/assets/4243148/11915052/0de4a8aa-a696-11e5-9b9e-407a89986739.png)
 
 Hier ein Aufbau im Hutschienengehaeuse auf Lochtaster-Platine:
 
@@ -47,12 +47,12 @@ verhindert sie nicht vollstaendig), kann eine stromkompensierte Drossel
 eingesetzt werden, ohne dass sie ein starkes Ueberschwingen der Signal-Flanken
 (wie es bei einer normalen Drossel auftritt) erzeugt. Die Wirkung wurde ebenfalls im [Experiment](ueschutz-experiment) getestet.
 
-//Passende stromkompensierte Drosseln sind nicht leicht zu bekommen; ich habe
+_Passende stromkompensierte Drosseln sind nicht leicht zu bekommen; ich habe
 zuerst mit den Drosseln 42H3205 und 42H2210 (von Reichelt) experimentiert. Hier
 tritt aber auch bei Gegentakt-Signalen eine zu hohe Induktivitaet auf, was man
 durch starkes Ueberschwingen der CAN-Flanken erkennt. Daher habe ich eine
 L-PISM 680u Powerinduktivitaet (Reichelt) abgewickelt, den Draht halbiert und
-beide Haelften parallel wieder aufgewickelt. Einfach aber erstaunlich effektiv - siehe [Experiment](ueschutz-experiment).//
+beide Haelften parallel wieder aufgewickelt. Einfach aber erstaunlich effektiv - siehe [Experiment](ueschutz-experiment)._
 
 # Links und Datenblaetter
 
