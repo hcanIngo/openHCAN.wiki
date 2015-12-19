@@ -19,7 +19,7 @@ Somit wird zum Anschluss an den CAN-Bus lediglich ein CAN-Bus-Transceiver (hier:
     | 7        | PI3  | GPCLK           | 7      | 8      | UART3-TX         | PH0      | 15       | 
     |          |      | GND             | 9      | 10     | UART3-RX         | PH1      | 15       | 
     | 0        | PI19 | IO-0(UART2-RX)  | 11     | 12     | IO-1             | PH2      | 1        | 
-    | 2        | PI18 | IO-2(UART2-TX)  | 13     | **14** | **	GND **        |          |          | 
+    | 2        | PI18 | IO-2(UART2-TX)  | 13     | **14** | **	GND **       |          |          | 
     | 3        | PI17 | IO-3(UART2-CTS) | 15     | **16** | **IO-4(CAN_TX)** | **PH20** | **4**    | 
     |          |      | **VCC-3V3**     | **17** | **18** | **IO-5(CAN_RX)** | **PH21** | **5**    | 
     | 12       | PI12 | SPI0_MOSI       | 19     | 20     | GND              |          |          | 
