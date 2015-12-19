@@ -16,7 +16,7 @@
     * [Technische Fragen und Antworten](faq-technik)
     * [Eigene Aenderungen durch Patchen](patch)
 
-*  [Tips zum taeglichen Betrieb](taeglicherbetrieb)
+*  [Tipps zum taeglichen Betrieb](taeglicherbetrieb)
 
 *  Referenz
     * Konzepte
