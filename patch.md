@@ -3,7 +3,7 @@
 Da einige HCAN Anwender Erweiterungen oder Aenderungen durchfuehren moechten,
 soll hier ein praktikabler Weg beschrieben werden.
 
-**ACHTUNG:** Das sei gleich von Anfang an gesagt: Ich werde **keine Aenderungen
+**ACHTUNG:** Das sei gleich von Anfang an gesagt: Ich werde **nur ausgewaehlte Aenderungen
 uebernehmen**. Denn das bedeutet: Testen, Verstehen, Anpassungen, Debugging
 etc. Diesen Aufwand moechte ich nicht haben. Ich stecke schon genug Zeit in
 HCAN - eigene Wuensche zu realisieren macht Spass, Aenderungen fuer andere
