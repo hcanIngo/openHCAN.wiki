@@ -4,16 +4,15 @@ Das Rolladenboard ist für den direkten Einsatz in einer Dose am Rolladen konzip
 Ein Nachteil ist, dass auf dem Board mit 230V hantiert wird.
 Die Leiterplatte ist doppelseitig, müsste man also herstellen lassen.
 
+![rl_board bottom](https://cloud.githubusercontent.com/assets/4243148/11915053/0de9225e-a696-11e5-870e-b57f564a443f.jpg)
 
-{{:wiki:rl_v58_sch.png?200|Schaltplan}}
+![rl_board top](https://cloud.githubusercontent.com/assets/4243148/11915054/0dec52c6-a696-11e5-91d7-6e401a2cd5af.jpg)
 
-{{:wiki:rl_v58_b_bot.png?200|Unterseite}}
+![rl_v58_b_bot](https://cloud.githubusercontent.com/assets/4243148/11915055/0ded5f36-a696-11e5-8ba4-b43d448baec9.png)
 
-{{:wiki:rl_v58_b_top.png?200|Oberseite}}
+![rl_v58_b_top](https://cloud.githubusercontent.com/assets/4243148/11915056/0dee20d8-a696-11e5-8ced-65eec37d59c3.png)
 
-
-{{:wiki:rl_board:top.jpg?200|Oberseite}} 
-{{:wiki:rl_board:bottom.jpg?200|Unterseite}}
+![rl_v58_sch](https://cloud.githubusercontent.com/assets/4243148/11915057/0e00b464-a696-11e5-9a0f-bd444a3b304d.png)
 
 Die Spannungsversorgung erfolgt über den HCAN Bus. Die Optokoppler erkennen die durch die Taster geschalteten 230V. Das Relais K3 trennt daraufhin den Motor von den Tastern und steuert mit K1 und K2 die Laufrichtung. Sollte der Controller nicht reagieren (kaputt oder keine Versorgungsspannung) dann steuern die Taster den Motor direkt.
 
