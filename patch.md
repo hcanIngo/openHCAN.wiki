@@ -65,22 +65,22 @@ Ist der Patch gross, kann er auch direkt gezipped werden:
 Der Patch sieht jetzt so aus:
 
     diff -urN hcan-2.0-orig/firmwares/controllerboard-1612-v01/taster.c hcan-2.0-eddie-60ms/firmwares/controllerboard-1612-v01/taster.c
- 1. -- hcan-2.0-orig/firmwares/controllerboard-1612-v01/taster.c   2009-01-23 11:03:53.000000000 +0100
+    -- hcan-2.0-orig/firmwares/controllerboard-1612-v01/taster.c   2009-01-23 11:03:53.000000000 +0100
     +++ hcan-2.0-eddie-60ms/firmwares/controllerboard-1612-v01/taster.c     2009-02-07 18:17:50.000000000 +0100
     @@ -56,12 +56,15 @@
                   p->pressed = 0;
           }
-   
+    
     +       // eddie-60ms Patch:
     +       //
     +       // Die Standard-Entprellzeit auf 60ms aendern
           if (p->config.feature & 0x01)
                   time = 100;
           else
- 2.                time = 3;
+    -               time = 3;
     +               time = 6; // Wert in 1/100s, somit 60ms
    
- 3.        if (p->pressed == time) // mind. 30msec gedrueckt
+    -       if (p->pressed == time) // mind. 30msec gedrueckt
     +       if (p->pressed == time) // mind. 60msec gedrueckt
           {
                   message.data[1] = HCAN_HES_TASTER_DOWN;
