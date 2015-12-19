@@ -1,6 +1,6 @@
 # telican Tutorial
 
-//Hinweis: Neuer als das telican-Tutorial ist das [Inbetriebname-Howto](inbetriebnahme)//
+_Hinweis: Neuer als das telican-Tutorial ist das [Inbetriebname-Howto](inbetriebnahme)_
 
 Mit telican werden saemtliche administrative Arbeiten
 verrichtet. Dazu gehoeren:
@@ -21,8 +21,8 @@ verrichtet. Dazu gehoeren:
 
 *  Konfigurationen auf den Rechner sichern
 
-//Im Folgenden wird davon ausgegangen, dass bereits eine funktionierende HCAN
-Software Installation auf einem Linux-PC existiert.//
+_Im Folgenden wird davon ausgegangen, dass bereits eine funktionierende HCAN_
+_Software Installation auf einem Linux-PC existiert._
 
 ## Verwendung von telican
 
