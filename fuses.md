@@ -27,8 +27,6 @@ ist das graue Kabel an Pin 1, das gruene Kabel an Pin 5 zu stecken.
 
 ![controller-1612-4|ISP-Buchse](https://cloud.githubusercontent.com/assets/4243148/11914673/d5def3a2-a686-11e5-842a-41ca35096a73.jpg)
 
-{{:isp-kabel-am-controller.jpg|}}
-
 Auf dem Linux-Rechner, an dessen Parallelport das [ISP Kabel](isp)
 angschlossen ist, werden nun die folgenden Kommandos abgesetzt:
 
