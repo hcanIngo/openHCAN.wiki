@@ -3,13 +3,11 @@
 Da einige HCAN Anwender Erweiterungen oder Aenderungen durchfuehren moechten,
 soll hier ein praktikabler Weg beschrieben werden.
 
-**ACHTUNG:** Das sei gleich von Anfang an gesagt: Ich werde **nur ausgewaehlte Aenderungen
-uebernehmen**. Denn das bedeutet: Testen, Verstehen, Anpassungen, Debugging
-etc. Diesen Aufwand moechte ich nicht haben. Ich stecke schon genug Zeit in
+**ACHTUNG:** Das sei gleich von Anfang an gesagt: Es werden **nur ausgewaehlte Aenderungen
+uebernommen**. Denn das bedeutet: Testen, Verstehen, Anpassungen, Debugging
+etc. Diesen Aufwand moechte keiner nutzlos haben. Jeder hier steckt schon genug Zeit in
 HCAN - eigene Wuensche zu realisieren macht Spass, Aenderungen fuer andere
-Leute ist eine Arbeit, die ich nicht auch noch in meiner Freizeit erledigen
-moechte. Gerne bin ich aber bereit, Aenderungen in Form von separaten Patches
-eine Platform zu bieten. Genaueres weiter unten.
+Leute ist eine Arbeit. 
 
 Eigene Aenderungen koennen in HCAN in Form von Patches vorgenommen werden. Dies
 ist in der Opensource Szene eine uebliche Vorgehensweise - man denke z.B. an
