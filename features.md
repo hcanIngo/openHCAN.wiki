@@ -22,7 +22,7 @@
 
 # Features
 
-Eine HCAN-Installation der Version 2.0 ermoeglicht folgendes:
+Eine HCAN-Installation ermoeglicht folgendes:
 
 ## Schalten von Licht und Steckdosen
 
