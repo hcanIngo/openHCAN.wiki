@@ -1,0 +1,25 @@
+# Device
+
+Als *Device* wird bei HCAN alles bezeichnet, was ein physisches Objekt in der Realitaet repraesentiert oder auch nur ein logisches Objekt darstellt.
+
+Jedes Device hat ein EDS Objekt, welches die persistenten Daten enthaelt.
+Jedes [Board](board) kann mehrere Devices beherrbergen.
+
+Folgende Devices existieren:
+
+    | Name                             | Kurzbeschreibung                                                                       
+    | ----                             | ---------------- 
+    | [taster](taster)                 | sendet Frames, wenn ein angeschlossener Taster gedrueckt wird     
+    | [powerport](powerport)           | schaltet einen 230V Verbraucher ueber ein externes Relais/SSR     
+    | [heizung](heizung)               | steuert ein Heizkoerperventil                                     
+    | [lichtzone](lichtzone)           | komplexere Gruppensteuerung aenlich einem Treppenhausautomaten    
+    | [reedkontakt](reedkontakt)       | ueberwacht einen Kontakt, typischerweise ein Reed-Kontakt         
+    | [rolladen](rolladen)             | steuert einen Rolladen ueber zwei externe Relais                  
+    | [tempsensor](tempsensor)         | liest Temperaturen aus DS1820 Temperatursensoren                  
+    | [timeservice](timeservice)       | Zeitdienst                                                                    
+    | [zeitschaltuhr](zeitschaltuhr)   | schaltet einen [powerport](powerport) zu gewissen Zeiten                       
+    | [zeitzone](zeitzone)             | bildet einen Zeitbereich mit Wochen- und Tageszeit ab                         
+    | [dunstabzugport](dunstabzugport) | steuert einen Dunstabzug in Abhaengigkeit von offenen Fenstern/Tueren         
+    | [IO-Erweiterung](IO-Erweiterung) | Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Board)
+
+Weitere Devices und oder Device-Erweiterungen befinden sich hier: [Patches](patch/index)
