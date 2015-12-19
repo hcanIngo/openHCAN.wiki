@@ -91,6 +91,8 @@ die Optionen -n, --numeric. Beispiel:
    0310 -> 0040 :SYSLOG [ 0x6e 0x20 0x32 0x0a 0x0a ]
    0033 -> 0033 :SFP RTS TIME_INFO level:0 day_of_week:4 hour:13 minute:5 second:0                                   
    0033 -> 0033 :SFP RTS DATE_INFO level:0 day_of_month:17 month_of_year:8 year:6 
+    $
+
     $ telican -d -n
    0900 -> 0310 :1  [ 0x01 0x01 ]
    0310 -> 0900 :1  [ 0x01 0x02 ]
