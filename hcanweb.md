@@ -1,12 +1,12 @@
 # hcanweb - Client/Server-Webinterface für HCAN
 
 ### Einleitung
-Was wäre eine Homeautomation ohne Visualisierung oder Fernbedienbarkeit? \\
-\\
-Das Userpanel bietet zwar schon gute Möglichkeiten der Bedienung der Anlage und liefert bei entsprechender Konfiguration auch ausreichende Informationen über den Zustand von Licht, Fenstern, Heizung usw., ist aber doch wegen seiner zwei Zeilen etwas eingeschränkt. \\
-\\
-Mit der hier vorgestellten Lösung wird die HCAN-Homeautomation um ein Webinterface erweitert, so dass sich der Benutzer mit Hilfe eines Internet Browsers oder Android-Smartphones schnell einen Überblick über die Zustände seiner Anlage verschaffen und Schaltbefehle ausführen kann. \\
-\\
+Was wäre eine Homeautomation ohne Visualisierung oder Fernbedienbarkeit? 
+
+Das Userpanel bietet zwar schon gute Möglichkeiten der Bedienung der Anlage und liefert bei entsprechender Konfiguration auch ausreichende Informationen über den Zustand von Licht, Fenstern, Heizung usw., ist aber doch wegen seiner zwei Zeilen etwas eingeschränkt. 
+
+Mit der hier vorgestellten Lösung wird die HCAN-Homeautomation um ein Webinterface erweitert, so dass sich der Benutzer mit Hilfe eines Internet Browsers oder Android-Smartphones schnell einen Überblick über die Zustände seiner Anlage verschaffen und Schaltbefehle ausführen kann. 
+
 [Verwendbar mit jedem Smartphone, Tablet und jedem PC](Verwendbar mit jedem Smartphone, Tablet und jedem PC) - Bitte die Kompatibilität prüfen und eintragen.
 
 ### Voraussetzung
@@ -21,7 +21,7 @@ Mit der hier vorgestellten Lösung wird die HCAN-Homeautomation um ein Webinterf
 
 *  app.zip um für z.B. einen HTML5 fähigen Internetbrowser {{::app_1.1b.zip|}} und \\
 
-*  C1612-Server-Firmware {{::C1612server_ATmega466.hex.zip|}}
+*  C1612-Server-Firmware [c1612server_atmega466.hex.zip](https://github.com/hcanIngo/openHCAN/files/67560/c1612server_atmega466.hex.zip)
 
 
 ### Einrichten des C1612-Server
