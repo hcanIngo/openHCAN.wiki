@@ -1,15 +1,15 @@
 # Wozu eine Terminologie?
 
 Eine Terminologie ist sinnvoll, dass alle wissen, wo was geredet wird. Sie
-umfasst alle Begriffe, die fuer die einzelnen Kompnenten verwendet werden.
+umfasst alle Begriffe, die fuer die einzelnen Komponenten verwendet werden.
 Leider gibt es immer mal wieder die ein- oder andere Mehrdeutigkeit.
 
-Die Begriffe sind teilweise von langer Zeit festgelegt worden und nicht immer
+Die Begriffe sind teilweise vor langer Zeit festgelegt wurden und nicht immer
 noch heute so sinnvoll. Einige Begriffe haben sich erst im Laufe der Jahre
 herauskristallisiert - was vorher ein und das selbe meinte, sind heute zwei
 Begriffe mit feinen Unterschieden. Es kann vorkommen, dass an mancher Stelle,
 z.B. in Source Code Kommentaren, die Begriffe nicht so verwendet werden wie
-unten definiert. Das raeume ich aber nach und nach auf...
+unten definiert. Das wird nach und nach aufgeraeumt.
 
 ##  Grundlegende HCAN Begiffe 
 
