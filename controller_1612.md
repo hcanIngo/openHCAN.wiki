@@ -93,6 +93,7 @@ es einen Kurzschluss!
 
 
 Belegung der [ISP](isp)-Buchse:
+
 ![controller-1612-4|ISP-Buchse](https://cloud.githubusercontent.com/assets/4243148/11914673/d5def3a2-a686-11e5-842a-41ca35096a73.jpg)
 
 # Hardware-Erweiterungen
