@@ -9,5 +9,6 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 - Hostinterfaces-Ersatz durch den Bananapi ([Bananapi als Hostinterface](https://github.com/hcanIngo/openHCAN/wiki/bananapi-hi))
 - Openhab-Integration ([hcanhab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab))
-- C1612-Unterputz-Board ([Bananapi als Hostinterface](https://github.com/hcanIngo/openHCAN/wiki/bananapi-hi))
-- Rolladenboard ([rolladenboard](https://github.com/hcanIngo/openHCAN/wiki/rolladenboard))
+- Unterputz-Boards: 
+  * [C1612-SMD](https://github.com/hcanIngo/openHCAN/wiki/controller_1612_smd)
+  * [rolladenboard](https://github.com/hcanIngo/openHCAN/wiki/rolladenboard)
