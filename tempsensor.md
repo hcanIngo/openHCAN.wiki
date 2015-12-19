@@ -34,7 +34,7 @@ Wert des Pullup-Widerstandes ist sehr wichtig: ist er zu gross, bekommen die
 Sensoren nicht genug Strom, ist er zu klein, uebernehmen sie sich beim Ziehen
 gegen Masse (siehe Datenblatt des DS18B20).
 
-{{:anschlussplan-ds18b20.png|}}
+![anschlussplan-ds18b20](https://cloud.githubusercontent.com/assets/4243148/11914656/beb57534-a686-11e5-8458-1e
 
 Es wird eine kleine Buchsenleiste (ggfls. kuerzen) auf die Jumperleiste
 gesteckt. Die 1Wire-Eingaenge werden direkt mit den dazugehoerigen Klemmen
@@ -44,7 +44,7 @@ je ein Pullup Widerstand von 2.0k zischen Input-Pin und 5V Pin geloetet.
 Die DS18B20 haben 3 Pins: Vcc, DQ und GND. Vcc wird mit GND verbunden, die
 1Wire-Bus-Leitung mit DQ und der GND natuerlich mit GND.
 
-{{:1wire-pullups.jpg|}}
+[1wire-pullups](https://cloud.githubusercontent.com/assets/4243148/11914655/be9e378e-a686-11e5-8c13-e6e034d67b68.jpg)
 
 //Auf dem Foto sind im Gegensatz zum obigen Anschluss-Plan 2 1Wire Busse realisiert -- beide haben
 einen eigenen Pullup Widerstand zum 5V-Pin.//
