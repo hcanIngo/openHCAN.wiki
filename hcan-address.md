@@ -10,9 +10,9 @@ Adress-Raum ist bisher folgendermassen aufgeteilt:
     | 1..63     | Multicast-Adressen mit hoher Prioritaet                          
     | 64..127   | reserviert                                                       
     | 128..511  | statische Adressen fuer Hardware Knoten                          
-    | 512..575  | dynamisch zugewiesene Adressen von [hcanaddressd](hcanaddressd)  
-    | 576..639  | dynamisch zugewiesene Adressen (hcanbrokerd, Prototyp)           
-    | 640..703  | statisch verwendete Adressen in Scripten                         
+    | 512..575  | dynamisch zugewiesene Adressen von hcanaddressd  
+    | 576..639  | dynamisch zugewiesene Adressen (hcanbrokerd, Prototyp)
+    | 640..703  | statisch verwendete Adressen in Scripten            
     | 704..959  | reserviert                                                       
     | 960..1022 | Multicast-Adressen mit niedriger Prioritaet                      
     | 1023      | reserviert                                                       
