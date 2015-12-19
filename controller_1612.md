@@ -25,7 +25,6 @@ schalten:
 ![controller1612-1](https://cloud.githubusercontent.com/assets/4243148/11914670/d5d5d74a-a686-11e5-839b-28596430adf8.jpg)
 
 # Anschluesse
-
 ![controller-1612-2](https://cloud.githubusercontent.com/assets/4243148/11914671/d5da1eea-a686-11e5-97f8-0f63e57526bd.jpg)
 
 Belegung der oberen Klemmleiste (von links nach rechts):
@@ -65,9 +64,7 @@ Belegung der unteren Klemmleiste (von links nach rechts):
 *  Ausgang 7
 
 Belegung der Jumperleisten:
-
-{{:controller-1612-3.jpg|Belegung der Jumperleisten}}
-![controller-1612-3](https://cloud.githubusercontent.com/assets/4243148/11914672/d5dec7c4-a686-11e5-8d05-16a96856ea39.jpg)
+![controller-1612-3|Belegung der Jumperleisten](https://cloud.githubusercontent.com/assets/4243148/11914672/d5dec7c4-a686-11e5-8d05-16a96856ea39.jpg)
 
 **Achtung:** beim Jumperstecken auf die genaue Position achten - durch Stecken
 des Jumpers ganz links (5V/GND) wird ein Kurzschluss verursacht! Dabei
@@ -96,8 +93,7 @@ es einen Kurzschluss!
 
 
 Belegung der [ISP](isp)-Buchse:
-
-![controller-1612-4](https://cloud.githubusercontent.com/assets/4243148/11914673/d5def3a2-a686-11e5-842a-41ca35096a73.jpg|ISP-Buchse)
+![controller-1612-4|ISP-Buchse](https://cloud.githubusercontent.com/assets/4243148/11914673/d5def3a2-a686-11e5-842a-41ca35096a73.jpg)
 
 # Hardware-Erweiterungen
 
@@ -138,4 +134,3 @@ Wie man den Bootloader auf den Atmega flasht, ist auf der
 
 Der gesamte Vorgang des Flashens des Bootloaders und der Firmware ist im
 [Inbetriebnahme-Howto](inbetriebnahme) ausfuehrlich beschrieben.
-
