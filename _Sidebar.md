@@ -22,7 +22,7 @@
     * Konzepte
       * [HCAN Real Time System](HCAN Real Time System)
     * Hardware
-      * [Hostinterface v02](hostinterface_v02) oder [Bananapi](bananapi)
+      * [Hostinterface v02](hostinterface_v02) oder [Bananapi](bananapi-hi)
       * [Controller-1612](controller_1612)
       * [Controller-1612-smd](controller_1612_smd)
       * [Bedienfeld](bedienfeld)
