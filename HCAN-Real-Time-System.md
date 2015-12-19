@@ -9,7 +9,6 @@ Jedes Controller-Element stellt u.a. den angelegten [Devices](device) des Contro
 Im Detail: Die Funktion canix_SFP_RTS_handler() verarbeitet die HCAN-Nachrichten vom Typ HCAN_RTS_DATE_INFO bzw. HCAN_RTS_TIME_INFO und setzt die interne Uhr, die durch die Datenstruktur canix_rtc_clock dargestellt wird. Zwischen dem Empfang zweier Zeitinformations-Nachrichten sorgt die Funktion canix_date_time() als Taktgeber der internen Uhr dafür, daß die Datenstruktur canix_rtc_clock hochgezählt wird.  
 
 ![modul_rts3](https://cloud.githubusercontent.com/assets/4243148/11914687/d66a3962-a686-11e5-9ccd-48e4c1edcee3.jpg)
-![modul_rts3.jpg]
 
 ## Wer sendet Zeitinformationen, auf die sich ein Controller-Element synchronisieren kann?
 
@@ -27,9 +26,9 @@ Der Sender mit dem höchten Priorität ist der Zeit-Master und darf senden.
 
 Die Priorität wird durch ein Level-Attribut ausgedrückt. Hier gilt: je niedriger der Level gewählt ist, desto höher die Priorität (Level 0 entspricht daher der höchsten Priorität). Jede Zeitinformations-Nachricht enthält neben den eigentlichen Zeit- bzw. Datumsangaben daher stets eine Levelinformation. Jedes Device, daß eine Zeitinformation senden kann, wird mit mindestens drei Parametern konfiguriert:
 
-    * Level (//level//, Priorität)
-    * Übernahme Intervall (//takeover_time//, wie lange akzptiert das Device, das kein Device höherer Priorität gesendet hat, bevor es selbst sendet)
-    * Sendeintervall (//interval//,in welchen Zeitabständen sendet das Device, wenn es Master ist) 
+    * Level (_level_, Priorität)
+    * Übernahme Intervall (_takeover_time_, wie lange akzptiert das Device, das kein Device höherer Priorität gesendet hat, bevor es selbst sendet)
+    * Sendeintervall (_interval_,in welchen Zeitabständen sendet das Device, wenn es Master ist) 
 
 Zur Umsetzung dieses Konzepts müssen diese Devices erkennen, daß Zeitinformationen mit höherer Priorität gesendet werden oder ausbleiben. Dazu wird in die HCAN-Nachrichtenverabeitung ein Callback eingehängt (main.c), hier am Beispiel des Timeservice Devices:
 
@@ -59,17 +58,17 @@ Die Funktionsweise soll an dem folgenden Aufbau erläutert werden. In diesem HCA
 Beide Devices sind konfiguriert, daß sie ihre Zeit ebenfalls im 60 Sekunden-Takt liefern.
 Wenn alle Elemente des Aufbaus funktionieren, sendet ausschließlich telican die Zeitinformation. Die beiden anderen Devices werden darüber informiert, daß ein Sender mit höherer Priorität (niedrigerem Level) als ihrem eigenen sendet und schicken selbst keine Zeitinformationen:
 
-{{:hcan_rts_step1_lores.jpg|}}
+![hcan_rts_step1_lores](https://cloud.githubusercontent.com/assets/4243148/11914680/d612b322-a686-11e5-85e4-9db06c40ea09.jpg)
 
 Wenn der PC und mit ihm die Zeitreferenz mit Level 0 ausfällt, wird 20 Sekunden nach 
 dem Ausbleiben der erwarteten Zeitinformation (also 80 Sekunden nach der letzten Zeitinformation) das DCF77-Device übernehmen:
 
-{{:hcan_rts_step2_lores.jpg|}}
+![hcan_rts_step2_lores](https://cloud.githubusercontent.com/assets/4243148/11914681/d61a258a-a686-11e5-8b30-59c0c0c990d1.jpg)
 
 Wenn nun auch der Controller-1612 oder/und das DCF77-Device seine Arbeit einstellt, ist keine verläßliche Zeitreferenz mehr verfügbar.
 Es übernimmt als letzte Rettung das Timeservice Device des anderen Controller-1612, 
 30 Sekunden nach der ausbleibenden Zeitinformation des DCF77-Devices. Dadurch hat das HCAN System immer noch eine gemeinsame Referenz:
 
-{{:hcan_rts_step3_lores.jpg|}}
+![hcan_rts_step3_lores](https://cloud.githubusercontent.com/assets/4243148/11914682/d61a7b84-a686-11e5-8441-591f3199f264.jpg)
 
 Wenn nun der PC wieder wie zu Anfang funktioniert und telican seine Zeitinformation schickt, wird das Timeservice Device darüber informiert und hört sofort auf, eigene Zeitinformationen zu senden.
