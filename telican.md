@@ -296,7 +296,7 @@ Datei */etc/hcan/installation.xml* existieren. Die DTD dazu liegt in
     Sie wird z.Z. von telican im contrl-Modus verwendet, um z.B. die
     Tab-Completion oder die Listen-Ansichten zu realisieren.
     
- 1. ->
+    -->
     
     `<haus>`
           `<board addr="400">`
