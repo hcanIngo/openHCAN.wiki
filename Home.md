@@ -11,4 +11,4 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 - Openhab-Integration ([hcanhab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab))
 - Unterputz-Boards: 
   * [C1612-SMD](https://github.com/hcanIngo/openHCAN/wiki/controller_1612_smd)
-  * [rolladenboard](https://github.com/hcanIngo/openHCAN/wiki/rolladenboard)
+  * [Rolladenboard](https://github.com/hcanIngo/openHCAN/wiki/rolladenboard)
