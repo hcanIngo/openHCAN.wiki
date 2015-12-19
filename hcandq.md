@@ -77,8 +77,8 @@ auf dem Stack aus.
       | !        | schreibt den logisch negierten Wert von stack[top] auf den Stack          
       | &        | bitweises AND von stack[top] mit stack[top-1], Ergebnis auf den Stack     
       | &&       | logisches AND von stack[top] mit stack[top-1], Ergebnis auf den Stack     
-      | `<html>`   | `</html>`                                                                    | bitweises OR von stack[top] mit stack[top-1], Ergebnis auf den Stack |                                                                     
-      | `<html>`   |                                                                            | `</html>`                                                              | logisches OR von stack[top] mit stack[top-1], Ergebnis auf den Stack | 
+      | |        | bitweises OR von stack[top] mit stack[top-1], Ergebnis auf den Stack                                                                     
+      | ||       | logisches OR von stack[top] mit stack[top-1], Ergebnis auf den Stack
 
 _Hinweis: Alle Operatoren nehmen die Operanden vom Stack, bevor sie das_
 _Ergebnis draufschieben!_
