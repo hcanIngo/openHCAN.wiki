@@ -68,7 +68,8 @@ auf dem Stack aus.
       | d5       | ..                      
       | d6       | ..                      
       | d7       | ..                      
-      | Ganzzahl | Wert der Zahl           
+      | Ganzzahl | Wert der Zahl
+
 
       | Operator | Beschreibung
       | -------- | ------------
