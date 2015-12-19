@@ -24,4 +24,5 @@ ist liegen am Taster-Port 5V (durch den internen Pullup) an.
     |          | 0   | Entprellzeit: 1: 1000ms; 0: 30ms                                            | default: 0
     |          | 1   | Konfiguration als Rollladentaster AUF                                       | default: 0
     |          | 2   | Konfiguration als Rollladentaster AB                                        | default: 0
-    |          | 3   | Flankenbetrieb: 1: bei Wechsel nur TASTER_DOWN Meldungen senden             | default: 0
+    |          | 3   | Flankenbetrieb: 1: Nur POWER_GROUP_ON Meldungen senden                      | default: 0
+    |          | 4   | Flankenbetrieb: 2: Nur POWER_GROUP_OFF Meldungen senden                     | default: 0
