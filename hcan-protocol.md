@@ -6,9 +6,7 @@ Es gibt mehrere Transportmedien:
 
 
 *  [CAN](CAN)
-
 *  [HCAN ASCII Protcol](hcan-ascii-protocol)
-
 *  [HCAN UDP/IP Protocol](hcan-udp-protocol)
 
 Im Normalfall wird [CAN](CAN) verwendet; auf dem Weg vom Hostinterface in den
@@ -30,11 +28,8 @@ moeglich wird. HCAN definiert folgende Felder:
 
 
 *  **prio** (Prioritaet): Wichtige Frames besitzen einen niedirgen prio-Wert und damit eine hoehere Prioritaet, damit sie nicht beim Ueberlast-Situationen verworfen werden
-
 *  **protocol** (ID des darueber liegenden Protokolls): Sie gibt an, mit welcher Art von Daten es der Empfaenger zu tun hat (spaeter unten dazu mehr)
-
 *  **dest** (Destination): Die Ziel-[Adresse](hcan-address), an die das Frame zugestellt werden soll
-
 *  **src** (Source): Die Quell-[Adresse](hcan-address), von der das Frame stammt, also der Absender
     
 Die folgende Graphik zeigt, wie die HCAN Frames auf CAN Frames abgebildet werden:
@@ -66,9 +61,7 @@ Das SFP definiert den Aufbau:
 
 
 *  **SID** (Service ID)
-
 *  **CMD** (Command) Befehl innerhalb der Services
-
 *  **p0..p5** Bis zu 6 Parameter des Befehls
 
 Fuer weitere Informationen zu den Services bitte in die [HCAN Protokoll Referenz](hcan-protocol-referenz) schauen!
