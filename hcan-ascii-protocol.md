@@ -11,15 +11,10 @@ Die HCAN Frames werden als hex-codierte Zahlenketten uebertragen:
 
     Ceeeeeeeessd0d1d2..F
 
-
 *  *C*: Frame-Start
-
 *  *eeeeeeee* ist der Extended Identifier (29bit als 32bit Wert uebertragen).
-
 *  *ss* ist das *size* Byte
-
 *  *d0..dx* sind die Daten-Byes
-
 *  *F*: Frame-Ende
 
 Ein Beispiel:
