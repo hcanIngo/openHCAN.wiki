@@ -72,7 +72,7 @@ telican interpretiert alle HCAN Frames und gibt die Frame-Namen und die
 Paramter im Klartext aus. Sofern man nur die rohen Zahlen sehen moechte, helfen
 die Optionen -n, --numeric. Beispiel:
 
-    $ telican -d 
+   $ telican -d
    0900 -> 0310 :SFP HMS PING_REQUEST 
    0310 -> 0900 :SFP HMS PING_REPLAY 
    0900 -> 0310 :SFP HMS PING_REQUEST 
@@ -91,9 +91,7 @@ die Optionen -n, --numeric. Beispiel:
    0310 -> 0040 :SYSLOG [ 0x6e 0x20 0x32 0x0a 0x0a ]
    0033 -> 0033 :SFP RTS TIME_INFO level:0 day_of_week:4 hour:13 minute:5 second:0                                   
    0033 -> 0033 :SFP RTS DATE_INFO level:0 day_of_month:17 month_of_year:8 year:6 
-    $
-
-    $ telican -d -n
+   $ telican -d -n
    0900 -> 0310 :1  [ 0x01 0x01 ]
    0310 -> 0900 :1  [ 0x01 0x02 ]
    0900 -> 0310 :1  [ 0x01 0x01 ]
@@ -104,7 +102,7 @@ die Optionen -n, --numeric. Beispiel:
    0310 -> 0035 :1  [ 0x05 0x3b 0x0a ]
    0310 -> 0035 :1  [ 0x05 0x32 0x0a ]
    0310 -> 0035 :1  [ 0x05 0x3b 0x0a ]
-    $ 
+   $
 
 Man sieht den Unterschied: -n bewirkt, dass telican nichts mehr
 interpretiert. 
