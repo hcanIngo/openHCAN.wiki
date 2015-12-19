@@ -7,7 +7,7 @@ Adresse.
 Der Bananapi bietet sich als Hostinterface an, da seine "Cortex-A7 A20" CPU einen CAN-Controller integriert hat. 
 Somit wird zum Anschluss an den CAN-Bus lediglich ein CAN-Bus-Transceiver (hier: SN65HVD230D) benötigt, welcher an CON3 angeschlossen wird. 
 
-{{:pin_def_gpio.jpg|}}
+![pin_def_gpio](https://cloud.githubusercontent.com/assets/4243148/11914688/d66a5744-a686-11e5-975d-4e5486899bf6.jpg)
 
 #   CON3 GPIO Header
 
