@@ -1,4 +1,4 @@
-# Controller-1612-smd
+# Controller-1612-SMD
 
 Hardwareerneuerung des [Controller-1612](Controller_1612) auf Basis von SMD Komponenten.
 Alle Anschlußparameter können hier nachgelesen werden.
