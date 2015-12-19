@@ -26,6 +26,7 @@ Fragt ein Geraet nach seinem aktuellen Zustand
 **DEVICE_STATE_REPLAY (4)**
 
 Liefert den aktuellen Zustand zurueck
+
     | Parameter    | Beschreibung                                    | 
     | ---------    | ------------                                    | 
     | state        | 0 = booting, 1 = Bootloader, 2 = Application    | 
@@ -59,6 +60,7 @@ Fragt den Geraetetyp ab
 **DEVICE_TYPE_REPLAY (10)**
 
 Liefert den Geraete-Typ
+
     | Parameter    | Beschreibung                | 
     | ---------    | ------------                | 
     | arch         | 0 = Atmega8 1 = Atmega32    | 
@@ -68,6 +70,7 @@ Liefert den Geraete-Typ
 **FLASH_BUFFER_FILL (16)**
 
 Sendet 4 Bytes zum Geraet. Details stehen in der Dokumentation zum Flashen
+
     | Parameter    | Beschreibung                                                    | 
     | ---------    | ------------                                                    | 
     | index        | definiert die Position von d[0] im Zielbuffer auf dem Device    | 
@@ -85,6 +88,7 @@ Geraet bestaetigt damit den Erhalt einer Zeile
 **FLASH_BUFFER_WRITE (18)**
 
 Geraet schreibt den Puffer an die gegebene Adresse in das Flash
+
     | Parameter    | Beschreibung                | 
     | ---------    | ------------                | 
     | addr_lsb     | LSB der Adresse im Flash    | 
@@ -99,6 +103,7 @@ Geraet bestaetigt das Schreiben
 **INTERNAL_EEPROM_WRITE (20)**
 
 Beschreibt eine Speicherzelle des internen EEPROMs (ohne Pruefung!)
+
     | Parameter    | Beschreibung                 | 
     | ---------    | ------------                 | 
     | addr_lsb     | LSB der Adresse im EEPROM    | 
@@ -114,6 +119,7 @@ Geraet bestaetigt das Schreiben (ohne Pruefung!)
 **INTERNAL_EEPROM_READ_REQUEST (22)**
 
 Leseanforderung fuer eine Speicherzelle des internen EEPROMs
+
     | Parameter    | Beschreibung                 | 
     | ---------    | ------------                 | 
     | addr_lsb     | LSB der Adresse im EEPROM    | 
@@ -123,6 +129,7 @@ Leseanforderung fuer eine Speicherzelle des internen EEPROMs
 **INTERNAL_EEPROM_READ_REPLAY (23)**
 
 Geraet sendet den gelesenen Wert
+
     | Parameter    | Beschreibung               | 
     | ---------    | ------------               | 
     | value        | der Wert aus dem EEPROM    | 
@@ -131,6 +138,7 @@ Geraet sendet den gelesenen Wert
 **INTERNAL_EEPROM_READ_BULK_REQUEST (24)**
 
 Leseanforderung fuer eine Speicherzelle des internen EEPROMs, Bulkversion
+
     | Parameter    | Beschreibung                 | 
     | ---------    | ------------                 | 
     | addr_lsb     | LSB der Adresse im EEPROM    | 
@@ -140,6 +148,7 @@ Leseanforderung fuer eine Speicherzelle des internen EEPROMs, Bulkversion
 **INTERNAL_EEPROM_READ_BULK_REPLAY (25)**
 
 Geraet sendet 6 gelesene Bytes (Bulk) ab addr_msb:addr_lsb
+
     | Parameter    | Beschreibung        | 
     | ---------    | ------------        | 
     | d0           | Byte an Offset 0    | 
@@ -158,6 +167,7 @@ Abfrage der Uptime. Das ist die vergangene Zeit seit dem letzten Reboot/Reset
 **UPTIME_REPLAY (31)**
 
 Geraet sendet die Uptime als 32Bit Wert in Sekunden
+
     | Parameter    | Beschreibung             | 
     | ---------    | ------------             | 
     | u3           | MSB der 32 Bit Uptime    | 
@@ -169,6 +179,7 @@ Geraet sendet die Uptime als 32Bit Wert in Sekunden
 **SYSLOG_LEVEL_SET (32)**
 
 Setzt den Debug-Level fuer die Syslog Botschaften
+
     | Parameter    | Beschreibung                                       | 
     | ---------    | ------------                                       | 
     | level        | 1 = CRITICAL, 2 = ERROR, 3 = WARNING, 4 = DEBUG    | 
@@ -182,6 +193,7 @@ Fragt nach der Build Version
 **BUILD_VERSION_REPLAY (34)**
 
 Liefert die Build Version
+
     | Parameter    | Beschreibung             | 
     | ---------    | ------------             | 
     | hi           | Build Nummer, Hi Teil    | 
@@ -196,6 +208,7 @@ Fragt nach den CAN Error Counter Staenden
 **CAN_EC_REPLAY (36)**
 
 Liefert die CAN Error Counter Staende
+
     | Parameter    | Beschreibung        | 
     | ---------    | ------------        | 
     | REC          | RX Error Counter    | 
@@ -205,6 +218,7 @@ Liefert die CAN Error Counter Staende
 **FLASH_CRC16_QUERY (37)**
 
 Errechnet die CRC16 Pruefsumme ueber den Flash bis zur angegebenen Adresse
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | hi           | Adresse hi      | 
@@ -214,6 +228,7 @@ Errechnet die CRC16 Pruefsumme ueber den Flash bis zur angegebenen Adresse
 **FLASH_CRC16_REPLAY (38)**
 
 Liefert die errechnete CRC16 Pruefsumme ueber den Flash
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | hi           | CRC16 hi        | 
@@ -228,6 +243,7 @@ Fragt nach der Anzahl der Schleifen/sec
 **LOOP_THROUGHPUT_REPLAY (40)**
 
 Liefert die Anzahl der Schleifen/sec
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | hi           | MSB             | 
@@ -242,6 +258,7 @@ Fragt nach der Anzahl der bisher empfangenen Frames
 **RX_RECEIVED_REPLAY (42)**
 
 Liefert die Anzahl der bisher empfangenen Frames (32bit)
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | d0           | MSB             | 
@@ -258,6 +275,7 @@ Fragt nach der Anzahl der bisher verlorenen Frames
 **RX_LOST_REPLAY (44)**
 
 Liefert die Anzahl der bisher verlorenen Frames (32bit)
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | d0           | MSB             | 
@@ -274,6 +292,7 @@ Fragt nach der Anzahl der bisher gesendeten Frames
 **TX_SENT_REPLAY (46)**
 
 Liefert die Anzahl der bisher gesendeten Frames (32bit)
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | d0           | MSB             | 
@@ -290,6 +309,7 @@ Fragt nach der Anzahl der bisher verworfenen Frames
 **TX_DROPPED_REPLAY (48)**
 
 Liefert die Anzahl der bisher verworfenen Frames (32bit)
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | d0           | MSB             | 
@@ -310,6 +330,7 @@ Setzt alle RX/TX Stats Counter zurueck
 **BOOT_RESETFLAG_LOG (1)**
 
 Meldet den Wert des Resetflag-Registers direkt nach dem Booten1: Power-on Reset 2: External Reset 4: Brown-Out Reset 8: Watchdog Reset
+
     | Parameter    | Beschreibung                             | 
     | ---------    | ------------                             | 
     | flag         | siehe Atmega8 Referenz-Handbuch, S.39    | 
@@ -323,6 +344,7 @@ Meldet eine fehlerhafte CRC16 Firmware Pruefsumme
 **FIRMWARE_CONFIG_COMPAT_ERROR (3)**
 
 Firmware und Config sind nicht kompatibel
+
     | Parameter           | Beschreibung                 | 
     | ---------           | ------------                 | 
     | eds_block_type      | betroffener EDS Block-Typ    | 
@@ -335,6 +357,7 @@ Firmware und Config sind nicht kompatibel
 **DUMP_DEBUG_INFO (4)**
 
 Geraet spuckt Debug-Infos aus
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | context      |                 | 
@@ -347,6 +370,7 @@ Geraet spuckt Debug-Infos aus
 **TASTER_DOWN (1)**
 
 Sendet ein Taster beim Druecken; Power-Ports reagieren mit Toggle (an -> aus, aus -> an)
+
     | Parameter    | Beschreibung                                                                            | 
     | ---------    | ------------                                                                            | 
     | gruppe       | Taster-Gruppe, auf die der Taster konfiguriert ist                                      | 
@@ -356,6 +380,7 @@ Sendet ein Taster beim Druecken; Power-Ports reagieren mit Toggle (an -> aus, au
 **TASTER_UP (2)**
 
 Sendet ein Taster beim Druecken; Power-Ports reagieren mit Toggle (an -> aus, aus -> an)
+
     | Parameter    | Beschreibung              | 
     | ---------    | ------------              | 
     | gruppe       | Taster-Gruppe             | 
@@ -365,6 +390,7 @@ Sendet ein Taster beim Druecken; Power-Ports reagieren mit Toggle (an -> aus, au
 **POWER_GROUP_ON (10)**
 
 Reaktion: Power-Port(s) schalten sich an
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | gruppe       | Gruppe          | 
@@ -381,6 +407,7 @@ Power-Port(s) schalten sich aus
 **POWER_GROUP_STATE_QUERY (12)**
 
 Abfrage des Status eines oder mehrerer Power-Ports (ob an oder aus)
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | gruppe       | Gruppe          | 
@@ -389,6 +416,7 @@ Abfrage des Status eines oder mehrerer Power-Ports (ob an oder aus)
 **POWER_GROUP_STATE_REPLAY (13)**
 
 Antwort eines Power-Ports mit dem aktuellen Status
+
     | Parameter    | Beschreibung       | 
     | ---------    | ------------       | 
     | gruppe       | Gruppe             | 
@@ -398,6 +426,7 @@ Antwort eines Power-Ports mit dem aktuellen Status
 **POWER_GROUP_TIMER_QUERY (14)**
 
 Anfrage an eine Lichtzone o.ae. nach der Timer Stand 
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | gruppe       | Gruppe          | 
@@ -405,7 +434,8 @@ Anfrage an eine Lichtzone o.ae. nach der Timer Stand
 
 **POWER_GROUP_TIMER_REPLAY (15)**
 
-Antwort einer Lichtzone mit dem Timer Stand 
+Antwort einer Lichtzone mit dem Timer Stand
+ 
     | Parameter    | Beschreibung              | 
     | ---------    | ------------              | 
     | gruppe       | Gruppe                    | 
@@ -416,6 +446,7 @@ Antwort einer Lichtzone mit dem Timer Stand
 **POWER_GROUP_SET_TIMER (16)**
 
 Setzt den aktuellen Timer-Stand einer Lichtzone
+
     | Parameter    | Beschreibung              | 
     | ---------    | ------------              | 
     | gruppe       | Gruppe                    | 
@@ -426,6 +457,7 @@ Setzt den aktuellen Timer-Stand einer Lichtzone
 **POWER_GROUP_STATE_INFO (17)**
 
 Power-Port meldet nach Aenderung seinen Status
+
     | Parameter    | Beschreibung       | 
     | ---------    | ------------       | 
     | gruppe       | Gruppe             | 
@@ -435,6 +467,7 @@ Power-Port meldet nach Aenderung seinen Status
 **ROLLADEN_POSITION_SET (20)**
 
 Faehrt einen Rolladen auf die gegebene Position
+
     | Parameter    | Beschreibung                                 | 
     | ---------    | ------------                                 | 
     | gruppe       | Gruppe                                       | 
@@ -444,6 +477,7 @@ Faehrt einen Rolladen auf die gegebene Position
 **ROLLADEN_POSITION_REQUEST (21)**
 
 Fragt einen Rolladen nach der aktuellen Position
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | gruppe       | Gruppe          | 
@@ -452,6 +486,7 @@ Fragt einen Rolladen nach der aktuellen Position
 **ROLLADEN_POSITION_REPLAY (22)**
 
 Der Rolladen antwortet mit der aktuellen Position
+
     | Parameter    | Beschreibung                                 | 
     | ---------    | ------------                                 | 
     | gruppe       | Gruppe                                       | 
@@ -461,6 +496,7 @@ Der Rolladen antwortet mit der aktuellen Position
 **ROLLADEN_DEFINE_POSITION (23)**
 
 Definiert die aktuelle Position eines Rolladen (!)
+
     | Parameter    | Beschreibung                                 | 
     | ---------    | ------------                                 | 
     | gruppe       | Gruppe                                       | 
@@ -470,6 +506,7 @@ Definiert die aktuelle Position eines Rolladen (!)
 **ROLLADEN_POSITION_CHANGED_INFO (24)**
 
 Besagt, dass sich die Rolladen-Position geaendert hat
+
     | Parameter    | Beschreibung                                                  | 
     | ---------    | ------------                                                  | 
     | gruppe       | Gruppe                                                        | 
@@ -481,6 +518,7 @@ Besagt, dass sich die Rolladen-Position geaendert hat
 **1WIRE_DISCOVER (30)**
 
 Veranlasst einen 1Wire Scan an gebenen Pin
+
     | Parameter    | Beschreibung                                | 
     | ---------    | ------------                                | 
     | pin          | Pin ID des 1Wire Ports im Bereich [0..7]    | 
@@ -489,6 +527,7 @@ Veranlasst einen 1Wire Scan an gebenen Pin
 **1WIRE_DISCOVERED_PART_1 (31)**
 
 ein 1Wire Device ist gefunden worden, Message Teil 1
+
     | Parameter    | Beschreibung                                | 
     | ---------    | ------------                                | 
     | id0          | 1. Byte der 1Wire id[8] (Checksum dabei)    | 
@@ -500,6 +539,7 @@ ein 1Wire Device ist gefunden worden, Message Teil 1
 **1WIRE_DISCOVERED_PART_2 (32)**
 
 ein 1Wire Device ist gefunden worden, Message Teil 1
+
     | Parameter    | Beschreibung                                | 
     | ---------    | ------------                                | 
     | id4          | 5. Byte der 1Wire id[8] (Checksum dabei)    | 
@@ -511,6 +551,7 @@ ein 1Wire Device ist gefunden worden, Message Teil 1
 **1WIRE_ERROR (33)**
 
 ein 1Wire Fehler trat auf
+
     | Parameter    | Beschreibung                       | 
     | ---------    | ------------                       | 
     | error        | 3 = NoSensorFound, 4 = BusError    | 
@@ -519,6 +560,7 @@ ein 1Wire Fehler trat auf
 **1WIRE_TEMPERATURE (34)**
 
 Messergebnis (Fixed Point) eines DS18B20 1Wire Temperaturfuehlers
+
     | Parameter    | Beschreibung                     | 
     | ---------    | ------------                     | 
     | gruppe       | Gruppe                           | 
@@ -529,6 +571,7 @@ Messergebnis (Fixed Point) eines DS18B20 1Wire Temperaturfuehlers
 **1WIRE_TEMPERATURE_QUERY (35)**
 
 fragt einen Temperatursensor nach der aktuellen Temperatur
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | gruppe       | Gruppe          | 
@@ -537,6 +580,7 @@ fragt einen Temperatursensor nach der aktuellen Temperatur
 **1WIRE_TEMPERATURE_REPLAY (36)**
 
 Messergebnis (Fixed Point) eines DS18B20 1Wire Temperaturfuehlers als Antwort auf 1WIRE_TEMPERATURE_QUERY
+
     | Parameter    | Beschreibung                     | 
     | ---------    | ------------                     | 
     | gruppe       | Gruppe                           | 
@@ -547,6 +591,7 @@ Messergebnis (Fixed Point) eines DS18B20 1Wire Temperaturfuehlers als Antwort au
 **REEDKONTAKT_OFFEN (40)**
 
 Meldung fuer einen offenen Reedkontakt an Fenster oder Tuer
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | gruppe       | Gruppe          | 
@@ -555,6 +600,7 @@ Meldung fuer einen offenen Reedkontakt an Fenster oder Tuer
 **REEDKONTAKT_STATE_QUERY (41)**
 
 Fragt nach dem Status eines Reedkontakts
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | gruppe       | Gruppe          | 
@@ -563,6 +609,7 @@ Fragt nach dem Status eines Reedkontakts
 **REEDKONTAKT_STATE_REPLAY (42)**
 
 Status Antwort eines Reedkontakts
+
     | Parameter    | Beschreibung                  | 
     | ---------    | ------------                  | 
     | gruppe       | Gruppe                        | 
@@ -572,6 +619,7 @@ Status Antwort eines Reedkontakts
 **REEDKONTAKT_STATE_CHANGE (43)**
 
 Zustandsaenderung eines Reedkontakts
+
     | Parameter    | Beschreibung                  | 
     | ---------    | ------------                  | 
     | gruppe       | Gruppe                        | 
@@ -581,6 +629,7 @@ Zustandsaenderung eines Reedkontakts
 **HEIZUNG_DETAILS_REQUEST (50)**
 
 UserPanel fragt nach Heizungsdetails
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | id           | Heizungs-ID     | 
@@ -589,6 +638,7 @@ UserPanel fragt nach Heizungsdetails
 **HEIZUNG_MODE_OFF_DETAILS (51)**
 
 Heizung ist aus (Off-Mode)
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | id           | Heizungs-ID     | 
@@ -597,6 +647,7 @@ Heizung ist aus (Off-Mode)
 **HEIZUNG_SET_MODE_OFF (52)**
 
 Heizung schaltet aus
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | id           | Heizungs-ID     | 
@@ -605,6 +656,7 @@ Heizung schaltet aus
 **HEIZUNG_MODE_MANUAL_DETAILS (53)**
 
 Manueller Modus incl Parameter
+
     | Parameter      | Beschreibung                       | 
     | ---------      | ------------                       | 
     | id             | Heizungs-ID                        | 
@@ -616,6 +668,7 @@ Manueller Modus incl Parameter
 **HEIZUNG_SET_MODE_MANUAL (54)**
 
 Manueller Modus incl Parameter
+
     | Parameter      | Beschreibung                       | 
     | ---------      | ------------                       | 
     | id             | Heizungs-ID                        | 
@@ -627,6 +680,7 @@ Manueller Modus incl Parameter
 **HEIZUNG_MODE_THERMOSTAT_DETAILS (55)**
 
 Thermostat Modus incl Parameter
+
     | Parameter      | Beschreibung                       | 
     | ---------      | ------------                       | 
     | id             | Heizungs-ID                        | 
@@ -639,6 +693,7 @@ Thermostat Modus incl Parameter
 **HEIZUNG_SET_MODE_THERMOSTAT_DETAILS (56)**
 
 Set Thermostat Modus incl Parameter
+
     | Parameter      | Beschreibung                       | 
     | ---------      | ------------                       | 
     | id             | Heizungs-ID                        | 
@@ -651,6 +706,7 @@ Set Thermostat Modus incl Parameter
 **HEIZUNG_MODE_AUTOMATIK_DETAILS (57)**
 
 Automatik Modus incl Parameter
+
     | Parameter       | Beschreibung             | 
     | ---------       | ------------             | 
     | id              | Heizungs-ID              | 
@@ -662,6 +718,7 @@ Automatik Modus incl Parameter
 **HEIZUNG_SET_MODE_AUTOMATIK (58)**
 
 Set Automatik Modus
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | id           | Heizungs-ID     | 
@@ -670,6 +727,7 @@ Set Automatik Modus
 **HEIZUNG_TIST_REQUEST (59)**
 
 UserPanel fragt nach T(ist)
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | id           | Heizungs-ID     | 
@@ -678,6 +736,7 @@ UserPanel fragt nach T(ist)
 **HEIZUNG_TIST_REPLAY (60)**
 
 Controllerboard liefert T(ist)
+
     | Parameter    | Beschreibung            | 
     | ---------    | ------------            | 
     | id           | Heizungs-ID             | 
@@ -688,6 +747,7 @@ Controllerboard liefert T(ist)
 **HEIZUNG_WAERMEBEDARF_INFO (61)**
 
 Heizung braucht Waerme oder nicht
+
     | Parameter    | Beschreibung                 | 
     | ---------    | ------------                 | 
     | id           | Heizungs-ID                  | 
@@ -702,6 +762,7 @@ Fragt die Heizungssteuerung nach ihrem Stand
 **HEIZSTEUERUNG_STATE_REPLAY (63)**
 
 die (einzige) Heizungssteuerung antwortet
+
     | Parameter    | Beschreibung       | 
     | ---------    | ------------       | 
     | VL_soll      | Vorlauf-Soll       | 
@@ -713,6 +774,7 @@ die (einzige) Heizungssteuerung antwortet
 **HEIZSTEUERUNG_STATE_INFO (64)**
 
 Heizungssteuerung liefert den aktuellen Status
+
     | Parameter    | Beschreibung           | 
     | ---------    | ------------           | 
     | VL_soll      | Vorlauf-Soll           | 
@@ -724,6 +786,7 @@ Heizungssteuerung liefert den aktuellen Status
 **HEIZSTEUERUNG_SET_VL (65)**
 
 gibt die Soll-VL Temperatur vor
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | VL_soll      | Vorlauf-Soll    | 
@@ -732,6 +795,7 @@ gibt die Soll-VL Temperatur vor
 **HEIZUNG_SOLLTEMP_LINE_REQUEST (66)**
 
 Fragt nach einer Solltemp/Zeitzonen Config Zeile
+
     | Parameter    | Beschreibung                     | 
     | ---------    | ------------                     | 
     | id           | Heizungs-ID                      | 
@@ -741,6 +805,7 @@ Fragt nach einer Solltemp/Zeitzonen Config Zeile
 **HEIZUNG_SOLLTEMP_LINE_REPLAY (67)**
 
 Controllerboard liefert Zeile
+
     | Parameter      | Beschreibung              | 
     | ---------      | ------------              | 
     | id             | Heizungs-ID               | 
@@ -753,6 +818,7 @@ Controllerboard liefert Zeile
 **HEIZUNG_SOLLTEMP_WRITE_LINE (68)**
 
 schreibt neue Solltemp Zeile: ACHTUNG: zeitzone_id wird bisher NICHT geschrieben!
+
     | Parameter      | Beschreibung              | 
     | ---------      | ------------              | 
     | id             | Heizungs-ID               | 
@@ -765,6 +831,7 @@ schreibt neue Solltemp Zeile: ACHTUNG: zeitzone_id wird bisher NICHT geschrieben
 **HEIZUNG_SOLLTEMP_WRITE_LINE_ACK (69)**
 
 schreibt neue Solltemp Zeile
+
     | Parameter    | Beschreibung              | 
     | ---------    | ------------              | 
     | id           | Heizungs-ID               | 
@@ -784,6 +851,7 @@ Fragt ab, wieviel bytes des Config RAM verwendet werden
 **CONFIG_RAM_USAGE_REPLAY (102)**
 
 Liefert die Anzahl der verwendeten Bytes im Config RAM
+
     | Parameter    | Beschreibung         | 
     | ---------    | ------------         | 
     | usage_hi     | MSB des RAM Usage    | 
@@ -793,6 +861,7 @@ Liefert die Anzahl der verwendeten Bytes im Config RAM
 **ZEITZONE_DETAILS_REQUEST (110)**
 
 Fragt nach den Zeitzonen-Details
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | gruppe       | Zeitzonen-ID    | 
@@ -801,6 +870,7 @@ Fragt nach den Zeitzonen-Details
 **ZEITZONE_DETAILS_REPLAY (111)**
 
 Liefert die Zeitzonen Details
+
     | Parameter      | Beschreibung            | 
     | ---------      | ------------            | 
     | gruppe         | Zeitzonen-ID            | 
@@ -814,6 +884,7 @@ Liefert die Zeitzonen Details
 **ZEITZONE_WRITE_DETAILS (112)**
 
 Liefert neue Zeitzonen Details, welche im EEPROM gespeichert werden
+
     | Parameter      | Beschreibung            | 
     | ---------      | ------------            | 
     | gruppe         | Zeitzonen-ID            | 
@@ -827,6 +898,7 @@ Liefert neue Zeitzonen Details, welche im EEPROM gespeichert werden
 **ZEITZONE_WRITE_DETAILS_ACK (113)**
 
 Liefert ein ACK auf den Schreibvorgang
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | gruppe       | Zeitzonen-ID    | 
@@ -835,6 +907,7 @@ Liefert ein ACK auf den Schreibvorgang
 **ZEITZONE_TEST_MATCH_REQUERST (114)**
 
 Testet, ob die Zeitzone matched, d.h. zutrifft
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | gruppe       | Zeitzonen-ID    | 
@@ -843,6 +916,7 @@ Testet, ob die Zeitzone matched, d.h. zutrifft
 **ZEITZONE_TEST_MATCH_REPLAY (115)**
 
 Liefert die Info, ob die Zeitzone matched
+
     | Parameter    | Beschreibung           | 
     | ---------    | ------------           | 
     | gruppe       | Zeitzonen-ID           | 
@@ -856,6 +930,7 @@ Liefert die Info, ob die Zeitzone matched
 **TIME_INFO (1)**
 
 Meldet die aktuelle Zeit
+
     | Parameter      | Beschreibung                                      | 
     | ---------      | ------------                                      | 
     | level          | Time Level; regelt den Master-/Slave Betrieb      | 
@@ -868,6 +943,7 @@ Meldet die aktuelle Zeit
 **DATE_INFO (2)**
 
 Meldet das aktuelle Datum
+
     | Parameter        | Beschreibung                                    | 
     | ---------        | ------------                                    | 
     | level            | Date Level; regelt den Master-/Slave Betrieb    | 
@@ -893,6 +969,7 @@ Fragt das aktuelle Datum: Replay ist DATE_INFO
 **GET_NEXT_BLOCK (1)**
 
 Fragt nach dem naechsten Block
+
     | Parameter    | Beschreibung         | 
     | ---------    | ------------         | 
     | handle_hi    | Iterator, hi byte    | 
@@ -902,6 +979,7 @@ Fragt nach dem naechsten Block
 **GET_NEXT_BLOCK_REPLAY (2)**
 
 Liefert den naechsten Block
+
     | Parameter    | Beschreibung          | 
     | ---------    | ------------          | 
     | handle_hi    | Iterator, hi byte     | 
@@ -918,6 +996,7 @@ Fasst alle freien Bloecke zusammen
 **ALLOCATE_BLOCK (4)**
 
 Alloziert einen Block
+
     | Parameter    | Beschreibung          | 
     | ---------    | ------------          | 
     | type         | Typ des Blocks        | 
@@ -927,6 +1006,7 @@ Alloziert einen Block
 **ALLOCATE_BLOCK_REPLAY (5)**
 
 Liefert ein Handle auf den allozierten Block, oder 0, falls fehlgeschlagen
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | handle_hi    | hi byte         | 
@@ -936,6 +1016,7 @@ Liefert ein Handle auf den allozierten Block, oder 0, falls fehlgeschlagen
 **FREE_BLOCK (6)**
 
 Gibt einen Block frei
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | handle_hi    | hi byte         | 
@@ -945,6 +1026,7 @@ Gibt einen Block frei
 **FREE_BLOCK_REPLAY (7)**
 
 Gibt einen Block frei
+
     | Parameter    | Beschreibung         | 
     | ---------    | ------------         | 
     | result       | 0 = ok, 1 = error    | 
@@ -953,6 +1035,7 @@ Gibt einen Block frei
 **READ_FROM_BLOCK (8)**
 
 Fordert 4 Bytes aus einem Block an
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | handle_hi    | hi byte         | 
@@ -963,6 +1046,7 @@ Fordert 4 Bytes aus einem Block an
 **READ_FROM_BLOCK_REPLAY (9)**
 
 Liefert 4 Bytes aus einem Block an
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | d0           | Byte 0          | 
@@ -974,6 +1058,7 @@ Liefert 4 Bytes aus einem Block an
 **WRITE_TO_BLOCK (10)**
 
 Schreibt ein Byte in einem Block
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | handle_hi    | hi byte         | 
@@ -1004,6 +1089,7 @@ Fragt den aktuellen USV Zustand
 **STATE_INFO (2)**
 
 Meldet den aktuellen USV Zustand
+
     | Parameter    | Beschreibung                     | 
     | ---------    | ------------                     | 
     | state        | 0 = Netzbetrieb, 1 = Batterie    | 
@@ -1012,6 +1098,7 @@ Meldet den aktuellen USV Zustand
 **VOLTAGE_REQUEST (3)**
 
 Fragt nach einer USV Spannung
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | Ux           | 1-5             | 
@@ -1020,6 +1107,7 @@ Fragt nach einer USV Spannung
 **VOLTAGE_REPLAY (4)**
 
 Meldet die USV Spannung
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | Ux_hi        | hi teil         | 
@@ -1029,6 +1117,7 @@ Meldet die USV Spannung
 **VOLTAGE_STATS_REQUEST (5)**
 
 Fragt nach den Spannungs-Statistiken
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | Ux           | 1-5             | 
@@ -1037,6 +1126,7 @@ Fragt nach den Spannungs-Statistiken
 **VOLTAGE_STATS_REPLAY (6)**
 
 Fragt nach den Spannungs-Statistiken
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | U            | 1-5             | 
@@ -1058,6 +1148,7 @@ Setzt alle Spannungs-Statistiken zurueck
 **FA_BLOCK1_INFO (1)**
 
 Feuerungsautomat Block 1
+
     | Parameter    | Beschreibung                                                | 
     | ---------    | ------------                                                | 
     | status       | LSB bis MSB: LDW,GDW,WS,Flamme,Ventil1,Ventil2,UWP,Alarm    | 
@@ -1071,6 +1162,7 @@ Feuerungsautomat Block 1
 **REGLER_DATEN_INFO_FRG1 (2)**
 
 Regler Daten an FA Fragment 1
+
     | Parameter             | Beschreibung                     | 
     | ---------             | ------------                     | 
     | status                | Waermeanforderung (s.S.24)       | 
@@ -1084,6 +1176,7 @@ Regler Daten an FA Fragment 1
 **REGLER_DATEN_INFO_FRG2 (3)**
 
 Regler Daten an FA Fragment 2
+
     | Parameter     | Beschreibung                  | 
     | ---------     | ------------                  | 
     | stellgrad     | Modulationsgrad               | 
@@ -1098,6 +1191,7 @@ Regler Daten an FA Fragment 2
 **WETTER_INFO (1)**
 
 Wetterdaten
+
     | Parameter       | Beschreibung        | 
     | ---------       | ------------        | 
     | niederschlag    | 1 = Niederschlag    | 
@@ -1110,6 +1204,7 @@ Wetterdaten
 **LICHT_STATS_5MIN (2)**
 
 Licht, ueber 5min gemittelt
+
     | Parameter     | Beschreibung    | 
     | ---------     | ------------    | 
     | licht_ost     | Helligkeit      | 
@@ -1120,6 +1215,7 @@ Licht, ueber 5min gemittelt
 **WIND_STATS_5MIN (3)**
 
 Wind, ueber 5min gemittelt
+
     | Parameter    | Beschreibung       | 
     | ---------    | ------------       | 
     | wind         | Impulse pro sec    | 
@@ -1137,6 +1233,7 @@ Fragt nach der Anzahl der Objekte
 **OBJECT_COUNT_REPLAY (2)**
 
 Anzahl der Objekte
+
     | Parameter    | Beschreibung          | 
     | ---------    | ------------          | 
     | count        | Anzahl der Objekte    | 
@@ -1145,6 +1242,7 @@ Anzahl der Objekte
 **OBJECT_ATTRIBUTE_REQUEST (3)**
 
 Anfrage der Attribute eines Objekts
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | oid          | Objekt ID       | 
@@ -1153,6 +1251,7 @@ Anfrage der Attribute eines Objekts
 **OBJECT_ATTRIBUTE_REPLAY (4)**
 
 Attribute eines Knotens
+
     | Parameter    | Beschreibung          | 
     | ---------    | ------------          | 
     | oid          | Objekt ID             | 
@@ -1166,6 +1265,7 @@ Attribute eines Knotens
 **FIELD_COUNT_REQUEST (5)**
 
 Fragt nach der Anzahl der Felder eines Objekts
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | oid          | Objekt ID       | 
@@ -1174,6 +1274,7 @@ Fragt nach der Anzahl der Felder eines Objekts
 **FIELD_COUNT_REPLAY (6)**
 
 Anzahl der Objekte
+
     | Parameter    | Beschreibung         | 
     | ---------    | ------------         | 
     | oid          | Objekt ID            | 
@@ -1183,6 +1284,7 @@ Anzahl der Objekte
 **FIELD_ATTRIBUTE_REQUEST (7)**
 
 Anfrage der Attribute eines Feldes
+
     | Parameter    | Beschreibung    | 
     | ---------    | ------------    | 
     | oid          | Objekt ID       | 
@@ -1192,6 +1294,7 @@ Anfrage der Attribute eines Feldes
 **FIELD_ATTRIBUTE_REPLAY (8)**
 
 Attribute eines Feldes
+
     | Parameter    | Beschreibung                                  | 
     | ---------    | ------------                                  | 
     | oid          | Objekt ID                                     | 
@@ -1204,6 +1307,7 @@ Attribute eines Feldes
 **FIELD_READ_REQUEST (9)**
 
 Fragt nach dem aktuellen Wert des Feldes
+
     | Parameter    | Beschreibung        | 
     | ---------    | ------------        | 
     | oid          | Objekt ID           | 
@@ -1214,6 +1318,7 @@ Fragt nach dem aktuellen Wert des Feldes
 **FIELD_READ_REPLAY (10)**
 
 Liefert den Wert des Feldes
+
     | Parameter    | Beschreibung        | 
     | ---------    | ------------        | 
     | oid          | Objekt ID           | 
@@ -1243,3 +1348,4 @@ Liefert den Wert des Feldes
     | oid          | Objekt ID           | 
     | fid          | Field ID            | 
     | idx          | opt. Array Index    | 
+
