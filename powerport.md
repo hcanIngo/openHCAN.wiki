@@ -63,3 +63,54 @@ Frame ist, antwortet er mit POWER_GROUP_STATE_REPLAY. Dabei ist das Gruppen Feld
 **ACHTUNG:** Es kann sein, dass sich mehrere Powerports angesprochen fuehlen
 und antworten. Diese Mehrdeutigkeit ist eigentlich kein Problem, muss aber von
 dem anfragenden Teilnehmer beruecksichtigt werden!
+
+
+
+
+# Powerport-Funktionserweitung: 
+Impulsausgang, verzögert ein, automatisch aus, Nachlauf.
+Sowie die Implementierung eines Kurzzeitwecker (weck_page) als einen Anwendungsfall für "Verzögert ein".
+
+**__Powerport-Feature Bits (Aktivierung durch Setzen):__**
+Bit 0: Impulsausgang (zur Ansteuerung bistabiler Relais)
+Bit 1: Verzögert ein (z.B. Badzimmerlüfter)
+Bit 2: Automatisch aus (z.B. Speisekammerlüfter, Haustürklingel, Treppenhausbeleuchtung)
+Bit 3: Nachlauf (z.B. Beamersteckdose)
+Bit 4 und 5: Benötigt für Wecker (weck_page) und daher freizuhalten.
+
+Für die Bits 1 bis 3 ist in gruppe3 die Timerwert in Sekunden einzutragen (max. 127 Sekunden) oder wenn das MSB in gruppe3 == 0 ist, dann
+wird der Timerwert in Minuten interpretiert (max. 2 Stunden und 12 Minuten).
+
+
+
+**__Beispiel verzögert_ein:__**
+    create powerport
+    set port 4       # Badezimmerlüfter
+    set feature 2    # Bit1(2) gesetzt: verzögert ein 
+    set gruppe0 33
+    set gruppe1 255
+    set gruppe2 255
+    set gruppe3 158  # 30 s verzögert ein +128 (obere Bit fuer Sek)
+    exit
+
+
+**__Beispiel AUTO_AUS:__**
+    create powerport
+    set port 12      # Haustuerklingel
+    set feature 4    # Bit2(4) gesetzt: AUTO_AUS 
+    set gruppe0 81
+    set gruppe1 255
+    set gruppe2 255
+    set gruppe3 133  # 5 s auto-aus +128 (obere Bit fuer Sek)
+    exit
+
+
+**__Beispiel NACHLAUF:__**
+    create powerport
+    set port 31      # Hauseingangs-Kamera
+    set feature 8    # Bit3(8) gesetzt: NACHLAUF aktiv
+    set gruppe0 8    # schalter (Bewegungsmelder)
+    set gruppe1 255
+    set gruppe2 255
+    set gruppe3 1    # 1 min
+    exit
