@@ -161,11 +161,11 @@ Der Atmega32 Driver (''atmega32_driver.[h|cc]'') bietet folgende Befehle:
     show time                          prints the time/date
     show address                       get the stored hcan address
     show state                         bootloader, booting, app
-    show ee `<address>`                  shows a eeprom value
-    dump ee `<address>`                  dumps a eeprom range
-    set ee `<address>` `<value>`           save value to eeprom
-    set address `<hcan-address>`         save a new hcan address
-    set sysloglevel `<level>`            set the syslog level
+    show ee `<address>`                shows a eeprom value
+    dump ee `<address>`                dumps a eeprom range
+    set ee `<address>` `<value>`       save value to eeprom
+    set address `<hcan-address>`       save a new hcan address
+    set sysloglevel `<level>`          set the syslog level
     bootloader                         boot into bootloader
     loadapp                            load the application
     reset                              generates a reset
@@ -185,11 +185,11 @@ zusaetzlich zu den Befehlen des generischen Atmega32 Driver, weitere Befehle,
 unter anderem fuer das [EDS](EDS) an:
 
     list                  EDS: Zeigt alle Blocks an
-    print `<n>`             EDS: Zeigt die Felder des Blocks `<n>` an
-    edit `<n>`              EDS: Editiert den Block `<n>`
-    set `<field>` `<v>`       EDS: Setzt das Feld `<field>` auf den Wert `<v>`
-    create `<blocktype>`    EDS: Legt einen neuen Block an
-    delete `<n>`            EDS: Loescht den mit `<n>` spez. Block
+    print `<n>`           EDS: Zeigt die Felder des Blocks `<n>` an
+    edit `<n>`            EDS: Editiert den Block `<n>`
+    set `<field>` `<v>`   EDS: Setzt das Feld `<field>` auf den Wert `<v>`
+    create `<blocktype>`  EDS: Legt einen neuen Block an
+    delete `<n>`          EDS: Loescht den mit `<n>` spez. Block
     defragment            EDS: Defragmentiert das EEPROM
     Format                EDS: (!) Formatiert das EEPROM (!) 
     show conf             EDS: Zeigt alle Bloecke an 
@@ -275,7 +275,7 @@ Folgende Befehle sind zur Zeit implementiert:
     | heizung `<name>` aus                             | schaltet die Heizung aus  
     | heizung `<name>` manuell `<stellgrad>` `<dauer>` | schaltet die Heizung in den manuellen Modus; stellgrad = [1..100], dauer = Dauer in Minuten  
     | heizung `<name>` therm `<soll-Temp>` `<dauer>`   | schaltet die Heizung in den Thermostat-Modus; dabei ist die Soll-Temperatur (als Fliesskomma-Wert mit ".") und die Dauer (in Minuten) anzugeben
-    | heizung `<name>` auto                             | schaltet die Heizung in den Automatik-Modus 
+    | heizung `<name>` auto                            | schaltet die Heizung in den Automatik-Modus 
 
 Bei der Eingabe wird der Befehl (z.B. 'heizung') und danach der Name der Heizung
 per Druck auf die Tab-Taste automatisch vervollstaendigt (wie bei der bash).
