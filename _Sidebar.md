@@ -33,7 +33,8 @@
       * [hcanhid](hcanhid) oder [hcan4linuxd](hcan4linuxd)
       * [hcanaddressd](hcanaddressd)
       * [telican](telican)
-      * [hcanweb](hcanweb){{:qr-code-hcanweb.png?50|}}
+      * [hcanweb](hcanweb)
+      * [hcanhab](hcanhab)
       * [hcanswd](hcanswd)
       * [hcandq](hcandq)
       * [check_hcan](check_hcan)
