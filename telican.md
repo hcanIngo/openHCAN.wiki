@@ -155,7 +155,7 @@ man es zu tun hat:
 
 Der Atmega32 Driver (''atmega32_driver.[h|cc]'') bietet folgende Befehle:
 
-    send `<d0>` `<d1>` ...                 sends this raw frame to peer
+    send `<d0>` `<d1>` ...             sends this raw frame to peer
     show system                        prints info about peer
     show uptime                        prints the uptime
     show time                          prints the time/date
