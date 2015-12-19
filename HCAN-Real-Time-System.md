@@ -19,10 +19,8 @@ Grundsätzlich kann jedes Controller-Element über ein entsprechendes Device sei
 
 Jeder Sender überträgt mit der Zeitinformation auch eine Priorität, die das Zutrauen in die Zeitangaben der Quelle ausdrückt und eine systemweit eindeutig gewählt sein muß. Es darf also keine zwei Sender mit der gleichen Priorität geben. Es gilt für jeden Zeitsender die Regel:
 
-**Solange ein Sender mit höherer Priorität sendet, darf ich nicht senden. 
-Der Sender mit dem höchten Priorität ist der Zeit-Master und darf senden.
-
-**
+**Solange ein Sender mit höherer Priorität sendet, darf ich nicht senden. **
+**Der Sender mit dem höchten Priorität ist der Zeit-Master und darf senden.**
 
 Die Priorität wird durch ein Level-Attribut ausgedrückt. Hier gilt: je niedriger der Level gewählt ist, desto höher die Priorität (Level 0 entspricht daher der höchsten Priorität). Jede Zeitinformations-Nachricht enthält neben den eigentlichen Zeit- bzw. Datumsangaben daher stets eine Levelinformation. Jedes Device, daß eine Zeitinformation senden kann, wird mit mindestens drei Parametern konfiguriert:
 
