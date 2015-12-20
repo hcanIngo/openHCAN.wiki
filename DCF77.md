@@ -1,6 +1,6 @@
 # Allgemeines
 
-Ein DCF77-Device erlaubt den Anschluß eines DCF77-Moduls (getestet wurde das Device mit einem [Modulbaustein von Conrad](http://www.conrad.de/goto.php?artikel=641138)). Damit kann ein HCAN-System auch ohne PC mit einer verläßlichen Zeitreferenz als Teil des [HCAN Real Time Systems ](hcan_real_time_system) konfiguriert werden.
+Ein DCF77-Device erlaubt den Anschluß eines DCF77-Moduls (getestet wurde das Device mit einem [Modulbaustein von Conrad](http://www.conrad.de/goto.php?artikel=641138)). Damit kann ein HCAN-System auch ohne PC mit einer verläßlichen Zeitreferenz als Teil des [HCAN Real Time Systems](HCAN Real Time System) konfiguriert werden.
 Das Device kann minütlich die via DCF77-Signal empfangene Zeitinformation in das HCAN System einspeisen.
 
 Die Implementierung basiert auf der Arbeit von Peter Dannegger in [DCF77 Uhr in C mit ATtiny26](http://www.mikrocontroller.net/topic/58769#456232) und der von Martin Haller in [timeservice](timeservice).
