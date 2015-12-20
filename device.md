@@ -8,7 +8,8 @@ Jedes [Board](board) kann mehrere Devices beherrbergen.
 Folgende Devices existieren:
 
 * [taster](taster)                 sendet Frames, wenn ein angeschlossener Taster gedrueckt wird     
-* [powerport](powerport)           schaltet einen 230V Verbraucher ueber ein externes Relais/SSR     
+* [powerport](powerport)           schaltet einen 230V Verbraucher ueber ein externes Relais/SSR
+* [powerportAutomat](powerportAutomat) Powerports nach Zeit oder nach Helligkeit (innerhalb eines Zeitfensters) ein- oder ausschalten. Optional per Schalter deaktivierbar.
 * [heizung](heizung)               steuert ein Heizkoerperventil                                     
 * [lichtzone](lichtzone)           komplexere Gruppensteuerung aenlich einem Treppenhausautomaten    
 * [reedkontakt](reedkontakt)       ueberwacht einen Kontakt, typischerweise ein Reed-Kontakt         
