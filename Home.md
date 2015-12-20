@@ -7,13 +7,13 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 # New @ 2015:
 - Hostinterfaces-Ersatz durch den Bananapi ([Bananapi als Hostinterface](bananapi-hi))
-- Openhab-Integration ([hcanhab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab))
+- Openhab-Integration ([hcanhab](hcanhab))
 - Unterputz-Boards: 
-  * [C1612-SMD](https://github.com/hcanIngo/openHCAN/wiki/controller_1612_smd)
-  * [Rolladenboard](https://github.com/hcanIngo/openHCAN/wiki/rolladenboard)
+  * [C1612-SMD](controller_1612_smd)
+  * [Rolladenboard](rolladenboard)
 
 # New @ 2014:
-- DCF77-Modul für das C1612-Board
+- DCF77-Modul für das C1612-Board [DCF77](DCF77)
 
 # New @ 2013:
 - libhcandata: Implementiert Frame-Logging in HCAN Dump Files
