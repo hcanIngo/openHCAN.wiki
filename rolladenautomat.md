@@ -19,7 +19,7 @@ __Ohne Helligkeitssensor (helligkeits_gruppe = 255):__
 Der Rollladen wird bei Übereinstimmung mit einer der konfigurierten Zeitzonen verfahren.
 
 __Automatik per Schalter de-/aktivieren:__
-Unter automatikEin_schalter_gruppe kann die Gruppe eines [C1612schalter](C1612schalter)-Devices eingetragen, falls die Rolladen-Automatikfunktion per Schalter deaktivierbar sein soll. 
+Unter automatikEin_schalter_gruppe kann die Gruppe eines [schalter](schalter)-Devices eingetragen, falls die Rolladen-Automatikfunktion per Schalter deaktivierbar sein soll. 
 
     create rolladenAutomat
     set rolladen_gruppe 52 #alle Rolllaeden im OG
