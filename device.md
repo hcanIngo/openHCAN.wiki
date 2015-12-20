@@ -8,8 +8,14 @@ Jedes [Board](board) kann mehrere Devices beherrbergen.
 Folgende Devices existieren:
 
 * [taster](taster)                 sendet Frames, wenn ein angeschlossener Taster gedrueckt wird     
+* [multitaster](multitaster) Taster der abhängig von der Stellung des Poti-Drehgebers die entsprechend konfigurierten Funktionen ausführt
+* [poti](poti) Realisierung eines Drehgebers durch Auswertung der Position eines Potentiometers (z.B. zur Dimmersteuerung oder Multitasterwahl)
+* [schalter](schalter) Schalter statt Taster. Anwendungsbeispiele: 
+  * Türschalter, Automatikmodus de-/aktivieren
+  * [Mini-Panasonic-Bewegungsmelder](Mini-Panasonic-Bewegungsmelder) 
 * [powerport](powerport)           schaltet einen 230V Verbraucher ueber ein externes Relais/SSR
 * [powerportAutomat](powerportAutomat) Powerports nach Zeit oder nach Helligkeit (innerhalb eines Zeitfensters) ein- oder ausschalten. Optional per Schalter deaktivierbar.
+* [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Controllerboard)
 * [heizung](heizung)               steuert ein Heizkoerperventil                                     
 * [lichtzone](lichtzone)           komplexere Gruppensteuerung aenlich einem Treppenhausautomaten    
 * [reedkontakt](reedkontakt)       ueberwacht einen Kontakt, typischerweise ein Reed-Kontakt         
@@ -21,12 +27,6 @@ Folgende Devices existieren:
 * [zeitschaltuhr](zeitschaltuhr)   schaltet einen [powerport](powerport) zu gewissen Zeiten                       
 * [zeitzone](zeitzone)             bildet einen Zeitbereich mit Wochen- und Tageszeit ab                         
 * [dunstabzugport](dunstabzugport) steuert einen Dunstabzug in Abhaengigkeit von offenen Fenstern/Tueren         
-* [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Controllerboard)
 * [helligkeitssensor](helligkeitssensor) Sendet Helligkeitssensornachrichten auf den CAN-Bus
-* [multitaster](multitaster) Taster der abhängig von der Stellung des Poti-Drehgebers die entsprechend konfigurierten Funktionen ausführt
-* [poti](poti) Realisierung eines Drehgebers durch Auswertung der Position eines Potentiometers (z.B. zur Dimmersteuerung oder Multitasterwahl)
-* [schalter](schalter) Schalter statt Taster. Anwendungsbeispiele: 
-  * Türschalter, Automatikmodus de-/aktivieren
-  * [Mini-Panasonic-Bewegungsmelder](Mini-Panasonic-Bewegungsmelder) 
 * [zentralheizungspumpe](zentralheizungspumpe) Ansteuerung einer Umwälzpumpe im Heizkreis von Zentralheizungen
 * [dcf77](dcf77) Ermöglicht den Anschluss eines DCF77-Moduls am Controllerboard
