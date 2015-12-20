@@ -16,17 +16,17 @@ Folgende Devices existieren:
 * [powerport](powerport)           schaltet einen 230V Verbraucher ueber ein externes Relais/SSR
 * [powerportAutomat](powerportAutomat) Powerports nach Zeit oder nach Helligkeit (innerhalb eines Zeitfensters) ein- oder ausschalten. Optional per Schalter deaktivierbar.
 * [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Controllerboard)
-* [heizung](heizung)               steuert ein Heizkoerperventil                                     
-* [lichtzone](lichtzone)           komplexere Gruppensteuerung aenlich einem Treppenhausautomaten    
-* [reedkontakt](reedkontakt)       ueberwacht einen Kontakt, typischerweise ein Reed-Kontakt         
+* [heizung](heizung)               steuert ein Heizkoerperventil
+* [tempsensor](tempsensor)         liest Temperaturen aus DS1820 Temperatursensoren             
+* [lichtzone](lichtzone)           komplexere Gruppensteuerung aenlich einem Treppenhausautomaten
 * [rolladen](rolladen)             steuert einen Rolladen ueber zwei externe Relais
 * [rolladenAutomat](rolladenAutomat) Rollläden zu gewünschter Zeit automatisch in eine beliebige Position bringen
 * [rolladenSchlitzpos](rolladenSchlitzpos) Geschlossene Rollläden automatisch in Lüften-/Schlitz-Position fahren, wenn ein zugehöriges Fenster geöffnet wird
-* [tempsensor](tempsensor)         liest Temperaturen aus DS1820 Temperatursensoren                  
-* [timeservice](timeservice)       Zeitdienst                                                                    
+* [reedkontakt](reedkontakt)       ueberwacht einen Kontakt, typischerweise ein Reed-Kontakt  
+* [helligkeitssensor](helligkeitssensor) Sendet Helligkeitssensornachrichten auf den CAN-Bus              
+* [timeservice](timeservice)       Zeitdienst
+* [dcf77](dcf77) Ermöglicht den Anschluss eines DCF77-Moduls am Controllerboard                                                                
 * [zeitschaltuhr](zeitschaltuhr)   schaltet einen [powerport](powerport) zu gewissen Zeiten                       
 * [zeitzone](zeitzone)             bildet einen Zeitbereich mit Wochen- und Tageszeit ab                         
 * [dunstabzugport](dunstabzugport) steuert einen Dunstabzug in Abhaengigkeit von offenen Fenstern/Tueren         
-* [helligkeitssensor](helligkeitssensor) Sendet Helligkeitssensornachrichten auf den CAN-Bus
 * [zentralheizungspumpe](zentralheizungspumpe) Ansteuerung einer Umwälzpumpe im Heizkreis von Zentralheizungen
-* [dcf77](dcf77) Ermöglicht den Anschluss eines DCF77-Moduls am Controllerboard
