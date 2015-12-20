@@ -142,25 +142,10 @@ denn die Zahl der empfangenen Einsen muß gerade sein ([gerade Parität](http://
 Die in einer Minute erkannten Fehler werden in der Variablen dcf77error festgehalten. Die in dcf77-receiver.h definierten
 Fehlercodes können innerhalb einer Minute einzeln oder zusammen auftreten:
 
-''
-#define DCF77_NO_SIGNAL              0x80
-
-''
-
-''
-#define DCF77_ILLEGAL_PERIOD_LENGTH  0x40
-
-''
-
-''
-#define DCF77_ILLEGAL_PULSE_LENGTH   0x20
-
-''
-
-''
-#define DCF77_PARITY_ERROR           0x10
-
-''
+    #define DCF77_NO_SIGNAL              0x80
+    #define DCF77_ILLEGAL_PERIOD_LENGTH  0x40
+    #define DCF77_ILLEGAL_PULSE_LENGTH   0x20
+    #define DCF77_PARITY_ERROR           0x10
 
 Einmal pro Minute liegt daher entweder eine gültige Zeit oder ein Fehlercode vor, d.h. sobald eine Minute mit einem Empfangsfehler behaftet ist, wird 
 die ermittelte Zeitinformation verworfen.  Ein Fehlercode wird immer versendet - wenn der Parameter enable_error_reporting gesetzt ist-, die gültige Zeit nur,
