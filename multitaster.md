@@ -3,7 +3,7 @@
 Mit dem Multitaster können bis zu zehn unterschiedliche Tast-Events mit nur 1-2 Tastern realisiert werden. D.h. der Taster veränderte seine Funktion. 
 Der Multitaster sendet, wenn der Taster (taster_port) gedrückt werden, je nach Stellung der Potis (welches in der poti_gruppe definiert ist) mit einer seiner Gruppen (gruppe0 .. gruppe9). Die Skaleneinteilung ergibt sich aus den konfigurierten Gruppen (d.h. gruppen, die != 255 sind). Das multitaster-Device benötigt HCAN_HES_POTI_POS_CHANGED-Nachrichten und setzt daher auf dem poti-Device auf [poti](poti).
 
-Der Multitaster kann überall wie ein [:Device](/Device) [:taster](/taster) verwendet werden und wird ebenfalls über Feature-Bits konfiguriert.
+Der Multitaster kann überall wie ein [Device](Device) [taster](taster) verwendet werden und wird ebenfalls über Feature-Bits konfiguriert.
 
 
 **__Multitaster-Feature Bits (Aktivierung durch Setzen):__**
