@@ -1,7 +1,7 @@
 # Multitaster
 
 Mit dem Multitaster können bis zu zehn unterschiedliche Tast-Events mit nur 1-2 Tastern realisiert werden. D.h. der Taster veränderte seine Funktion. 
-Der Multitaster sendet, wenn der Taster (taster_port) gedrückt werden, je nach Stellung der Potis (welches in der poti_gruppe definiert ist) mit einer seiner Gruppen (gruppe0 .. gruppe9). Die Skaleneinteilung ergibt sich aus den konfigurierten Gruppen (d.h. gruppen, die != 255 sind). Der C1612multitaster-Patch benötigt HCAN_HES_POTI_POS_CHANGED-Nachrichten und setzt daher auf dem C1612poti-Patch auf [C1612poti](C1612poti).
+Der Multitaster sendet, wenn der Taster (taster_port) gedrückt werden, je nach Stellung der Potis (welches in der poti_gruppe definiert ist) mit einer seiner Gruppen (gruppe0 .. gruppe9). Die Skaleneinteilung ergibt sich aus den konfigurierten Gruppen (d.h. gruppen, die != 255 sind). Das multitaster-Device benötigt HCAN_HES_POTI_POS_CHANGED-Nachrichten und setzt daher auf dem poti-Device auf [poti](poti).
 
 Der Multitaster kann überall wie ein [:Device](/Device) [:taster](/taster) verwendet werden und wird ebenfalls über Feature-Bits konfiguriert.
 
@@ -11,10 +11,9 @@ Bit 0: 	Anstelle der normalen Entprellzeit von 30msec wird eine Entprellzeit von
 Bit 1: 	Konfiguration als Rollladentaster auf.
 Bit 2: 	Konfiguration als Rollladentaster ab.
 
-{{:patch:multitasteralsrollladentaster.jpg}}
+{{multitasteralsrollladentaster.jpg}}
+
 __Abbildung:__ Am Drehgeber (Poti) wird die Funktion des oberhalb liegenden Rollladenserienschalters eingestellt. 
-
-
 
 # EDS Konfiguration
 
@@ -39,6 +38,7 @@ __Abbildung:__ Am Drehgeber (Poti) wird die Funktion des oberhalb liegenden Roll
     set gruppe8 255
     set gruppe9 255
     exit
+    
     create multitaster
     set poti_gruppe 79
     set taster_port 21
