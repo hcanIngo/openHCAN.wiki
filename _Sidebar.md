@@ -42,7 +42,7 @@
       * [Bootloader](bootloader)
       * canix
       * controller1612
-      * userpanel
+      * [userpanel](userpanel)
       * [Devices](device)
       * [EDS - EEPROM Data System](eds)
     * [Patches](patch/index)
