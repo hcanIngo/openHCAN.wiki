@@ -12,7 +12,7 @@ __Ohne Helligkeitssensor (helligkeits_gruppe = 255):__
 Der Powerport wird bei Übereinstimmung mit einer der konfigurierten Zeitzonen geschaltet.
 
 __Automatik per Schalter de-/aktivieren:__
-Unter automatikEin_schalter_gruppe kann die Gruppe eines [C1612schalter](C1612schalter)-Devices eingetragen, falls die Powerport-Automatikfunktion per Schalter deaktivierbar sein soll.
+Unter automatikEin_schalter_gruppe kann die Gruppe eines [schalter](schalter)-Devices eingetragen, falls die Powerport-Automatikfunktion per Schalter deaktivierbar sein soll.
 
     ceate powerportAutomat
     set powerport_gruppe 115 #Licht
