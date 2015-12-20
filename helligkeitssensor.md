@@ -2,10 +2,13 @@ Realisierung eines Helligkeitssensors am C1612-Controllerboard. Es werden zyklis
 
 __Hardware__:
 Ein Spannungsteiler aus einen SFH300 (www.reichelt.de: SFH 300-3/4) und 47kOhm Widerstand wird an einem der AD Ports (IN8-IN15) am C1612-Board angeschlossen: SFH300-Emitter an Masse und den Kollektor an den AD Port. 47kOhm Widerstand an +5V und an den AD Port.
-{{:patch:phototransistorsfh300anschluss.png}}
+
+![phototransistorsfh300anschluss](https://cloud.githubusercontent.com/assets/4243148/11919413/64d22248-a752-11e5-83b5-96e3f26488d0.png)
+
 Der NPN-Fototransistor SFH 300-3/4 hat nur Emitter und Kollektor herausgeführt. Der kürzere Bauteilanschluss ist der Kollektor.
 Spektraler Bereich der Fotoempfindlichkeit: 450 ... 1100 nm
 
+Datenblatt: [SFH300_Datasheet.pdf](https://github.com/hcanIngo/openHCAN/files/67910/SFH300_Datasheet.pdf)
 
 # EDS Konfiguration
 
