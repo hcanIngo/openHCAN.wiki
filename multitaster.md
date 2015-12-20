@@ -11,7 +11,7 @@ Bit 0: 	Anstelle der normalen Entprellzeit von 30msec wird eine Entprellzeit von
 Bit 1: 	Konfiguration als Rollladentaster auf.
 Bit 2: 	Konfiguration als Rollladentaster ab.
 
-{{multitasteralsrollladentaster.jpg}}
+![multitasteralsrollladentaster](https://cloud.githubusercontent.com/assets/4243148/11919440/4ed16eda-a753-11e5-9538-abd42c6b9e62.jpg)
 
 __Abbildung:__ Am Drehgeber (Poti) wird die Funktion des oberhalb liegenden Rollladenserienschalters eingestellt. 
 
