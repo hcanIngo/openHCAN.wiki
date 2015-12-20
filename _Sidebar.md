@@ -49,6 +49,5 @@
     * [HCAN Protokoll](hcan-protocol)
 
 *  [HCAN Mailingliste](http://groups.google.com/group/hcan_list?hl=de)
-*  [openHCAN Mailingliste](http://groups.google.com/group/openhcan_list?hl=de)
-
+*  [openHCAN Mailingliste](https://groups.google.com/forum/?hl=de#!forum/openhcan)
 *  [openHCAN Webseite/Forum](http://openhcan.org)
