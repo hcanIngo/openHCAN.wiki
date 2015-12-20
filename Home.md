@@ -41,10 +41,17 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
     * HCAND_ADDRESS Environment Variable gibt die IP-Adresse des Rechners an, auf dem hcand und hcanaddressd laufen
     * telican Control-Modus: es koennen nun die Stati von Lampen, Reedkontakten, Rollaeden und Heizungen abgefragt und Lampen, Rollaeden und Heizungen gesteuert werden
 
-# New @ 2010
+# New @ 2010-2013
  * Funktionserweitungen für: 
-   * powerport
-   * zeitschaltuhr
-   * Taster
+   * [powerport](powerport)
+   * [zeitschaltuhr](zeitschaltuhr)
+   * [taster](taster)
  * Neue Devices: 
-   * 
+   * [schalter](schalter)
+   * [powerportAutomat](powerportAutomat)
+   * [rolladenAutomat](rolladenAutomat)
+   * [rolladenSchlitzpos](rolladenSchlitzpos)
+   * [helligkeitssensor](helligkeitssensor)
+   * [multitaster](multitaster)
+   * [poti](poti)
+   * [zentralheizungspumpe](zentralheizungspumpe)
