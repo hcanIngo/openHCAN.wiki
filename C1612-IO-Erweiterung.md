@@ -4,8 +4,8 @@ Verwendete Hardware: MCP23017-E/SP, 16 Bit I/O-Port-Expander mit I2C Schnittstel
 
 ##### Es gibt zwei Board-Typen:
 
-A: IO-Exp32-Board mit zwei MCP23017 und somit 32 Aus- oder Eingaben
-B: IN-Exp64-Board mit vier MCP23017 und somit 64 Eingaben
+- A: IO-Exp32-Board mit zwei MCP23017 und somit 32 Aus- oder Eingaben
+- B: IN-Exp64-Board mit vier MCP23017 und somit 64 Eingaben
 
 Ein I2C-Strang hat maximal 8 MCP23017-IC's (= 16 MCP23017-Ports).
 
