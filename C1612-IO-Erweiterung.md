@@ -58,6 +58,7 @@ Sollte ein MCP23017-IC mit der Initialisierung beim Systemstart des C1612-Contro
 
 
 ## EDS Konfiguration
+Beispiel für eine Konfiguration am C1612-Controllerboard mit einer 32-Out-Erweiterung:
 
     create ports
     set base 128       # Umwandlung auf Ingos Zaehlung der Pins
@@ -66,6 +67,9 @@ Sollte ein MCP23017-IC mit der Initialisierung beim Systemstart des C1612-Contro
     set expander2 255  # MCP-IC mit Adr 4 und 5: 64er Teil a) IN-Erweiterung existiert nicht
     set expander3 255  # MCP-IC mit Adr 6 und 7: 64er Teil b) IN-Erweiterung existiert nicht
     exit
+
+## EDS Konfiguration
+Beispiel für eine Konfiguration am C1612-Controllerboard mit einer 64-IN-Erweiterung:
 
     create ports
     set base 128       # Umwandlung auf Ingos Zaehlung der Pins
