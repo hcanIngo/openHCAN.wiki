@@ -1,16 +1,16 @@
 # Allgemeines
 
-Ein DCF77-Device erlaubt den Anschluß eines DCF77-Moduls (getestet wurde das Device mit einem [Modulbaustein von Conrad](http://www.conrad.de/goto.php?artikel=641138)). Damit kann ein HCAN-System auch ohne PC mit einer verläßlichen Zeitreferenz als Teil des [HCAN Real Time Systems ](/hcan_real_time_system) konfiguriert werden.
+Ein DCF77-Device erlaubt den Anschluß eines DCF77-Moduls (getestet wurde das Device mit einem [Modulbaustein von Conrad](http://www.conrad.de/goto.php?artikel=641138)). Damit kann ein HCAN-System auch ohne PC mit einer verläßlichen Zeitreferenz als Teil des [HCAN Real Time Systems ](hcan_real_time_system) konfiguriert werden.
 Das Device kann minütlich die via DCF77-Signal empfangene Zeitinformation in das HCAN System einspeisen.
 
-Die Implementierung basiert auf der Arbeit von Peter Dannegger in [DCF77 Uhr in C mit ATtiny26](http://www.mikrocontroller.net/topic/58769#456232) und der von Martin Haller in [:timeservice](/timeservice).
+Die Implementierung basiert auf der Arbeit von Peter Dannegger in [DCF77 Uhr in C mit ATtiny26](http://www.mikrocontroller.net/topic/58769#456232) und der von Martin Haller in [timeservice](timeservice).
 
 # Hardware
 
 Das DCF77-Modul besitzt 4 Kontakte, die wie im Bild unten dargestellt angeschlossen werden. Als Spannungsversorgung wird die 5V-Versorgung
 auf dem Controllerboard verwendet. Der unbeschaltete Ausgang ist der invertierte Ausgang. Der Ausgang des DCF77-Moduls kann direkt mit einem der Eingangsports des Controller1612-Boards verbunden werden.
 
-{{patch:dcf77-anschluesse.jpg}}
+![patch dcf77-anschluesse](https://cloud.githubusercontent.com/assets/4243148/11915885/f2660564-a6b9-11e5-994a-10a5c694bbad.jpg)
 
 Die Ausrichtung der Antenne sollte wie in [http://www.funkuhr.com/aufstellhilfe-fuer-funkuhren](http://www.funkuhr.com/aufstellhilfe-fuer-funkuhren) erfolgen.
 Bei den Arbeiten zu diesem Device hat sich empfohlen, den Empfangsbaustein in einem Abstand von ca. 1-3m von anderen 
