@@ -27,6 +27,6 @@ Folgende Devices existieren:
 * [poti](poti) Realisierung eines Drehgebers durch Auswertung der Position eines Potentiometers (z.B. zur Dimmersteuerung oder Multitasterwahl)
 * [schalter](schalter) Schalter statt Taster. Anwendungsbeispiele: 
   * Türschalter, Automatikmodus de-/aktivieren
-  * [Mini-Panasonic-Bewegungsmelder](Mini-Panasonic-Bewegungsmelder). 
+  * [Mini-Panasonic-Bewegungsmelder](Mini-Panasonic-Bewegungsmelder) 
 * [zentralheizungspumpe](zentralheizungspumpe) Ansteuerung einer Umwälzpumpe im Heizkreis von Zentralheizungen
 * [dcf77](dcf77) Ermöglicht den Anschluss eines DCF77-Moduls am Controllerboard
