@@ -12,22 +12,23 @@ Folgende Devices existieren:
 * [heizung](heizung)               steuert ein Heizkoerperventil                                     
 * [lichtzone](lichtzone)           komplexere Gruppensteuerung aenlich einem Treppenhausautomaten    
 * [reedkontakt](reedkontakt)       ueberwacht einen Kontakt, typischerweise ein Reed-Kontakt         
-* [rolladen](rolladen)             steuert einen Rolladen ueber zwei externe Relais                  
+* [rolladen](rolladen)             steuert einen Rolladen ueber zwei externe Relais
+* [Rolladenautomat](rolladenautomat)
 * [tempsensor](tempsensor)         liest Temperaturen aus DS1820 Temperatursensoren                  
 * [timeservice](timeservice)       Zeitdienst                                                                    
 * [zeitschaltuhr](zeitschaltuhr)   schaltet einen [powerport](powerport) zu gewissen Zeiten                       
 * [zeitzone](zeitzone)             bildet einen Zeitbereich mit Wochen- und Tageszeit ab                         
 * [dunstabzugport](dunstabzugport) steuert einen Dunstabzug in Abhaengigkeit von offenen Fenstern/Tueren         
 * [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Board)
-* [Helligkeitssensor](helligkeitssensor)
-* [Bewegungsmelder](bewegungsmelder)
-* [Multitaster](multitaster)
-* [Poti](poti)
-* [Schalter](schalter)
-* [Zentralheizungspumpe](zentralheizungspumpe)
-* [Rolladenautomat](rolladenautomat)
+* [helligkeitssensor](helligkeitssensor)
+* [bewegungsmelder](bewegungsmelder)
+* [multitaster](multitaster)
+* [poti](poti)
+* [schalter](schalter)
+* [zentralheizungspumpe](zentralheizungspumpe)
 
-* [UI-Gesamt-Heizpage](uigesheizpage)
-* [UI-Pulsgeber](uipulsgeber)
+
+* [uigesheizpage](uigesheizpage) UI-Gesamt-Heizpage
+* [uipulsgeber](uipulsgeber) UI-Pulsgeber
 
 Weitere Devices und oder Device-Erweiterungen befinden sich hier: [Patches](patch/index)
