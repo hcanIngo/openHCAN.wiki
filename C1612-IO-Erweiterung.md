@@ -1,4 +1,4 @@
-# IO-Erweiterung für ein C1612-Controllerboard
+# IO-Erweiterung für ein C1612-Controllerboard (ports-Device)
 
 Verwendete Hardware: MCP23017-E/SP, 16 Bit I/O-Port-Expander mit I2C Schnittstelle
 
