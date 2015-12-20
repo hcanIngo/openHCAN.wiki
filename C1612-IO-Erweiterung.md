@@ -57,8 +57,8 @@ Pinbelegung/Index-Belegung (Port-Index 16 ... 79). Die MCP23017-IC's liegen unte
 Sollte ein MCP23017-IC mit der Initialisierung beim Systemstart des C1612-Controllers als nicht erreichbar gemeldet werden, so kann mit der obigen Adressbelegung das ggf. defekte IC gezielt ausgetauscht werden.
 
 
-## EDS Konfiguration
-Beispiel für eine Konfiguration am C1612-Controllerboard mit einer 32er-Out-Erweiterung:
+## EDS Konfiguration (Beispiel 1)
+Konfiguration am C1612-Controllerboard mit einer 32er-Out-Erweiterung:
 
     create ports
     set base 128       # Umwandlung auf Ingos Zaehlung der Pins
@@ -68,8 +68,8 @@ Beispiel für eine Konfiguration am C1612-Controllerboard mit einer 32er-Out-Erw
     set expander3 255  # MCP-IC mit Adr 6 und 7: 64er Teil b) IN-Erweiterung existiert nicht
     exit
 
-## EDS Konfiguration
-Beispiel für eine Konfiguration am C1612-Controllerboard mit einer 64er-IN-Erweiterung:
+## EDS Konfiguration (Beispiel 2)
+Konfiguration am C1612-Controllerboard mit einer 64er-IN-Erweiterung:
 
     create ports
     set base 128       # Umwandlung auf Ingos Zaehlung der Pins
