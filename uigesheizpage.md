@@ -1,3 +1,5 @@
+# Userpanel Gesamt-Heiz-Page
+
 Diese zusätzliche Page im Userpanel (UI) ermöglicht die gleichzeitige Bedienung mehrerer Heizungen. Dazu ist im UI ein EDS-Objekt gesamt_heiz_page ergänzt. Die gesamt_heiz_page bietet die folgenden Funktionen:
 *  aus
 *  Frost. (Frostschutz)
