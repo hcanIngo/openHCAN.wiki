@@ -14,11 +14,13 @@ __Ein RolladenSchlitzpos-Objekt managt die Schlitzpositionsaufträge, wenn:__
     set modus 1
     set feature 0
     exit
+
     create rolladenSchlitzpos
     set reed0 4		
     set reed1 255
     set rolladen 9
     exit
+
     create rolladen
     set port_power 24
     set port_dir 25
