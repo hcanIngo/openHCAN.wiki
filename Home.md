@@ -42,4 +42,9 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
     * telican Control-Modus: es koennen nun die Stati von Lampen, Reedkontakten, Rollaeden und Heizungen abgefragt und Lampen, Rollaeden und Heizungen gesteuert werden
 
 # New @ 2010
- *  Devices-Zuwachs: 
+ * Funktionserweitungen für: 
+   * powerport
+   * zeitschaltuhr
+   * Taster
+ * Neue Devices: 
+   * 
