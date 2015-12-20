@@ -25,11 +25,11 @@ Folgende Devices existieren:
 * [bewegungsmelder](bewegungsmelder)
 * [multitaster](multitaster) Taster der abhängig von der Stellung des Poti-Drehgebers die entsprechend konfigurierten Funktionen ausführt
 * [poti](poti) Realisierung eines Drehgebers durch Auswertung der Position eines Potentiometers (z.B. zur Dimmersteuerung oder Multitasterwahl)
-* [schalter](schalter)
+* [schalter](schalter) Schalter statt Taster. Anwendungsbeispiele: Türschalter, Unterputzbewegungsmelder Pollin-Bewegungsmelder oder Panasonic-Bewegungsmelder. Zusätzlich ist es möglich den Schalter erst unterhalb einer konfigurierten Helligkeitsschwelle in Betrieb zu nehmen (z.B. um die Beleuchtung per Türschalter für eine Speisekammer mit Außenfenster automatisch zu steuern).
 * [zentralheizungspumpe](zentralheizungspumpe) Ansteuerung einer Umwälzpumpe im Heizkreis von Zentralheizungen
 * [dcf77](dcf77) Ermöglicht den Anschluss eines DCF77-Moduls am Controllerboard
 
 * [uigesheizpage](uigesheizpage) Userpanel gesamt_heiz_page zur komfortableren gleichzeitigen Bedienung mehrerer Heizungen
-* [uipulsgeber](uipulsgeber) UI-Pulsgeber
+* [uipulsgeber](uipulsgeber) Userpanel mit Drehimpulsgeber für die Tasten UP/DOWN und OK (Nur einspielen wenn die entsprechende Hardware verwendet wird!)
 
 Weitere Devices und oder Device-Erweiterungen befinden sich hier: [Patches](patch/index)
