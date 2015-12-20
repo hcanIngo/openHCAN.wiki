@@ -46,7 +46,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
    * [powerport](powerport)
    * [zeitschaltuhr](zeitschaltuhr)
    * [taster](taster)
- * Neue Devices: 
+ * Neue [Devices](Devices): 
    * [schalter](schalter)
    * [powerportAutomat](powerportAutomat)
    * [rolladenAutomat](rolladenAutomat)
