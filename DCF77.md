@@ -29,9 +29,9 @@ elektrischen Verbrauchern wie PC's zu platzieren.
     exit
 
 
-    | Feldname               | Bit | Beschreibung                                                                                                            | Belegung
-    | --------               | --- | ------------                                                                                                            | --------
-    | level                  |     | Priorität des Devices im HCAN RTS                                                                                          | 0..255, sinnvoll: 1..255
+    | Feldname               | Bit | Beschreibung                                                                                                                | Belegung
+    | --------               | --- | ------------                                                                                                                | --------
+    | level                  |     | Priorität des Devices im HCAN RTS                                                                                           | 0..255, sinnvoll: 1..255
     | takeover_time          |     | Zeitdauer in Sekunden, die das Device wartet, bis es selbst sendet - solange, bis ein Device mit niedrigerem Level sendet   | 0 .. 255, sinnvoll: 61..255
     | dummy0                 |     | nicht genutzter Eintrag für den Parameter *interval*, ist aus Kompatibilitätsgründen zu anderen Zeit-Devices definiert | 0 .. 255
     | port                   |     | Eingangsport, an dem das DCF77-Modul angeschlossen ist                                                                      | 0..15
@@ -84,7 +84,7 @@ eine Abtastfrequenz von 60 Hz einstellen. Jede Sekunde wird so auf 60 Ticks mit 
 
 Der Zusammenhang ist für 60 Ticks pro Sekunde ist für das Informationsbit '0' in Sekunde 21 nachfolgend dargestellt:
 
-{{:dcf77_second60.jpg}}
+![dcf77_second60](https://cloud.githubusercontent.com/assets/4243148/11914675/d5f764e6-a686-11e5-8d87-92cf33978512.jpg)
 
 Anmerkung:
 Die Größe 60 Ticks pro Sekunde ist ein Kompromiß aus dem Wunsch nach einer 
@@ -106,7 +106,7 @@ die Abtastung kleinen zeitlichen Schwankungen unterliegt, kann im Einzelfall:
 *  der 1->0 Flankenwechsel sofort erkannt werden, dafür aber der 0->1 verspätet (Variante 1) und liefert 7 Ticks.
 *  der 1->0 Flankenwechsel verspätet erkannt werden, dafür aber der 1->0 sofort (Variante 2) und liefert 5 Ticks.
 
-{{:dcf77_pulsabtastung.jpg}}
+![dcf77_pulsabtastung](https://cloud.githubusercontent.com/assets/4243148/11914674/d5f12194-a686-11e5-905c-0c79875cf554.jpg)
 
 Im Quellcode wird bei jeder Messung diese Fehlermöglichkeit, die für die Bestimmung der Puls- und Periodenlängen gleichermaßen gilt, durch den TICK_ERROR (d.h. durch eine erlaubte Abweichung um einen Tick) berücksichtigt. Diese Toleranz wird im folgenden Abschnitt vorausgesetzt.
 
@@ -177,7 +177,7 @@ Nach dem Einschalten wird das Modul auch bei guten Empfangsbedinungen mindestens
 Im Originalcode von Peter Dannegger ist die Abtastung auf 64 Ticks pro Sekunde ausgelegt.
 Dadurch gibt es einen Rundungsfehler, der durch einen längeren Tick am Ende der Sekunde korrigiert wird:
 
-{{:dcf77_second64.jpg}}
+![dcf77_second64](https://cloud.githubusercontent.com/assets/4243148/11914676/d5f9a5a8-a686-11e5-96a4-e62264e8f564.jpg)
 
 Auch diese Verlängerung des letzten Ticks weist bei beliebigem Wert für XTAL einen möglichen Rundungsfehler auf - 
 der Originalcode sieht deshalb für den letzten Tick einer Minute eine nochmals angepaßte Korrektur vor.
