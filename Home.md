@@ -6,7 +6,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 
 # New @ 2015:
-- Hostinterfaces-Ersatz durch den Bananapi ([Bananapi als Hostinterface](https://github.com/hcanIngo/openHCAN/wiki/bananapi-hi))
+- Hostinterfaces-Ersatz durch den Bananapi ([Bananapi als Hostinterface](bananapi-hi))
 - Openhab-Integration ([hcanhab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab))
 - Unterputz-Boards: 
   * [C1612-SMD](https://github.com/hcanIngo/openHCAN/wiki/controller_1612_smd)
