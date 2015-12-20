@@ -6,7 +6,8 @@ Diese Zeiten sind ueber bis zu 8 [Zeitzonen](zeitzone) definierbar.
 # EDS Konfiguration
 
     create zeitschaltuhr
-    set power_gruppe 17
+    set gruppe 17
+    set automatikEin_schalter_gruppe 255
     set zeitzone0_id 160
     set zeitzone1_id 255
     set zeitzone2_id 255
