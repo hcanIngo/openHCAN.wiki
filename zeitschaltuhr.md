@@ -6,7 +6,7 @@ Diese Zeiten sind ueber bis zu 8 [Zeitzonen](zeitzone) definierbar.
 # EDS Konfiguration
 
     create zeitschaltuhr
-    set gruppe 17
+    set power_gruppe 17
     set automatikEin_schalter_gruppe 255
     set zeitzone0_id 160
     set zeitzone1_id 255
@@ -34,7 +34,7 @@ Warmwasser-Umwaelzpumpe (angeschlossen an powerport 17) laufen.
 
 
     create zeitschaltuhr
-    set gruppe 6     # Weihnachtsdeko
+    set power_gruppe 6     # Weihnachtsdeko
     set automatikEin_schalter_gruppe 109
     set zeitzone0_id 27
     set zeitzone1_id 255
