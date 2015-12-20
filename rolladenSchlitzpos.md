@@ -1,10 +1,11 @@
-__Das Device rolladenSchlitzpos ermöglicht die folgende Funktionalität:__
+# Das Device rolladenSchlitzpos ermöglicht die folgende Funktionalität:
 Ist ein Rollladen geschlossen und wird dann ein Fenster geöffnet, so wird der Rollladen zum Lüften in Schlitzposition gefahren.
 Mit Schließen des Fensters wird der Rollladen automatisch wieder geschlossen.
 
 __Ein RolladenSchlitzpos-Objekt managt die Schlitzpositionsaufträge, wenn:__
 - ein Fensterreedkontakt einem Rollladen zugeordnet ist  oder
 - zwei Einzelfensterreedkontakte einem Rollladen zugeordnet sind.
+
 # EDS Konfiguration
 
     create reedkontakt
