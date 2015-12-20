@@ -14,21 +14,22 @@ Folgende Devices existieren:
 * [reedkontakt](reedkontakt)       ueberwacht einen Kontakt, typischerweise ein Reed-Kontakt         
 * [rolladen](rolladen)             steuert einen Rolladen ueber zwei externe Relais
 * [rolladenAutomat](rolladenAutomat) Rollläden zu gewünschter Zeit automatisch in eine beliebige Position bringen
+* [rolladenSchlitzpos](rolladenSchlitzpos) Geschlossene Rollläden automatisch in Lüften-/Schlitz-Position fahren, wenn ein zugehöriges Fenster geöffnet wird
 * [tempsensor](tempsensor)         liest Temperaturen aus DS1820 Temperatursensoren                  
 * [timeservice](timeservice)       Zeitdienst                                                                    
 * [zeitschaltuhr](zeitschaltuhr)   schaltet einen [powerport](powerport) zu gewissen Zeiten                       
 * [zeitzone](zeitzone)             bildet einen Zeitbereich mit Wochen- und Tageszeit ab                         
 * [dunstabzugport](dunstabzugport) steuert einen Dunstabzug in Abhaengigkeit von offenen Fenstern/Tueren         
 * [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Board)
-* [helligkeitssensor](helligkeitssensor)
+* [helligkeitssensor](helligkeitssensor) Sendet Helligkeitssensornachrichten auf den CAN-Bus
 * [bewegungsmelder](bewegungsmelder)
-* [multitaster](multitaster)
-* [poti](poti)
+* [multitaster](multitaster) Taster der abhängig von der Stellung des Poti-Drehgebers die entsprechend konfigurierten Funktionen ausführt
+* [poti](poti) Realisierung eines Drehgebers durch Auswertung der Position eines Potentiometers (z.B. zur Dimmersteuerung oder Multitasterwahl)
 * [schalter](schalter)
-* [zentralheizungspumpe](zentralheizungspumpe)
+* [zentralheizungspumpe](zentralheizungspumpe) Ansteuerung einer Umwälzpumpe im Heizkreis von Zentralheizungen
+* [dcf77](dcf77) Ermöglicht den Anschluss eines DCF77-Moduls am Controllerboard
 
-
-* [uigesheizpage](uigesheizpage) UI-Gesamt-Heizpage
+* [uigesheizpage](uigesheizpage) Userpanel gesamt_heiz_page zur komfortableren gleichzeitigen Bedienung mehrerer Heizungen
 * [uipulsgeber](uipulsgeber) UI-Pulsgeber
 
 Weitere Devices und oder Device-Erweiterungen befinden sich hier: [Patches](patch/index)
