@@ -19,6 +19,10 @@ Folgende Devices existieren:
 * [zeitzone](zeitzone)             bildet einen Zeitbereich mit Wochen- und Tageszeit ab                         
 * [dunstabzugport](dunstabzugport) steuert einen Dunstabzug in Abhaengigkeit von offenen Fenstern/Tueren         
 * [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Board)
-* [](helligkeitssensor)
+* [helligkeitssensor](helligkeitssensor)
+* [helligkeitssensor](helligkeitssensor)
+* [helligkeitssensor](helligkeitssensor)
+* [helligkeitssensor](helligkeitssensor)
+* [helligkeitssensor](helligkeitssensor)
 
 Weitere Devices und oder Device-Erweiterungen befinden sich hier: [Patches](patch/index)
