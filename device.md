@@ -23,7 +23,6 @@ Folgende Devices existieren:
 * [dunstabzugport](dunstabzugport) steuert einen Dunstabzug in Abhaengigkeit von offenen Fenstern/Tueren         
 * [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Board)
 * [helligkeitssensor](helligkeitssensor) Sendet Helligkeitssensornachrichten auf den CAN-Bus
-* [bewegungsmelder](bewegungsmelder)
 * [multitaster](multitaster) Taster der abhängig von der Stellung des Poti-Drehgebers die entsprechend konfigurierten Funktionen ausführt
 * [poti](poti) Realisierung eines Drehgebers durch Auswertung der Position eines Potentiometers (z.B. zur Dimmersteuerung oder Multitasterwahl)
 * [schalter](schalter) Schalter statt Taster. Anwendungsbeispiele: 
