@@ -18,6 +18,6 @@ Folgende Devices existieren:
 * [zeitschaltuhr](zeitschaltuhr)   schaltet einen [powerport](powerport) zu gewissen Zeiten                       
 * [zeitzone](zeitzone)             bildet einen Zeitbereich mit Wochen- und Tageszeit ab                         
 * [dunstabzugport](dunstabzugport) steuert einen Dunstabzug in Abhaengigkeit von offenen Fenstern/Tueren         
-* [IO-Erweiterung](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Board)
+* [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Board)
 
 Weitere Devices und oder Device-Erweiterungen befinden sich hier: [Patches](patch/index)
