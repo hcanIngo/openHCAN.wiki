@@ -29,8 +29,6 @@ Ein I2C-Strang hat maximal 8 MCP23017-IC's (= 16 MCP23017-Ports).
 
 Hier der Schaltplan: [io-expander32_eeprom_final_int.pdf](https://github.com/hcanIngo/openHCAN/files/67562/io-expander32_eeprom_final_int.pdf)
 
-TODO Beschreibung
-
 ### B: IN-Erweiterung für den Hutschienengehäusedeckel (Erweiterung um 64-Eingänge)
 
 Hier der Schaltplan: [io-expander64-4-osv.pdf](https://github.com/hcanIngo/openHCAN/files/67563/io-expander64-4-osv.pdf)
