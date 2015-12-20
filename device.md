@@ -13,7 +13,7 @@ Folgende Devices existieren:
 * [lichtzone](lichtzone)           komplexere Gruppensteuerung aenlich einem Treppenhausautomaten    
 * [reedkontakt](reedkontakt)       ueberwacht einen Kontakt, typischerweise ein Reed-Kontakt         
 * [rolladen](rolladen)             steuert einen Rolladen ueber zwei externe Relais
-* [Rolladenautomat](rolladenautomat)
+* [rolladenAutomat](rolladenAutomat)
 * [tempsensor](tempsensor)         liest Temperaturen aus DS1820 Temperatursensoren                  
 * [timeservice](timeservice)       Zeitdienst                                                                    
 * [zeitschaltuhr](zeitschaltuhr)   schaltet einen [powerport](powerport) zu gewissen Zeiten                       
