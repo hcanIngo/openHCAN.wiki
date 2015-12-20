@@ -12,5 +12,5 @@ Zusätzlich ist es möglich den Schalter erst unterhalb einer konfigurierten Hel
 
 
 **__Schalter-Feature Bits (Aktivierung durch Setzen):__**
-Bit 0: Invertiert den am port gelesenen Zustand
-Bit 1: Deaktiviert den internen Pullup am port
+- Bit 0: Invertiert den am port gelesenen Zustand
+- Bit 1: Deaktiviert den internen Pullup am port
