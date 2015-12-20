@@ -1,4 +1,4 @@
-# Allgemeines
+# Zeitschaltuhr
 
 Eine Zeitschaltuhr schaltet zu bestimmten Zeiten einen Powerport ein bzw. aus.
 Diese Zeiten sind ueber bis zu 8 [Zeitzonen](zeitzone) definierbar.
@@ -16,6 +16,7 @@ Diese Zeiten sind ueber bis zu 8 [Zeitzonen](zeitzone) definierbar.
     set zeitzone6_id 255
     set zeitzone7_id 255
     exit
+    
     create zeitzone
     set gruppe 160
     set day_pattern 62
@@ -27,3 +28,21 @@ Diese Zeiten sind ueber bis zu 8 [Zeitzonen](zeitzone) definierbar.
 
 Diese Beispielkonfiguration laesst jeden Werktag von 5:45 bis 6:00 die
 Warmwasser-Umwaelzpumpe (angeschlossen an powerport 17) laufen.
+
+
+
+
+    create zeitschaltuhr
+    set gruppe 6     # Weihnachtsdeko
+    set automatikEin_schalter_gruppe 109
+    set zeitzone0_id 27
+    set zeitzone1_id 255
+    set zeitzone2_id 255
+    set zeitzone3_id 255
+    set zeitzone4_id 255
+    set zeitzone5_id 255
+    set zeitzone6_id 255
+    set zeitzone7_id 255
+    exit
+
+Diese Beispielkonfiguration folgt der Zeitzoneneinstellung der zeitzone 27 und kann bei Bedarf ueber den Schalter 109 (automatikEin_schalter_gruppe) de-/aktiviert werden. 
