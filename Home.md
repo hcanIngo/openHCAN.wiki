@@ -5,16 +5,17 @@
 Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 
-# 2014/2015:
-## neu
+# New @ 2015:
 - Hostinterfaces-Ersatz durch den Bananapi ([Bananapi als Hostinterface](https://github.com/hcanIngo/openHCAN/wiki/bananapi-hi))
 - Openhab-Integration ([hcanhab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab))
 - Unterputz-Boards: 
   * [C1612-SMD](https://github.com/hcanIngo/openHCAN/wiki/controller_1612_smd)
   * [Rolladenboard](https://github.com/hcanIngo/openHCAN/wiki/rolladenboard)
 
-# 2013:
-## neu
+# New @ 2014:
+- DCF77-Modul für das C1612-Board
+
+# New @ 2013:
 - libhcandata: Implementiert Frame-Logging in HCAN Dump Files
 - [hcanswd](hcanswd): HCAN Storage Writer Daemon; zustaendig, um Frames zu loggen
 - [hcandq](hcandq): HCAN Data Query; ein Abfragetool, mit dem man die geloggten Frames gefiltert abrufen kann; ein Anwenungsbeispiel sind Temperatur-Graphiken
