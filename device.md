@@ -19,10 +19,15 @@ Folgende Devices existieren:
 * [zeitzone](zeitzone)             bildet einen Zeitbereich mit Wochen- und Tageszeit ab                         
 * [dunstabzugport](dunstabzugport) steuert einen Dunstabzug in Abhaengigkeit von offenen Fenstern/Tueren         
 * [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Board)
-* [helligkeitssensor](helligkeitssensor)
-* [helligkeitssensor](helligkeitssensor)
-* [helligkeitssensor](helligkeitssensor)
-* [helligkeitssensor](helligkeitssensor)
-* [helligkeitssensor](helligkeitssensor)
+* [Helligkeitssensor](helligkeitssensor)
+* [Bewegungsmelder](bewegungsmelder)
+* [Multitaster](multitaster)
+* [Poti](poti)
+* [Schalter](schalter)
+* [Zentralheizungspumpe](zentralheizungspumpe)
+* [Rolladenautomat](rolladenautomat)
+
+* [UI-Gesamt-Heizpage](uigesheizpage)
+* [UI-Pulsgeber](uipulsgeber)
 
 Weitere Devices und oder Device-Erweiterungen befinden sich hier: [Patches](patch/index)
