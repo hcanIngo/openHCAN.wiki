@@ -1,0 +1,16 @@
+Ein Schalter ist einem Taster sehr ähnlich. Ein Schalter wird im Gegensatz zu einem Taster nach Betätigung nicht automatisch wieder in seine ursprünglich Lage zurückgeführt.
+Anwendungsbeispiele: Türschalter, Unterputzbewegungsmelder [Pollin-Bewegungsmelder](Pollin-Bewegungsmelder) oder [Panasonic-Bewegungsmelder](Panasonic-Bewegungsmelder).
+Zusätzlich ist es möglich den Schalter erst unterhalb einer konfigurierten Helligkeitsschwelle in Betrieb zu nehmen (z.B. um die Beleuchtung per Türschalter für eine Speisekammer mit Außenfenster automatisch zu steuern).
+
+# EDS Konfiguration
+
+    create schalter
+    set port 14
+    set feature 1 #invertieren
+    set gruppe 45
+    exit
+
+
+**__Schalter-Feature Bits (Aktivierung durch Setzen):__**
+Bit 0: Invertiert den am port gelesenen Zustand
+Bit 1: Deaktiviert den internen Pullup am port
