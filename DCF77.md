@@ -39,7 +39,7 @@ elektrischen Verbrauchern wie PC's zu platzieren.
     | id                     |     | ID des Moduls, wird bei der Fehlerausgabe mitgesendet                                                                       | 0 .. 255
     | enable_error_reporting |     | '0': keine Fehlerangaben, '1..255': Fehlercodes werden ggf. im Minutentakt gesendet.                                        | 0..255
 
-Der für ein [:timeservice](/timeservice)-Device definierte Parameter *interval* ist für das DCF77-Modul entfallen, da das Modul nur minütlich senden kann.
+Der für ein [timeservice](timeservice)-Device definierte Parameter *interval* ist für das DCF77-Modul entfallen, da das Modul nur minütlich senden kann.
 Eine weitere Einschränkung des Sendeintervalls scheint nicht sinnvoll. Der Parameter dummy0 repräsentiert den weggelassenen Parameter *interval*, der auf diese Weise ohne Änderung der Struktur nachträglich eingefügt werden könnte.
 
 Die Ausgabemögichkeit via *monitor_port* dient einfachen optischen Rückmeldung, ob das Modul das DCF77-Signal erkennt bzw. ob das Modul anders platziert oder die Antenne anders ausgerichtet werden muß.
@@ -149,7 +149,7 @@ Fehlercodes können innerhalb einer Minute einzeln oder zusammen auftreten:
 
 Einmal pro Minute liegt daher entweder eine gültige Zeit oder ein Fehlercode vor, d.h. sobald eine Minute mit einem Empfangsfehler behaftet ist, wird 
 die ermittelte Zeitinformation verworfen.  Ein Fehlercode wird immer versendet - wenn der Parameter enable_error_reporting gesetzt ist-, die gültige Zeit nur,
-wenn die Voraussetzungen gegeben sind (siehe [HCAN Real Time Systems ](/hcan_real_time_system)).
+wenn die Voraussetzungen gegeben sind (siehe [HCAN Real Time Systems](HCAN Real Time System)).
 
 Nach dem Einschalten wird das Modul auch bei guten Empfangsbedinungen mindestens für die erste Minute einen Empfangsfehler feststellen und für enable_error_reporting > 0 auch ausgeben: 
 
