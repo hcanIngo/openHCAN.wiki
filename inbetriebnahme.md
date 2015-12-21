@@ -19,20 +19,18 @@ Infos, ueber Bezugsquellen von Platinen, Starterkit, Bauteilen etc finden
 sich auf der [Bezugsquellen-Seite](bezugsquellen).
 
 **Hinweis zum Starterkit:**
-Beim Starterkit sind sowohl das Hostinterface als auch der Controller und das Bedienfeld komplett vorbereitet. In diesem Falle koennen
-alle Kapitel bis auf "Inbetriebnahme der HCAN Tools auf dem PC" uebersprungen werden.
+Beim Starterkit sind sowohl das Hostinterface als auch der Controller und das Bedienfeld komplett vorbereitet. In diesem Falle koennen alle Kapitel bis auf "Inbetriebnahme der HCAN Tools auf dem PC" uebersprungen werden.
 
 # Linux-seitige Vorbereitungen
 
 Zuerst muss eine Entwicklungsumgebung (womit hier keine IDE gemeint ist)
 exisitieren, dazu gehoeren die gcc/g++ Toolchain fuer die PC-seitigen
-Compilierlaeufe und die avr-gcc Toolchain fuer die Atmega's.  Erstere kann man
-sich sparen, wenn man die hcan-tools als Debian Paket installiert, wovon im
-Folgenden ausgegangen wird. Desweiteren werden uisp und ein passendes
+Compilierlaeufe und die avr-gcc Toolchain fuer die Atmega's. Desweiteren werden uisp und ein passendes
 [Programmierkabel](isp) benoetigt. 
 
 hcan-tools installieren:
-    dpkg -i hcan-tools_xxx.deb
+   * https://github.com/hcanIngo/openHCAN.git clonen
+   * make ausführen
 
 ein Terminal-Programm (minicom oder kermit) installieren:
     $ apt-get install minicom
