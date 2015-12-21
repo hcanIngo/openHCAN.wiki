@@ -1,7 +1,7 @@
 # Benoetigte Elektronik und Software
 
 
-*  ein Debian/Ubuntu -Linux System mit USB Anschluss
+*  ein Debian/Ubuntu -Linux System
 
 *  das [Hostinterface-v02](hostinterface_v02) (im Folgenden HI genannt), oder [Bananapi als Hostinterface](bananapi-hi), fertig aufgebaut
 
