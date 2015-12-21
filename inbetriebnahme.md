@@ -1,11 +1,9 @@
 # Benoetigte Elektronik und Software
 
 
-*  ein Debian 5.0 (lenny) System mit USB Anschluss
+*  ein Debian/Ubuntu -Linux System mit USB Anschluss
 
-*  das [Hostinterface-v02](hostinterface_v02) (im Folgenden HI genannt), fertig aufgebaut
-
-*  ein USB-Kabel
+*  das [Hostinterface-v02](hostinterface_v02) (im Folgenden HI genannt), oder [Bananapi als Hostinterface](bananapi-hi), fertig aufgebaut
 
 *  einen [Controller-1612](controller_1612) (im Folgenden Controller genannt), fertig aufgebaut
 
