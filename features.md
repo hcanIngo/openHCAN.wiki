@@ -1,6 +1,5 @@
 # Ziele
 
-
 *  Guenstiger als z.B. EIB
     * die Arbeitszeit wird nicht gerechnet
     * keine Kosten fuer Aprobationen wie EMV, CE etc
@@ -26,52 +25,35 @@ Eine HCAN-Installation ermoeglicht folgendes:
 
 ## Schalten von Licht und Steckdosen
 
-
 *  einfache Schaltung per Taster
-
 *  Gruppenschaltung per Taster
-
 *  Treppenhaus-Automatik (Timer) Schaltung
-
 *  Virtuelle Taster ueber Bedienfelder
 
 ## Steuern von Rollaeden
 
-
 *  Steuern von Rollaeden ueber Taster und Bedienfelder
-
 *  bisher zeitliche Steuerung z.B. ueber PC
 
 ## Regelung von Raumtemperaturen
 
-
 *  Steuern von Heizkoerperventilen ueber Stellglieder (z.B. Heimeier EMO-TEC 24V)
-
 *  Regeln von Raumtemperaturen im Automatik, Thermostat- und "Manuell"-Modus
-
 *  Einstellen des Modus und der Parameter ueber die Bedienfelder
-
 *  automatisches Erkennen von offenden Fenstern ueber Reedkontakte; Ventil wird geschlossen
 
 ## Informationen ueber die Bedienfelder
 
-
 *  Zimmertemperaturen
-
 *  Aussentemperatur
-
 *  Abfrage von offenen Fenstern
 
 ## PC Tools
 
-
 *  Loggen von HCAN Frames auf dem Bus
-
 *  Flexible Abfragen, um z.B. Temperatur-Graphiken zu erstellen
 
 # Nachteile
 
-
 *  Pflege und Wartung in Eigenverantwortung
-
 *  komplexes System birgt mehr Risiken als eine klassische Elektrik
