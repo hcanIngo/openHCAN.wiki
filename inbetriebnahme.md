@@ -28,7 +28,7 @@ exisitieren, dazu gehoeren die gcc/g++ Toolchain fuer die PC-seitigen
 Compilierlaeufe und die avr-gcc Toolchain fuer die Atmega's. Desweiteren werden uisp und ein passendes
 [Programmierkabel](isp) benoetigt. 
 
-[HCAN-Dienste](hcan-tools) installieren
+[HCAN-Dienste installieren](hcan_tools)
 
 ein Terminal-Programm (minicom oder kermit) installieren:
     $ apt-get install minicom
