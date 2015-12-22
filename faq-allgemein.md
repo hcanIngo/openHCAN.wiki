@@ -152,4 +152,4 @@ Auszug aus dem GPL-Disclaimer:
 
 **Q: Gibt es ein Starterkit? Kann man gefertigte Platinen beziehen?**
 
-Ja. Siehe [Bezugsquellen](bezugsquellen)
+Siehe [Bezugsquellen](bezugsquellen)
