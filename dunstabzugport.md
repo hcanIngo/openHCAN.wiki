@@ -20,10 +20,10 @@ die Dunstabzugshaube Strom bekommt.
     exit
 
 
-    | Feldname          | Bit | Beschreibung                                          
-    | --------          | --- | ------------                                           
-    | port              |     | Ausgang, an dem das Relais angeschlossen ist           
-    | reed_gruppe0      |     | Reekontakt-Gruppe                                      
-    | reed_gruppe1      |     | Reekontakt-Gruppe                                      
-    | freischalt_taster |     | Taster, der eine temporaere Freischaltung ermoeglicht  
-    | freischalt_zeit   |     | Anzahl der Minuten der Freischaltung                   
+Feldname          | Bit | Beschreibung                                          
+--------          | --- | ------------                                           
+port              |     | Ausgang, an dem das Relais angeschlossen ist           
+reed_gruppe0      |     | Reekontakt-Gruppe                                      
+reed_gruppe1      |     | Reekontakt-Gruppe                                      
+freischalt_taster |     | Taster, der eine temporaere Freischaltung ermoeglicht  
+freischalt_zeit   |     | Anzahl der Minuten der Freischaltung
