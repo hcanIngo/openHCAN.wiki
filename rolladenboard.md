@@ -19,51 +19,31 @@ Die Spannungsversorgung erfolgt über den HCAN Bus. Die Optokoppler erkennen die
 # Anschlüsse
 
 Links:
-
 *  CAN-H
-
 *  CAN-L
-
 *  GND
-
 *  +12V oder 24V
 
 Rechts:
-
 *  Taster1
-
 *  Taster2
-
 *  Phase
-
 *  Phase
-
 *  Null
-
 *  Schutzleiter
-
 *  Schutzleiter
-
 *  Null
-
 *  Motor1
-
 *  Motor2
 
 Die obersten 3 sind das Kabel zum Taster, die 2. 3 sind die Versorgung und die unteren 4 der Rohrmotor.
 
 ISP:
-
 *  MOSI
-
 *  MISO
-
 *  SCK
-
 *  RESET
-
 *  +5V
-
 *  GND
 
 Es kann noch ein 1Wire Sensor bestückt werden.
