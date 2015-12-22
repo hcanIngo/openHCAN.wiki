@@ -25,8 +25,8 @@ Damit koennen nun nur root und Benutzer der Gruppe hcanhi auf das Hostinterface 
 
 # Serien-Nummer des Hostinterface setzen bzw. ermitteln
 
-//Hinweis: bei den Hostinterfaces eines HCAN Starterkits ist bereits eine Seriennummer
-gesetzt.//
+_Hinweis: bei den Hostinterfaces eines HCAN Starterkits ist bereits eine Seriennummer
+gesetzt._
 
 Das Zuweisen einer Seriennummer geschieht mit dem Tool *ftdi-eeprom*, welches unter
 Debian wie gewohnt ueber das APT System installiert werden kann:
