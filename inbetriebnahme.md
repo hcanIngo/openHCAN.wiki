@@ -1,18 +1,11 @@
 # Benoetigte Elektronik und Software
 
-
 *  ein Debian/Ubuntu -Linux System
-
 *  das [Hostinterface-v02](hostinterface_v02) (im Folgenden HI genannt), oder [Bananapi als Hostinterface](bananapi-hi), fertig aufgebaut
-
 *  einen [Controller-1612](controller_1612) (im Folgenden Controller genannt), fertig aufgebaut
-
 *  ein Labor- oder sonstiges Netzteil, das 24V von sich gibt
-
 *  Einige Kabel, 2 Stueck 120Ohm Abschlusswiderstaende fuer den CAN-Bus
-
 *  Multimeter und ggfls weiteres Messequipment
-
 *  viel viel Geduld (HCAN ist kein Fertig-Produkt ;-))
 
 Infos, ueber Bezugsquellen von Platinen, Starterkit, Bauteilen etc finden
@@ -150,13 +143,9 @@ gueltigen Tips mehr geben!
 
 Folgende Tools werden benoetigt:
 
-
 *  [hcand](hcand): ueber ihn kommunizieren alle hcan Tools
-
 *  [hcanhid](hcanhid): er transportiert Frames zwischen dem HI und dem hcand hin und her
-
 *  [hcanaddressd](hcanaddressd): er weist [telican](telican) dynamisch eine Absender-Adresse zu (es kann auch bei jedem Aufruf manuell eine Absender-Adresse gesetzt werden, das ist reine Bequemlichkeit)
-
 *  [telican](telican): das Administrationswerkzeug; es kann unter anderem auch die PC Uhrzeit auf den Bus schreiben
 
 Die Daemons werden in folgender Reihenfolge gestartet:
@@ -234,10 +223,8 @@ die main.hex-Datei, die zuvor compiliert wurde, benoetigt.
 
     $ telican -c 300 -e "flash main.hex"
     main.hex read; size = 13242 bytes.
-
-* **************************************************************************
-
-* *************************
+    ***************************************************************************
+    **************************
     > quit
     $ 
 
@@ -255,10 +242,8 @@ und erst danach die Adresse und den Boardtyp ändern, oder
 
     $ telican --arch=atmega32 --ignore-type -c `<addresse>` -e "flash main.hex"
     main.hex read; size = 13242 bytes.
-
-* **************************************************************************
-
-* *************************
+    ***************************************************************************
+    **************************
     > quit
     $ 
 
