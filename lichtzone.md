@@ -77,14 +77,14 @@ Es gibt 2 Wertebereiche:
 
 Beim Minuten-Wertebereich ist der MSB-Bit 0, beim Sekunden-Wertebereich 1 (-> Offset 128). Beispiel:
 
-    | gewuenschte Timer-Zeit | einzustellender Wert  
-    | ---------------------- | --------------------  
-    | 1 min                  | 1                     
-    | 5 min                  | 5                     
-    | 127 min                | 127                   
-    | 1 sec                  | 128 + 1 = 129         
-    | 127 sec                | 128 + 127 = 255       
-    | 128 sec                | geht nicht !         
+gewuenschte Timer-Zeit | einzustellender Wert  
+---------------------- | --------------------  
+1 min                  | 1                     
+5 min                  | 5                     
+127 min                | 127                   
+1 sec                  | 128 + 1 = 129         
+127 sec                | 128 + 127 = 255       
+128 sec                | geht nicht !         
 
 ### Extended-On
 
