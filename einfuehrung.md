@@ -24,6 +24,6 @@ funktionieren Licht, Rollaeden, Heizung etc weiterhin.
 # Motivation
 
 HCAN wurde aus der Motivation heraus entwickelt, eine freie (im Gegensatz zu
-einer proprietaeren) Hausautomatisierung zu realisieren. Primaer entwickln es 
+einer proprietaeren) Hausautomatisierung zu realisieren. Primaer entwickeln es 
 seine Mitglieder fuer ihr eigenes Haus; dem OpenSource Gedanken folgend ist es unter der GNU
 Public License veroeffentlicht.
