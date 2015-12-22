@@ -21,7 +21,7 @@ PC                                 | Betriebssystem: Windows 7, Browser: Opera 1
 # Kompatibilität der hcanweb.apk
 
 Hardwarebeschreibung       | Softwarebeschreibung                     | Kompatibilität
---------------------       | --------------------                     | 
+--------------------       | --------------------                     | -
 Smartphone: Galaxy S2      | Betriebssystem: CM 10.2 (Android 4.3.1)  | vollständig
 Smartphone: Galaxy S2      | Betriebssystem: CM 11 (Android 4.4.2)    | Wischen-Rechts/Links für den Seitenwechsel ist nicht zufriedenstellend und HTML5 für das Auswählen der lokalen installation.xml geht nicht 
 Smartphone: Galaxy S3 mini | Betriebssystem: Original (Android 4.1.2) | Das Auswählen der lokalen installation.xml geht nicht (angebotene Dateibrowser ungeeignet)    
