@@ -239,7 +239,8 @@ Zur Abhilfe gibt es 2 Möglichkeiten:
 und erst danach die Adresse und den Boardtyp ändern, oder
 
 2. die telican Parameter folgender Maßen erweitern:
-   telican --arch=atmega32 --ignore-type -c 300 -e "flash main.hex"
+
+    telican --arch=atmega32 --ignore-type -c 300 -e "flash main.hex"
  
 
 Nun sollten keine CRC16 Meldungen mehr auf dem Bus auftauchen, und der
