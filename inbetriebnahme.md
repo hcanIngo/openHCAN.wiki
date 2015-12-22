@@ -28,7 +28,7 @@ exisitieren, dazu gehoeren die gcc/g++ Toolchain fuer die PC-seitigen
 Compilierlaeufe und die avr-gcc Toolchain fuer die Atmega's. Desweiteren werden uisp und ein passendes
 [Programmierkabel](isp) benoetigt. 
 
-hcan-tools installieren:
+[hcan-tools](Dienste) installieren:
    * https://github.com/hcanIngo/openHCAN.git clonen
    * make ausführen
 
