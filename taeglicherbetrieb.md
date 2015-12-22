@@ -1,13 +1,13 @@
 # HCAN im taeglichen Betrieb
 
-Im Folgenden beschreibe ich ein paar Dinge um HCAN, die den taeglichen
+Im Folgenden sind ein paar Dinge um HCAN beschrieben, die den taeglichen
 Betrieb umfassen.
 
 # Daemons
 
-//Hinweis: Die Daemons auf dem PC sind nicht wirklich betriebsrelevant - 
-sie sind nur fuer die Administration und fuer "Spielereien" vom PC aus
-relevant. Der Bus mit den Boards selbst ist autonom und unabhaengig.//
+_Hinweis: Die Daemons auf dem PC sind nicht wirklich betriebsrelevant - _
+_sie sind nur fuer die Administration und fuer "Spielereien" vom PC aus_
+_relevant. Der Bus mit den Boards selbst ist autonom und unabhaengig._
 
 Sofern man einen Server 24x7 laufen hat, bietet sich es sich an, die
 verschiedenen HCAN Daemons ueber den init Prozess starten und ueberwachen zu
@@ -31,7 +31,7 @@ In diesem Falle laesst sich [hcanhid](hcanhid) nicht starten, was ueblicherweise
 fehlenden /dev/ttyUSB0 liegt. Damit man solche und andere (hoffentlich
 seltenen) Probleme mitbekommt, empfehle ich [check_hcan](check_hcan) in Verbindung mit
 Nagios [http://www.nagios.org](http://www.nagios.org). Nagios kann so konfiguriert werden, dass er
-EMails oder SMS bei Probleme versendet.
+E-Mails oder SMS bei Probleme versendet.
 
 Auf der Seite [hcanhid-udev](hcanhid-udev) ist beschrieben, wie man das udev System passend konfiguriert,
 so dass das Hostinterface immer unter einem festen Device-Namen erscheint. Dann sieht
