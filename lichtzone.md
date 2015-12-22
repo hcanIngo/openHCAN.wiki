@@ -69,10 +69,7 @@ Fuer eine Treppenhaus-Schaltung kann der Timer verwendet werden; wenn er nicht v
 wird, so ist im Feld *timer_delay* der Wert 0 einzutragen.
 
 Es gibt 2 Wertebereiche: 
-
-
 *  1..127 Minuten
-
 *  1..127 Sekunden
 
 Beim Minuten-Wertebereich ist der MSB-Bit 0, beim Sekunden-Wertebereich 1 (-> Offset 128). Beispiel:
@@ -92,8 +89,6 @@ Der Nachteil einer Treppenhaus/Timer-Schaltung ist, dass man staendig das Licht
 wieder einschalten muss, beispielsweise beim Arbeiten oder Putzen. Dafuer gibt
 es das "Extended-On" Feature - man drueckt den (als Toggle konfigurierten)
 Taster 3 Mal schnell hintereinander (3-fach Click). Dann bleibt das Licht fuer
-max 4 Stunden an.  Ein weiterer Tastendruck schaltet es wieder aus. Durch den
+max. 4 Stunden an.  Ein weiterer Tastendruck schaltet es wieder aus. Durch den
 4h-Timeout kostet es auch nicht so viel Strom, wenn man es (dann natuerlich aus
 Gewohnheit) nicht ausschaltet.
-
-
