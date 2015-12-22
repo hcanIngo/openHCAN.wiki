@@ -37,19 +37,10 @@ grosses Problem!
 **Q: Warum gibt es keine Dimmer, keine IR-Fernbedienung, keine Pizzaofen-
 Anbindung und auch keinen HCAN-MP3-Wecker?**
 
-Weil ich HCAN in meiner Freizeit entwickle und diese auch nur begrenzt ist! Das
+Weil HCAN in der Freizeit einiger weniger entwicklt wird und diese auch nur begrenzt ist! Das
 eine oder andere koennte in den naechsten Jahren sicher dazukommen!
 
 HCAN ist Opensource, feel free :-)
-
-**Q: Warum gibt es noch keine GUI?**
-
-Siehe vorige Frage; Du kannst aber gerne eine GUI mit Deinem persoenlichen
-Vorlieben in Deiner Lieblingssprache unter Deinem Lieblings-OS selbst schreiben:
-die HCAN Frames werden auf dem PC ueber UDP/IP uebertragen; jede aktuelle
-Sprachumgebung sollte Netzwerkprogrammierung ermoeglichen.
-
-Wie es genau funktioniert: HCAN ist Opensource, feel free :-)
 
 **Q: Muss denn ein Linux Server laufen, damit der Hausbus funktioniert ?**
 
@@ -148,7 +139,7 @@ solltest Du diese weitreichende Entscheidung nochmal ueberdenken!
 
 **ACHTUNG: 
 
-Ich kann und werde selbstverstaendlich keinerlei Haftung uebernehmen. Wenn Dein
+Hier kann und wird selbstverstaendlich niemand Haftung uebernehmen. Wenn Dein
 Haus dunkel ist, ist es Dein persoenliches Problem, das Du persoenlich zu
 verantworten hast!**
 
