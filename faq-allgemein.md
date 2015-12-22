@@ -52,8 +52,8 @@ Allerdings wird ein Rechner oder Server zur Konfiguration, Wartung etc.
 benoetigt. Er muss aber nicht die ganze Zeit laufen.
 
 Einziges Problem: Da der Hausbus auf eine genaue Zeit/Datums-Referenz
-angewiesen ist, und diese Funktion normalerweise der Time-Daemon (//telican
---timed//) erledigt, sollte man noch einen Zeitgeber bauen und an den Bus
+angewiesen ist, und diese Funktion normalerweise der Time-Daemon (telican
+--timed) erledigt, sollte man noch einen Zeitgeber bauen und an den Bus
 anschliessen, sofern man keinen Server durchlaufen lassen moechte.
 
 Die Controller, die die Backup-Time-Services anbieten, verlieren bei
