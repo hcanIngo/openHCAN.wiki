@@ -240,14 +240,21 @@ und erst danach die Adresse und den Boardtyp ändern, oder
 
 2. die telican Parameter folgender Maßen erweitern:
 
-    
+    $ telican -c 300 -e "flash main.hex"
+    main.hex read; size = 13242 bytes.
+    ***************************************************************************
+    **************************
+    > quit
+    $ 
+ 
+   
     $ telican --arch=atmega32 --ignore-type -c 300 -e "flash main.hex"
     main.hex read; size = 13242 bytes.
     ***************************************************************************
     **************************
     > quit
     $ 
-
+ 
 
 Nun sollten keine CRC16 Meldungen mehr auf dem Bus auftauchen, und der
 Controller die Firmware erfolgreich geladen haben. Ergebnis pruefen:
