@@ -12,15 +12,12 @@ Mit der hier vorgestellten Lösung wird die HCAN-Homeautomation um ein Webinterf
 ### Voraussetzung
 
 *  Für den Client: HTML5
-
 *  Für den C1612-Server: C1612-Board + ENC28J60-Mini-3-3V-5V-Ethernet-Module ([Anbieterbeispiel](http://www.komputer.de/zen/index.php?main_page=product_info&cPath=22&products_id=207))
 
 ### Download
 
 *  hcanweb.apk für ein Anroid-Smartphone [hcanweb-1.1b.apk.zip](https://github.com/hcanIngo/openHCAN/files/67561/hcanweb-1.1b.apk.zip) oder 
-
 *  app.zip um für z.B. einen HTML5 fähigen Internetbrowser [app_1.1b.zip](https://github.com/hcanIngo/openHCAN/files/67559/app_1.1b.zip) und 
-
 *  C1612-Server-Firmware [c1612server_atmega466.hex.zip](https://github.com/hcanIngo/openHCAN/files/67560/c1612server_atmega466.hex.zip)
 
 
@@ -31,16 +28,13 @@ Nach Verdrahtung des ENC28J60-Mini-3-3V-5V-Ethernet-Module an das C1612-Board [V
 ### Installation des hcanweb-Client
 
 *  hcanweb.apk kann z.B. per QR-Code ![qr-code-hcanweb](https://cloud.githubusercontent.com/assets/4243148/11914689/d67fbe86-a686-11e5-9f5a-8327b010147d.png) heruntergeladen und installiert werden (getestet auf dem Galaxy S2 mit CM 10.2)
-
 *  Alternative: app.zip nach dem Herunterladen entpacken und die index.html mit einem HTML5-fähigen Browser öffnen
 
 
 ### Einrichten des hcanweb-Client
 
 *  C1612-Server-IP in den Einstellungen eintragen
-
 *  installation.xml laden (enthält den Teil eurer Anlage, der über die App bedienbar sein soll)
-
 *  ggf. Filter festlegen (z.B. EG,OG,--, wobei -- nicht filtert und EG nach Erdgeschoß)
 
 ![screenshot_hcanweb_einstellungen](https://cloud.githubusercontent.com/assets/4243148/11914690/d68484ac-a686-11e5-8c64-b05c12ef278a.png)
