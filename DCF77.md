@@ -29,15 +29,15 @@ elektrischen Verbrauchern wie PC's zu platzieren.
     exit
 
 
-    | Feldname               | Bit | Beschreibung                                                                                                                | Belegung
-    | --------               | --- | ------------                                                                                                                | --------
-    | level                  |     | Priorität des Devices im HCAN RTS                                                                                           | 0..255, sinnvoll: 1..255
-    | takeover_time          |     | Zeitdauer in Sekunden, die das Device wartet, bis es selbst sendet - solange, bis ein Device mit niedrigerem Level sendet   | 0 .. 255, sinnvoll: 61..255
-    | dummy0                 |     | nicht genutzter Eintrag für den Parameter *interval*, ist aus Kompatibilitätsgründen zu anderen Zeit-Devices definiert | 0 .. 255
-    | port                   |     | Eingangsport, an dem das DCF77-Modul angeschlossen ist                                                                      | 0..15
-    | monitor_port           |     | Ausgabeport zur Empfangskontrolle                                                                                           | 0 ..11, bei Werten über 11 wird der Parameter ignoriert.
-    | id                     |     | ID des Moduls, wird bei der Fehlerausgabe mitgesendet                                                                       | 0 .. 255
-    | enable_error_reporting |     | '0': keine Fehlerangaben, '1..255': Fehlercodes werden ggf. im Minutentakt gesendet.                                        | 0..255
+Feldname               | Bit | Beschreibung                                     | Belegung
+--------               | --- | ------------                                     | --------
+level                  |     | Priorität des Devices im HCAN RTS                | 0..255, sinnvoll: 1..255
+takeover_time          |     | Zeitdauer in Sekunden, die das Device wartet, bis es selbst sendet - solange, bis ein Device mit niedrigerem Level sendet   | 0 .. 255, sinnvoll: 61..255
+dummy0                 |     | nicht genutzter Eintrag für den Parameter *interval*, ist aus Kompatibilitätsgründen zu anderen Zeit-Devices definiert | 0 .. 255
+port                   |     | Eingangsport, an dem das DCF77-Modul angeschlossen ist     | 0..15
+monitor_port           |     | Ausgabeport zur Empfangskontrolle                          | 0 ..11, bei Werten über 11 wird der Parameter ignoriert.
+id                     |     | ID des Moduls, wird bei der Fehlerausgabe mitgesendet      | 0 .. 255
+enable_error_reporting |     | '0': keine Fehlerangaben, '1..255': Fehlercodes werden ggf. im Minutentakt gesendet.       | 0..255
 
 Der für ein [timeservice](timeservice)-Device definierte Parameter *interval* ist für das DCF77-Modul entfallen, da das Modul nur minütlich senden kann.
 Eine weitere Einschränkung des Sendeintervalls scheint nicht sinnvoll. Der Parameter dummy0 repräsentiert den weggelassenen Parameter *interval*, der auf diese Weise ohne Änderung der Struktur nachträglich eingefügt werden könnte.
@@ -62,11 +62,9 @@ Im Signal leitet der Flankenwechsel 1->0 einen Puls (mit Pegel 0) ein:
 die Information '0' wird durch eine Pulslänge von 0,1s, eine '1' durch eine Pulslänge der Dauer 0,2s ausgedrückt.
 
 Der Beginn einer neuen Minute kann durch das Ausbleiben des sekündlichen Flankenwechsels erkannt werden. Wenn zwei 
-aufeinanderfolgende 1->0 Flankenwechsel eine Periode beschreiben, besteht eine Minute aus 58 Perioden der Länge 1s
-und einer Periode der Länge 2s. Im Quellcode wird die Periode durch die Tickzahl in der Variable dcf77_period ausgedrückt.
+aufeinanderfolgende 1->0 Flankenwechsel eine Periode beschreiben, besteht eine Minute aus 58 Perioden der Länge 1s und einer Periode der Länge 2s. Im Quellcode wird die Periode durch die Tickzahl in der Variable dcf77_period ausgedrückt.
 
 Der Aufbau des DCF77-Signals ist im Bild unten zusammengefaßt.
-
 
 {{dcf77_struktur.jpg}}
 
