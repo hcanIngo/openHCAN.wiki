@@ -24,7 +24,8 @@ Collector). Das Relais/SSR schaltet dann einer 230V Phase zu einem Verbraucher.
     set gruppe3 255
     exit
 
-Feldname   | Bit | Beschreibung                                                                     | Belegung 
+Feldname   | Bit | Beschreibung                                                                     | Belegung
+--------   | --- | ------------                                                                     | -------   
 port       |     | Nummer des Output-Ports, an dem der Verbraucher angeschlossen ist                | 0..11      
 feature    | 0   | Impulsausgang (zur Ansteuerung bistabiler Relais)                                | default: 0
            | 1   | Verzögert ein (z.B. Badzimmerlüfter)                                             | default: 0
