@@ -30,7 +30,7 @@ Compilierlaeufe und die avr-gcc Toolchain fuer die Atmega's. Desweiteren werden 
 
 [HCAN-Dienste installieren](hcan_tools)
 
-ein Terminal-Programm (minicom oder kermit) installieren:
+Ein Terminal-Programm (minicom oder kermit) installieren:
     $ apt-get install minicom
     # oder
     $ apt-get install ckermit
