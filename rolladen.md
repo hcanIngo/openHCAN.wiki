@@ -5,22 +5,14 @@ Ein rolladen-Device repraesentiert einen Rolladen. Gesteuert wird er mit einem T
 # Hardware
 
 Ein Rolladenmotor hat im Normalfall 4 Anschluesse:
-
-
 *  Phase (L) auf
-
 *  Phase (L) ab
-
 *  Neutralleiter (N)
-
 *  Schutzerde (PE)
 
 Die beiden Phasen duerfen **nie** zur gleichen Zeit Spannung fuehren! Daher sind
 die beiden Relais in Reihe geschaltet:
-
-
 *  das Power Relais (PR) schaltet die Stromzufuhr ein und aus
-
 *  das Direction Relais (DR) schaltet den Strom, welcher vom Power Relais eingeschaltet wird, zwischen den beiden Phasen um
 
 Dadurch ist es hardware-seitig ausgeschlossen, dass beide Phasen gleichzeitig
@@ -51,25 +43,22 @@ erstaunlich gut funktioniert.
     set gruppe3 255
     exit
 
-    | Feldname    | Bit | Beschreibung                                                | Belegung                   
-    | --------    | --- | ------------                                                | --------                   
-    | port_power  |     | Output Port des Power Relais                                | 0..11                      
-    | port_dir    |     | Output Port des Direction Relais                            | 0..11                      
-    | taster      |     | Gruppe des Tasters, welcher den Rolladen steuert            | 1..254                     
-    | feature     |     | zur Zeit nicht verwendet                                    | default: 0                 
-    | laufzeit    |     | Gesamtlaufzeit in 1/10s                                     | 0..65535, sinnvoll: 50..200
-    | max_rekalib |     | Gesamtlaufzeit, nach welcher die obere Lage kalibriert wird | default: 0                 
-    | gruppe0..3  |     | primaere und weitere Gruppen des Rolladens                  | 1..255; Ersatzwert: 255    
+Feldname    | Bit | Beschreibung                                                | Belegung                   
+--------    | --- | ------------                                                | --------                   
+port_power  |     | Output Port des Power Relais                                | 0..11                      
+port_dir    |     | Output Port des Direction Relais                            | 0..11                      
+taster      |     | Gruppe des Tasters, welcher den Rolladen steuert            | 1..254                     
+feature     |     | zur Zeit nicht verwendet                                    | default: 0                 
+laufzeit    |     | Gesamtlaufzeit in 1/10s                                     | 0..65535, sinnvoll: 50..200
+max_rekalib |     | Gesamtlaufzeit, nach welcher die obere Lage kalibriert wird | default: 0                 
+gruppe0..3  |     | primaere und weitere Gruppen des Rolladens                  | 1..255; Ersatzwert: 255    
 
 # Funktionsbeschreibung
 
 ## Bedienung
 
 Es wird ein Eintaster-Betrieb verwendet:
-
-
 *  ein kurzer Tasterdruck startet oder stoppt den Rolladen
-
 *  ein langer Tasterdruck wechselt die Richtung
 
 ## Kalibrieren der Laufzeit
@@ -96,12 +85,12 @@ oberen Anschlag kalibriert wird.
 Der Rolladen kann natuerlich auch ueber den HCAN Bus gesteuert werden; im
 Folgenden ist beschrieben auf welche Frames er wie reagiert:
 
-    | empfangenes Frame         | Bedingung                                            | Reaktion
-    | -----------------         | ---------                                            | --------
-    | TASTER_DOWN, TASTER_UP    | gruppe im Frame gleich *taster*                      | Start/Stop/Richtungswechsel
-    | ROLLADEN_POSITION_SET     | gruppe im Frame gleich einer der Felder *gruppe0..3* | Rolladen faehrt, sofern er nicht gerade in Bewegung ist, an die gewuenschte Position
-    | ROLLADEN_DEFINE_POSITION  | gruppe im Frame gleich einer der Felder *gruppe0..3* | die Postitionsvariable im rolladen-Device wird entsprechend gesetzt, der Rolladen aber nicht bewegt. Dies wird in der Praxis nicht haeufig benoetigt
-    | ROLLADEN_POSITION_REQUEST | gruppe im Frame gleich einer der Felder *gruppe0..3* | das rolladen-Device antwortet mit der aktuellen Position mittels dem ROLLADEN_POSITION_REPLAY Frame 
+empfangenes Frame         | Bedingung                                            | Reaktion
+-----------------         | ---------                                            | --------
+TASTER_DOWN, TASTER_UP    | gruppe im Frame gleich *taster*                      | Start/Stop/Richtungswechsel
+ROLLADEN_POSITION_SET     | gruppe im Frame gleich einer der Felder *gruppe0..3* | Rolladen faehrt, sofern er nicht gerade in Bewegung ist, an die gewuenschte Position
+ROLLADEN_DEFINE_POSITION  | gruppe im Frame gleich einer der Felder *gruppe0..3* | die Postitionsvariable im rolladen-Device wird entsprechend gesetzt, der Rolladen aber nicht bewegt. Dies wird in der Praxis nicht haeufig benoetigt
+ROLLADEN_POSITION_REQUEST | gruppe im Frame gleich einer der Felder *gruppe0..3* | das rolladen-Device antwortet mit der aktuellen Position mittels dem ROLLADEN_POSITION_REPLAY Frame 
 
 ## Genaue Funktionsweise, State-Machine
 
