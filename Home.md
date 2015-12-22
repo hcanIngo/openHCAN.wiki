@@ -31,7 +31,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
     * Heizungen um HCAN-Frames zum Editieren ausgestattet (Vorbereitungen für GUI)
     * Heizungen fuehren nun automatisch einmal pro Woche eine Ventilbewegung durch; damit wird das Festsetzen der Ventile verhindert
     * Dunstabzugssteuerung: Oder-Verknuepfung von 2 Reedkontakten
-    * [Inkrementelles Flashen](incflash) (experimental)
+    * Inkrementelles Flashen (experimental)
     
 
 *  [telican](telican) & libhcan++
