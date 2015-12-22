@@ -66,7 +66,7 @@ aufeinanderfolgende 1->0 Flankenwechsel eine Periode beschreiben, besteht eine M
 
 Der Aufbau des DCF77-Signals ist im Bild unten zusammengefaßt.
 
-{{dcf77_struktur.jpg}}
+![dcf77_struktur](https://cloud.githubusercontent.com/assets/4243148/11965579/bec9fe70-a8f5-11e5-8add-2a1f7b721c7b.jpg)
 
 ## Die Abtastung des DCF77 Signals
 
