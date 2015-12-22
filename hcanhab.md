@@ -1,6 +1,6 @@
-# hcanhab - openHAB-Integration für openHCAN ![openhab-logo-top](https://cloud.githubusercontent.com/assets/4243148/11919441/4ed33364-a753-11e5-8b8d-279757a2a3f1.png)
+# hcanhab - openHAB-Integration für openHCAN
 
-hcanhab stellt eine Umgebung zur Verfügung, um openHAB vollständig aufzusetzen.
+hcanhab stellt eine Umgebung zur Verfügung, um openHAB ![openhab-logo-top](https://cloud.githubusercontent.com/assets/4243148/11919441/4ed33364-a753-11e5-8b8d-279757a2a3f1.png) vollständig aufzusetzen.
 
 Aus einer leicht angepassten installation.xml werden alle notwendigen Konfigurationsdateien erzeugt und auf das Zielsystem aufgespielt. Wer loslegen möchte, der findet hier die Anleitung: openHCAN/hcanhab/liesmich.txt.
 
