@@ -23,10 +23,10 @@ liegen am Reedkontakt-Port 5V (durch den internen Pullup) an.
     set feature 0
     exit
 
-    | Feldname | Bit | Beschreibung                                                               | Belegung          
-    | -------- | --- | ------------                                                               | --------         
-    | port     |     | Nummer des Input-Ports, an dem der Reedkontakt angeschlossen ist           | 0..15            
-    | gruppe   |     | Gruppe, welche beim Versenden des Kontaktmeldung Frames gesetzt wird       | 1..254           
-    | modus    |     | bei 1: regelmaessiger Versand alle 10s; bei 0: kein regelmaessiger Versand | 0..1; default: 1 
-    | feature  |     | zur Zeit unbenutzt                                                         | default: 0       
+Feldname | Bit | Beschreibung                                                               | Belegung          
+-------- | --- | ------------                                                               | --------         
+port     |     | Nummer des Input-Ports, an dem der Reedkontakt angeschlossen ist           | 0..15            
+gruppe   |     | Gruppe, welche beim Versenden des Kontaktmeldung Frames gesetzt wird       | 1..254           
+modus    |     | bei 1: regelmaessiger Versand alle 10s; bei 0: kein regelmaessiger Versand | 0..1; default: 1 
+feature  |     | zur Zeit unbenutzt                                                         | default: 0       
 
