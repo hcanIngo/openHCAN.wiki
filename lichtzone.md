@@ -27,13 +27,13 @@ Taster und Powerports beteiligt sind.
     set action_gruppe1 255
     exit
 
-    | Feldname          | Bit | Beschreibung                                           | Belegung                
-    | --------          | --- | ------------                                           | --------                
-    | toggle_gruppe0..3 |     | Taster, bei denen die Powerports toggeln               | 1..255; Ersatzwert: 255
-    | off_gruppe0..1    |     | Taster, bei denen die Powerports ausschalten           | 1..255; Ersatzwert: 255 
-    | on_gruppe0..1     |     | Taster, bei denen die Powerports einschalten           | 1..255; Ersatzwert: 255 
-    | timer_delay       |     | Timer aktiv, wenn ungleich 0; siehe Timer Beschreibung | 0..255, default: 0      
-    | action_gruppe0..1 |     | Gruppen der Powerports, die gesteuert werden           | 1..255; Ersatzwert: 255
+Feldname          | Bit | Beschreibung                                           | Belegung                
+--------          | --- | ------------                                           | --------                
+toggle_gruppe0..3 |     | Taster, bei denen die Powerports toggeln               | 1..255; Ersatzwert: 255
+off_gruppe0..1    |     | Taster, bei denen die Powerports ausschalten           | 1..255; Ersatzwert: 255 
+on_gruppe0..1     |     | Taster, bei denen die Powerports einschalten           | 1..255; Ersatzwert: 255 
+timer_delay       |     | Timer aktiv, wenn ungleich 0; siehe Timer Beschreibung | 0..255, default: 0      
+action_gruppe0..1 |     | Gruppen der Powerports, die gesteuert werden           | 1..255; Ersatzwert: 255
 
 # Funktionsbeschreibung
 
