@@ -1,4 +1,4 @@
-# Installation der hcan-Dienste (hcan-tools)
+# Installation der HCAN-Dienste (hcan-tools)
 
 #### Aktuelle HCAN-Quellen holen und Buildumgebung installieren
 
