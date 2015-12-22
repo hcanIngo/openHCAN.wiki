@@ -4,4 +4,4 @@ hcanhab stellt eine Umgebung zur Verfügung, um openHAB ![openhab-logo-top](http
 
 Aus einer leicht angepassten installation.xml werden alle notwendigen Konfigurationsdateien erzeugt und auf das Zielsystem aufgespielt. Wer loslegen möchte, der findet hier die Anleitung: openHCAN/hcanhab/liesmich.txt.
 
-OpenHAB eröffnet diverse Möglichkeiten zur Erweiterung der Haussteuerung und bietet verschiedene Bedienoberflächen (siehe [openHAB](http://www.openhab.org/)).
+OpenHAB eröffnet diverse Möglichkeiten zur Erweiterung der Haussteuerung und bietet verschiedene Bedienoberflächen (siehe [openHAB](http://www.openhab.org/)). So ist es auch eine Alternative zum hcanweb-Client. 
