@@ -21,7 +21,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 - libhcandata: Implementiert Frame-Logging in HCAN Dump Files
 - [hcanswd](hcanswd): HCAN Storage Writer Daemon; zustaendig, um Frames zu loggen
 - [hcandq](hcandq): HCAN Data Query; ein Abfragetool, mit dem man die geloggten Frames gefiltert abrufen kann; ein Anwenungsbeispiel sind Temperatur-Graphiken
-- [OAP](OAP): Object Access Protocol; ein generisches Protokoll fuer den Zugriff auf komplexere Devices
+- OAP: Object Access Protocol; ein generisches Protokoll fuer den Zugriff auf komplexere Devices
 - [mkuserpanelconf](mkuserpanelconf): ein Script, welches Bedienfeld Configs erleichert
 - [check_hcan](check_hcan): ein Nagios-Plugin, mit dem eine HCAN Installation ueberwacht werden kann
 
