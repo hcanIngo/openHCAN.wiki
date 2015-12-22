@@ -5,9 +5,7 @@ Betrieb umfassen.
 
 # Daemons
 
-_Hinweis: Die Daemons auf dem PC sind nicht wirklich betriebsrelevant - _
-_sie sind nur fuer die Administration und fuer "Spielereien" vom PC aus_
-_relevant. Der Bus mit den Boards selbst ist autonom und unabhaengig._
+_Hinweis: Die Daemons auf dem PC sind nicht wirklich betriebsrelevant - sie sind nur fuer die Administration und fuer "Spielereien" vom PC aus relevant. Der Bus mit den Boards selbst ist autonom und unabhaengig._
 
 Sofern man einen Server 24x7 laufen hat, bietet sich es sich an, die
 verschiedenen HCAN Daemons ueber den init Prozess starten und ueberwachen zu
