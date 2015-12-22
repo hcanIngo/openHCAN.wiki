@@ -25,10 +25,8 @@ Collector). Das Relais/SSR schaltet dann einer 230V Phase zu einem Verbraucher.
     exit
 
 Feldname   | Bit | Beschreibung                                                                     | Belegung 
---------   | --- | ------------                                                                     | -------  
 port       |     | Nummer des Output-Ports, an dem der Verbraucher angeschlossen ist                | 0..11      
-feature    |     |                                                                                  | default: 0  
-           | 0   | Impulsausgang (zur Ansteuerung bistabiler Relais)                                | default: 0
+feature    | 0   | Impulsausgang (zur Ansteuerung bistabiler Relais)                                | default: 0
            | 1   | Verzögert ein (z.B. Badzimmerlüfter)                                             | default: 0
            | 2   | Automatisch aus (z.B. Speisekammerlüfter, Haustürklingel, Treppenhausbeleuchtung)| default: 0 
            | 3   | Nachlauf (z.B. Beamersteckdose)                                                  | default: 0
