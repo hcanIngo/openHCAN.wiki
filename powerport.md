@@ -63,24 +63,11 @@ Frame ist, antwortet er mit POWER_GROUP_STATE_REPLAY. Dabei ist das Gruppen Feld
 und antworten. Diese Mehrdeutigkeit ist eigentlich kein Problem, muss aber von
 dem anfragenden Teilnehmer beruecksichtigt werden!
 
-
-
-
-# Powerport-Funktionserweitung: 
+# Powerport-Funktionserweitung ueber die Feature-Bits: 
 Impulsausgang, verzögert ein, automatisch aus, Nachlauf.
 Sowie die Implementierung eines Kurzzeitwecker (weck_page) als einen Anwendungsfall für "Verzögert ein".
 
-**__Powerport-Feature Bits (Aktivierung durch Setzen):__**
-Bit 0: Impulsausgang (zur Ansteuerung bistabiler Relais)
-Bit 1: Verzögert ein (z.B. Badzimmerlüfter)
-Bit 2: Automatisch aus (z.B. Speisekammerlüfter, Haustürklingel, Treppenhausbeleuchtung)
-Bit 3: Nachlauf (z.B. Beamersteckdose)
-Bit 4 und 5: Benötigt für Wecker (weck_page) und daher freizuhalten.
-
-Für die Bits 1 bis 3 ist in gruppe3 die Timerwert in Sekunden einzutragen (max. 127 Sekunden) oder wenn das MSB in gruppe3 == 0 ist, dann
-wird der Timerwert in Minuten interpretiert (max. 2 Stunden und 12 Minuten).
-
-
+Für die Feature-Bits 1 bis 3 ist in gruppe3 ein Timerwert in Sekunden einzutragen (max. 127 Sekunden). Wenn das MSB in gruppe3 == 0 ist, dann wird der Timerwert in Minuten interpretiert (max. 2 Stunden und 12 Minuten).
 
 **__Beispiel verzögert_ein:__**
 
