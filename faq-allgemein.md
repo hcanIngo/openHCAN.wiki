@@ -16,7 +16,7 @@ Fuer blutige Anfaenger auf keinen Fall! Du solltest Linux-Grundlagen mitbringen,
 d.h. der Umgang mit der Shell, den Entwicklungs-Tools fuer make und gcc sollte
 man beherrschen.
 
-*Ich kann und werde keinen kostenlosen Support fuer Linux-Anfaenger leisten!*
+*Niemand kann und wird kostenlosen Support fuer Linux-Anfaenger leisten!*
 
 **Q: Ich komme eher aus der Software-Ecke, spreche fliessend C/C++. Ist HCAN
 denn auch fuer Elektronik-Anfaenger geeignet?**
