@@ -46,8 +46,7 @@ Die DS18B20 haben 3 Pins: Vcc, DQ und GND. Vcc wird mit GND verbunden, die
 
 ![1wire-pullups](https://cloud.githubusercontent.com/assets/4243148/11914655/be9e378e-a686-11e5-8c13-e6e034d67b68.jpg)
 
-//Auf dem Foto sind im Gegensatz zum obigen Anschluss-Plan 2 1Wire Busse realisiert -- beide haben
-einen eigenen Pullup Widerstand zum 5V-Pin.//
+_Auf dem Foto sind im Gegensatz zum obigen Anschluss-Plan 2 1Wire Busse realisiert -- beide haben einen eigenen Pullup Widerstand zum 5V-Pin._
 
 Bisher habe ich nur DS18B20 Typen verwendet - moeglicherweise funktionieren
 auch andere DS18*20* Sensoren, ggfls muss der Pullup-Widerstand angepasst
@@ -65,13 +64,13 @@ Source-Patch noetig sein, welcher die Ergebnisse umrechnet.
     set ow_id 28c245e50000001c
     exit
 
-    | Feldname | Bit | Beschreibung                                                     
-    | -------- | --- | ------------                                                     
-    | io_pin   |     | Nummer des Pins, an dem der 1Wire-Bus angeschlossen ist (8..15)  
-    | gruppe   |     | Gruppe des Temperatursensors                                     
-    | modus    |     | 1 = sendet Meldungen, 0 = nicht aktiv                            
-    | interval |     | Sendeinterval in Sekunden                                        
-    | ow_id    |     | 1Wire ID des Sensors, mit 'discover1wire' herauszufinden         
+Feldname | Bit | Beschreibung                                                     
+-------- | --- | ------------                                                     
+io_pin   |     | Nummer des Pins, an dem der 1Wire-Bus angeschlossen ist (8..15)  
+gruppe   |     | Gruppe des Temperatursensors                                     
+modus    |     | 1 = sendet Meldungen, 0 = nicht aktiv                            
+interval |     | Sendeinterval in Sekunden                                        
+ow_id    |     | 1Wire ID des Sensors, mit 'discover1wire' herauszufinden         
 
 Die ow_id wird mit dem [telican](telican) Befehl *discover1wire* in Erfahrung
 gebracht. Damit man weiss, welcher Sensor welcher ist, empfielt es sich, die
