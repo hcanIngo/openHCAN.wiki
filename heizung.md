@@ -107,12 +107,12 @@ Die Heizung verbleibt in diesem Modus.
 Die Sollwerte werden als 16bit Wert mit 4 Nachkomma-Bits angegeben. Das klingt
 kompliziert, ist es aber nicht ;-) die Nachkomma-Bits repraesentieren die 1/16tel. Beispiele:
 
-    | Wert in 12.4bit Form | Wert als Realzahl  
-    | -------------------- | -----------------  
-    | 320                  | 20.0               
-    | 328                  | 20.5               
-    | 330                  | 20.625             
-    | 262                  | 16.375             
+Wert in 12.4bit Form | Wert als Realzahl  
+-------------------- | -----------------  
+320                  | 20.0               
+328                  | 20.5               
+330                  | 20.625             
+262                  | 16.375             
 
 Die Umrechung erfolgt mit dem Faktor 16. Dieses Format wird auch von den
 Dallas/Maxim DS18B20 [Temperatursensoren](tempsensor) verwendet.
