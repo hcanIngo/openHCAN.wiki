@@ -1,4 +1,4 @@
-# Allgemeines
+# Licht-Zone
 
 Eine Licht-Zone ermoeglicht es, komplexere Lampenschaltungen zu realisieren,
 z.B. eine Treppenhaus-Schaltung oder eine "Alle-Lichter-aus" Funktion.
