@@ -1,4 +1,4 @@
-# Device Powerport
+# Powerport
 
 Ein powerport-Device repraesentiert einen Verbraucher; dieser kann z.B. ein
 direkt angeschlosser 24V Verbraucher an einem Ouput-Port sein, oder (das ist
