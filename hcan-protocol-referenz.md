@@ -27,9 +27,9 @@ Fragt ein Geraet nach seinem aktuellen Zustand
 
 Liefert den aktuellen Zustand zurueck
 
-    | Parameter    | Beschreibung                                    | 
-    | ---------    | ------------                                    | 
-    | state        | 0 = booting, 1 = Bootloader, 2 = Application    | 
+Parameter    | Beschreibung
+---------    | ------------
+state        | 0 = booting, 1 = Bootloader, 2 = Application
 
 
 **DEVICE_RESET (5)**
