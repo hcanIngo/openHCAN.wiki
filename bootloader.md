@@ -1,11 +1,11 @@
 # Funktion des Bootloaders
 
-Der Bootloader ist ein kleines Programm fuer die Atmega32 MCUs, welches es
+Der Bootloader ist ein kleines Programm fuer die ATmega32/ATmega644p MCUs, welches es
 ermoeglicht, per CAN Bus die eigentliche Applikation (Firmware) zu flashen. Er
-wird mit dem [ISP Kabel](isp) und dem Tool [uisp](uisp) auf den Atmega32 geflasht
+wird mit dem [ISP Kabel](isp) und dem Tool [uisp](uisp) auf den Atmega geflasht
 und befindet sich dann im oberen Flashbereich. 
 
-Nach jedem MCU-Reset wird der Bootloader automatatisch abgearbeitet. Dazu sind
+Nach jedem MCU-Reset wird der Bootloader automatisch abgearbeitet. Dazu sind
 die richtigen [Fuses](fuses) zu setzen.
 
 Das Booten laeuft folgendermassen ab:
@@ -15,17 +15,17 @@ Das Booten laeuft folgendermassen ab:
 *  Laden der eigenen HCAN Adresse aus dem EEPROM
 *  Versenden des Bootflag Status Bytes
 *  Abarbeiten einer Schleife fuer maximal 5 Sekunden, darin
-*  Firmware Checksumme CRC16 pruefen; wenn diese mit dem im EEPROM gespeicherten Wert uebereinstimmt, wird die Firmware nach 5 Sekunden gebootet
-*  Befindet sich noch keine Firmware im Flash, so loest der Watchdog nach ca. 2 Sekunden einen Reset aus
-*  Stimmt die Checksumme nicht, so wird am Ende der 5 Sekunden ein FIRMWARE_CRC16_ERROR Frame versendet
-*  wird waehrend der 5 Sekunden ein DEVICE_BOOT_STOP Frame empfangen, so wird dieser mit DEVICE_BOOT_STOP_ACK bestaetigt und der 5-Sekunden-Countdown beendet; das kann mit dem Befehl *bootloader* im *telican* erreicht werden
+   * Firmware Checksumme CRC16 pruefen; wenn diese mit dem im EEPROM gespeicherten Wert uebereinstimmt, wird die Firmware nach 5 Sekunden gebootet
+   * Befindet sich noch keine Firmware im Flash, so loest der Watchdog nach ca. 2 Sekunden einen Reset aus
+   * Stimmt die Checksumme nicht, so wird am Ende der 5 Sekunden ein FIRMWARE_CRC16_ERROR Frame versendet
+   * wird waehrend der 5 Sekunden ein DEVICE_BOOT_STOP Frame empfangen, so wird dieser mit DEVICE_BOOT_STOP_ACK bestaetigt und der 5-Sekunden-Countdown beendet; das kann mit dem Befehl *bootloader* im *telican* erreicht werden
 *  Nun kann PC-seitig mit telican die Firmware per CAN uebertragen werden und der Bootloader schreibt sie in den Flash-Speicher
 
 # Flashen des Bootloader
 
 Zuerst muessen die [Fuses](fuses) gesetzt werden. Liegt der Bootloader noch
 nicht als Hex-File vor, muss dieser erst compiliert werden. Dazu in das
-Verzeichnis der Bootloader *hcanbl32* wechseln und den Bootloader
+Verzeichnis der Bootloader *hcanbl* wechseln und den Bootloader
 compilieren:
 
     $ make clean
