@@ -8,7 +8,7 @@ Ausloesen von Rollaeden-Bewegungen oder Anzeigen von offenen Fenstern.
 ![bedienfeld-1](https://cloud.githubusercontent.com/assets/4243148/11914665/d5b9e85a-a686-11e5-8431-53ada3879471.jpg)
 
 Die Bedienfelder sind "Doppeldecker" aus einer unteren Platine mit dem
-Atmega32 Controller,der CAN Bus Anbindung, der Stromversorgung etc und einer
+ATmega32/ATmega644p Controller,der CAN Bus Anbindung, der Stromversorgung etc und einer
 oberen Platine mit dem LCD und den Tastern. Beide Platinen sind ueber ein
 Flachbandkabel verbunden.  Die Hintergrundbeleuchtung des LCD kann per Software
 gedimmt werden. Die Abbildung zeigt ein Bedienfeld in einer Unterputzdose
@@ -19,7 +19,7 @@ Optik im eingebauten Zustand verantwortlich.
 ![bedienfeld-2](https://cloud.githubusercontent.com/assets/4243148/11914666/d5baffec-a686-11e5-9c33-76eae17d5d8c.jpg)
 
 Von der Software her ist ein Bedienfeld einem Controller-1612 sehr aehnlich:
-der Grossteil des EEPROM des Atmega32 wird fuer das EDS verwendet; per
+der Grossteil des EEPROM des ATmega32/ATmega644p wird fuer das EDS verwendet; per
 [telican](telican) kann dann eine Konfiguration editiert werden. Siehe auch [telican-Tutorial](telican-tutorial).
 
 Die Konfiguration beschreibt eine Baumstruktur aus sogenannten Pages (Seiten).
