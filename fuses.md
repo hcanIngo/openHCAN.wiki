@@ -40,7 +40,7 @@ Alternativ mit dem avrispmkII-Programmer und fuer den ATmega644p:
 
     $ avrdude -c avrispmkII -p m644p -P usb -U flash:w:"hcanBL_$(MCU)/$(TARGET).hex" -U hfuse:w:0xD0:m -U lfuse:w:0xc7:m -U efuse:w:0xfc:m
 
-Einfach zu erreichen per make flash im hcanbl.
+Einfach zu erreichen per make flash @ hcanbl.
 
 ## Hostinterface-v02
 
@@ -51,6 +51,11 @@ sie die Fuse Werte:
     $ uisp -dlpt=/dev/parport0 -dprog=dapa --wr_fuse_l=0x03
     $ uisp -dlpt=/dev/parport0 -dprog=dapa --wr_lock=0x2f
 
+Alternativ mit dem avrispmkII-Programmer:
+
+    $ avrdude -c avrispmkII -p m32 -P usb -e -U flash:w:"main.hex" -U hfuse:w:0xC0:m -U lfuse:w:0x03:m -U lock:w:0x2F:m
+
+Einfach zu erreichen per make flash @ firmwares/hostinterface-v02.
 
 Genauere Infos zu den Fuse Registern finden sich im
 [[http://www.atmel.com/dyn/resources/prod_documents/doc2503.pdf|Atmega32
