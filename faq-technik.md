@@ -84,7 +84,7 @@ Das laesst sich mittels udev realisieren und ist [hier beschrieben](hcanhid-udev
 **Q: Mein gerade fertig gebautes Hostinterface sendet im kermit dauernd:
 Y0Cffffff1f0fffffffffffffffff07ffffffffffffFY0Cffffff1f0fffffffffffffffff07f**
 
-Entweder der der MCP2515 ist nicht eingesteckt oder der Atmega32 bekommt dazu
+Entweder der der MCP2515 ist nicht eingesteckt oder der ATmega32/ATmega644p bekommt dazu
 keine Verbindung zum MCP2515. Ueberpruefe die SPI Schnittstelle zum MCP. Pruefe,
 ob der Quarz des MCP schwingt.
 
