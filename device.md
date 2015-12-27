@@ -12,7 +12,7 @@ Folgende Devices existieren:
 * [poti](poti) Realisierung eines Drehgebers durch Auswertung der Position eines Potentiometers (z.B. zur Dimmersteuerung oder Multitasterwahl)
 * [schalter](schalter) Schalter statt Taster. Anwendungsbeispiele: 
   * Türschalter, Automatikmodus de-/aktivieren
-  * [Mini-Panasonic-Bewegungsmelder](Mini-Panasonic-Bewegungsmelder) 
+  * Integration des [Mini-Panasonic-Bewegungsmelder](Mini-Panasonic-Bewegungsmelder)
 * [powerport](powerport)           schaltet einen 230V Verbraucher ueber ein externes Relais/SSR
 * [powerportAutomat](powerportAutomat) Powerports nach Zeit oder nach Helligkeit (innerhalb eines Zeitfensters) ein- oder ausschalten. Optional per Schalter deaktivierbar.
 * [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Controllerboard)
