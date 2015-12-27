@@ -58,6 +58,6 @@ Alternativ mit dem avrispmkII-Programmer:
 Einfach zu erreichen per make flash @ firmwares/hostinterface-v02.
 
 Genauere Infos zu den Fuse Registern finden sich im
-[[http://www.atmel.com/dyn/resources/prod_documents/doc2503.pdf|Atmega32
-Datenblatt]] und in der Datei *doc/atmega32-initial-setup* des
+[Atmega32
+Datenblatt](http://www.atmel.com/dyn/resources/prod_documents/doc2503.pdf) und in der Datei *doc/atmega32-initial-setup* des
 Quelltext-Baumes.
