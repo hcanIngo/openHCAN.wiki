@@ -1,8 +1,7 @@
 
 # HCAN Protokoll Referenz
 
-**ACHTUNG: Diese Datei wird automatisch generiert! Aenderungen gehen
-verloren!**
+**ACHTUNG: Diese Datei wird automatisch generiert! Aenderungen gehen verloren!**
 
 		
 # HMS - HCAN Management Service (1)
@@ -54,7 +53,7 @@ Liefert den Geraete-Typ
 
 Parameter|Beschreibung
 ---------|------------
-arch  |  0 = Atmega8 1 = Atmega32
+arch  |  0 = Atmega8, 1 = Atmega32, 2 = Atmega644p
 type  |  Hardware-Board-Typ
 
 
