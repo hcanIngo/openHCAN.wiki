@@ -164,12 +164,12 @@ Bedienfeldes:
 Das *type* Feld ist 1 Byte gross, d.h. es sind EDS Typen von 1..254 moeglich.
 Die IDs sind folgendermassen vergeben:
 
-    | ID Pool | Verwendung                              
-    | ------- | ----------                              
-    | 1..127  | HCAN                                    
-    | 128-191 | persoenlicher Pool                      
-    | 192-223 | reserviert fuer spaetere Verwendung     
-    | 224-254 | privater Pool (entspricht RFC1918 IPs) 
+ID Pool | Verwendung                              
+------- | ----------                              
+1..127  | HCAN                                    
+128-191 | persoenlicher Pool                      
+192-223 | reserviert fuer spaetere Verwendung     
+224-254 | privater Pool (entspricht RFC1918 IPs) 
 
 ## Persoenlicher Pool
 
