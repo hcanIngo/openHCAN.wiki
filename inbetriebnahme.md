@@ -30,7 +30,7 @@ Ein Terminal-Programm (minicom oder kermit) installieren:
     # kein Schreibfehler, das Paket heisst ckermit !
 
 [Bootloader](bootloader) compilieren:
-    $ cd hcanbl32
+    $ cd hcanbl
     $ make
 Hierbei sollte kein Fehler auftreten; es liegt nun eine main.hex Datei im
 Verzeichnis.
@@ -63,7 +63,7 @@ Falls lsusb nicht installiert ist, koennen auch mit
 
 die angeschlossenen Geraete angezeigt werden.
 
-**Hinweis:** Der USB Teil des HI funktioniert autark, d.h. der Atmega32
+**Hinweis:** Der USB Teil des HI funktioniert autark, d.h. der ATmega32/ATmega644p
 muss noch keine Firmware besitzen.
 
 Wenn diese oder eine aenliche Zeile im lsusb Output ist, so ist der USB-IC
