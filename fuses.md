@@ -36,6 +36,12 @@ angschlossen ist, werden nun die folgenden Kommandos abgesetzt:
     $ uisp -dlpt=/dev/parport0 -dprog=dapa --wr_fuse_l=0x0f
     $ uisp -dlpt=/dev/parport0 -dprog=dapa --wr_lock=0x2f
 
+Alternativ mit dem avrispmkII-Programmer und fuer den ATmega644p: 
+
+    $ avrdude -c avrispmkII -p m644p -P usb -U flash:w:"hcanBL_$(MCU)/$(TARGET).hex" -U hfuse:w:0xD0:m -U lfuse:w:0xc7:m -U efuse:w:0xfc:m
+
+Einfach zu erreichen per make flash im hcanbl.
+
 ## Hostinterface-v02
 
 Achtung: das Hostinterface verwendet keinem Bootloader. Daher unterscheiden
