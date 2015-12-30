@@ -116,3 +116,11 @@ Ende oder Anfang einer Page-Liste (siehe die Pages 2 und 3) verwendet. Ebenso
 hat die screensaver_page (1) kein Parent, daher wird hier auch die 0 verwendet.
 
 Uebrigens: Bei den Konfigurationen der Bedienfelder hilft [mkuserpanelconf](mkuserpanelconf).
+
+# Schaltpläne
+
+![userpanel-v01-seite1](https://cloud.githubusercontent.com/assets/4243148/12049713/2bb2d660-aeeb-11e5-95ae-8a5f577cfcdf.png)
+
+![userpanel-v01-seite2](https://cloud.githubusercontent.com/assets/4243148/12049711/2bb0ecec-aeeb-11e5-8045-474ee59189c5.png)
+
+![userpanel-v01-seite3](https://cloud.githubusercontent.com/assets/4243148/12049715/2bc69682-aeeb-11e5-8ff5-6713d336ed6e.png)
