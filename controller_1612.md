@@ -121,3 +121,5 @@ Der gesamte Vorgang des Flashens des Bootloaders und der Firmware ist im
 
 # Verwendeter ATmega-Mikrocontroller
 Der ATmega644 bietet im Vergleich zum ATmega32 die doppelte Kapazität an RAM und EEPROM. Dadurch kann die EDS-Konfiguration doppelt so groß werden, welches z.B. bei der IO-Erweitung [C1612-IO-Erweiterung](C1612-IO-Erweiterung) notwendig wird.  
+
+# Schaltpläne
