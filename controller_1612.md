@@ -89,21 +89,21 @@ Erweiterungsmodul zu versorgen.
 
 # Elektrische Daten
 
-    | Anschluss  | Groesse     | Wertebereich     | 
-    | ---------  | -------     | ------------     | 
-    | Eingaenge  | U           | 0 < x < 5,5V     | 
-    |            | I           | 0 < x < 20 mA    | 
-    |            | R(pullup)   | ca. 20 kOhm      | 
-    | Ausgaenge  | U           | 0 < x < 24V      | 
-    |            | I(1Paar)    | 0 < x < 500mA    | 
-    |            | Pd(1Paar)   | 0 < x < 1W       | 
-    | Versorgung | U(LM2574)   | 0 < x < 45VDC    | 
-    |            | U(Varistor) | max 33VAC        | 
-    |            | I(@24V)     | typ. 16mA        | 
-    |            | P(@24V)     | typ. 385mW       | 
-    | CAN Hi,Lo  | U           | -8 < x < 18V     | 
-    |            | U(abs/GND)  | typ 2.5 < x < 4V | 
-    |            | U(diff)     | 1.5 < x < 3V     | 
+Anschluss  | Groesse     | Wertebereich     | 
+---------  | -------     | ------------     | 
+Eingaenge  | U           | 0 < x < 5,5V     | 
+           | I           | 0 < x < 20 mA    | 
+           | R(pullup)   | ca. 20 kOhm      | 
+Ausgaenge  | U           | 0 < x < 24V      | 
+           | I(1Paar)    | 0 < x < 500mA    | 
+           | Pd(1Paar)   | 0 < x < 1W       | 
+Versorgung | U(LM2574)   | 0 < x < 45VDC    | 
+           | U(Varistor) | max 33VAC        | 
+           | I(@24V)     | typ. 16mA        | 
+           | P(@24V)     | typ. 385mW       | 
+CAN Hi,Lo  | U           | -8 < x < 18V     | 
+           | U(abs/GND)  | typ 2.5 < x < 4V | 
+           | U(diff)     | 1.5 < x < 3V     | 
 
 # Bootloader und Firmware
 
@@ -123,3 +123,6 @@ Der gesamte Vorgang des Flashens des Bootloaders und der Firmware ist im
 Der ATmega644 bietet im Vergleich zum ATmega32 die doppelte Kapazität an RAM und EEPROM. Dadurch kann die EDS-Konfiguration doppelt so groß werden, welches z.B. bei der IO-Erweitung [C1612-IO-Erweiterung](C1612-IO-Erweiterung) notwendig wird.  
 
 # Schaltpläne
+![controller-1612-v04-seite1](https://cloud.githubusercontent.com/assets/4243148/12049708/2bab24c4-aeeb-11e5-9500-a00a0294aad3.png)
+
+![controller-1612-v04-seite2](https://cloud.githubusercontent.com/assets/4243148/12049709/2bac17a8-aeeb-11e5-9021-e67ab55a4602.png)
