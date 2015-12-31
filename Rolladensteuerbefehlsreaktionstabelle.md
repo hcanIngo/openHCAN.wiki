@@ -3,10 +3,10 @@
 |               | Zustand: unten gestoppt | Zustand: oben gestoppt | Zustand: mittig gestoppt | Zustand: faehrt abwaerts | Zustand: faehrt aufwaerts   |
 | --------      | ------------   | ----          | --------        | ---             | ---                |
 | **Befehl**                                                                                              |
-| AUF           | auffahren      | -             | auffahren       | halt            | halt               |
-| ZU            | -              | zufahren      | zufahren        | halt            | halt               |
-| POS           | fahre zu Pos   | fahre zu Pos  | fahre zu Pos    | halt            | halt               |
-| STOP          | -              | -             | -               | halt            | halt               |
+| AUF           | auffahren      | -             | auffahren       | anhalten        | anhalten           |
+| ZU            | -              | zufahren      | zufahren        | anhalten        | anhalten           |
+| POS           | fahre zu Pos   | fahre zu Pos  | fahre zu Pos    | anhalten        | anhalten           |
+| STOP          | -              | -             | -               | anhalten        | anhalten           |
 
 ## Reaktionen im Detail
 
@@ -20,11 +20,13 @@
   * SollPos > IstPos, **Dir-Relais = 1**   -- 0,5s -->   **Power-Relais = 1**
   * SollPos < IstPos, **Dir-Relais = 0**   -- 0,5s -->   **Power-Relais = 1**
 
-* halt: 
+* anhalten: 
   * **Dir-Relais = 0**   -- 0,5s -->   **Power-Relais = 0**
 
 Hinweis: Während der 0,5s Wartezeit wird jeder weitere Befehl abgeblockt. 
 
 ## Weitere Reaktionen
 **Power-Relais = 1** führt zum Starten des Laufzeittimers und mit 
-**Power-Relais = 0** wird der Laufzeittimer wieder gestoppt. 
+**Power-Relais = 0** wird der Laufzeittimer wieder gestoppt.
+
+Der Laufzeittimerwert [s] entspricht jeweils einer IstPos [%]. Die IstPos [%s] wird sekuendlich mit der SollPos [%] verglichen. Gleichheit fuehrt zum Anhalten.  
