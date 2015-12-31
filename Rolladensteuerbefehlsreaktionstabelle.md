@@ -3,8 +3,8 @@
 |               | Zustand: unten gestoppt | Zustand: oben gestoppt | Zustand: mittig gestoppt | Zustand: faehrt abwaerts | Zustand: faehrt aufwaerts   |
 | --------      | ------------   | ----          | --------        | ---             | ---                |
 | **Befehl**                                                                                              |
-| AUF-POS       | auffahren      | -             | auffahren       | anhalten        | anhalten           |
-| ZU-POS        | -              | zufahren      | zufahren        | anhalten        | anhalten           |
+| SollPos = 100 (auf)   | auffahren      | -             | auffahren       | anhalten        | anhalten           |
+| SollPos = 0 (zu) | -              | zufahren      | zufahren        | anhalten        | anhalten           |
 | POS           | fahre zu Pos   | fahre zu Pos  | fahre zu Pos    | anhalten        | anhalten           |
 | STOP          | -              | -             | -               | anhalten        | anhalten           |
 
