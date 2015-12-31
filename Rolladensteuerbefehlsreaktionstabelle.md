@@ -28,7 +28,7 @@ Position des Rolladens wird im Folgenden mit Pos abgekürzt.
   * aufwaertsfahrt: **Power-Relais = 0**
 
 Hinweis: Während der 0,5 s Wartezeit (blockingtimer) wird jeder weitere Befehl abgeblockt. 
-Die Wartezeit, bevor das Power-Relais angesprochen werden darf, ist immer dann notwendig, wenn sich der Zustand des Dir-Relais aendert.
+Die Wartezeit, bevor das Power-Relais angesprochen werden darf, ist immer dann notwendig, wenn sich der Zustand des Dir-Relais aendern soll.
 
 ## Laufzeittimer 
 Der Laufzeittimer dient dem automatischen Anhalten des Rolladenantriebes. 
