@@ -24,7 +24,7 @@
 * anhalten: 
   * **Dir-Relais = 0**   -- 0,5 s -->   **Power-Relais = 0**
 
-Hinweis: Während der 0,5 s Wartezeit wird jeder weitere Befehl abgeblockt. 
+Hinweis: Während der 0,5 s Wartezeit (blockingtimer) wird jeder weitere Befehl abgeblockt. 
 Die Wartezeit, bevor das Power-Relais angesprochen werden darf, ist immer dann notwendig, wenn sich der Zustand des Dir-Relais aendert.
 
 ## Laufzeittimer 
