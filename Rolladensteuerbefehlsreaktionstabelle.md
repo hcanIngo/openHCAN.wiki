@@ -1,8 +1,8 @@
-# Rolladen: Steuerbefehls-Reaktionstabelle
+# Rolladen: Befehls-Reaktionstabelle
 
               | unten gestoppt | oben gestoppt | mittig gestoppt | faehrt abwaerts | faehrt aufwaerts
 --------      | ------------   | ----          | --------        | ---             | ---
-Steuerbefehl  |                |               |                 |                 |   
+**Befehl**    |                |               |                 |                 |   
 AUF           | auf            | -             | auf             | halt            | halt
 ZU            | -              | zu            | zu              | halt            | halt
 POS           | fahre zu Pos   | fahre zu Pos  | fahre zu Pos    | halt            | halt
