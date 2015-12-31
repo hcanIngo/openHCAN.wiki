@@ -8,7 +8,7 @@
 | POS           | fahre zu Pos   | fahre zu Pos  | fahre zu Pos    | halt            | halt               |
 | STOP          | -              | -             | -               | halt            | halt               |
 
-# Reaktionen im Detail
+## Reaktionen im Detail
 
 * zufahren:  
   * SollPos = 0, **Dir-Relais = 0**   -- 0,5s -->   **Power-Relais = 1**
@@ -24,3 +24,7 @@
   * **Dir-Relais = 0**   -- 0,5s -->   **Power-Relais = 0**
 
 Hinweis: Während der 0,5s Wartezeit wird jeder weitere Befehl abgeblockt. 
+
+## Weitere Reaktionen
+Power-Relais = 1 führt zum Starten des Laufzeittimers und mit 
+Power-Relais = 0 wird der Laufzeittimer wieder gestoppt. 
