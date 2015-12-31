@@ -11,4 +11,7 @@
 # Reaktionen im Detail
 * auffahren: SollPos = 100, Dir-Relais = 1 --0,5s--> Power-Relais = 1
 * zufahren:  SollPos = 0, Dir-Relais = 0 --0,5s--> Power-Relais = 1
-* fahre zu Pos: SollPos > IstPos, Dir-Relais = 1 --0,5s--> Power-Relais = 1
+* fahre zu Pos: 
+  * SollPos > IstPos, Dir-Relais = 1 --0,5s--> Power-Relais = 1
+  * SollPos < IstPos, Dir-Relais = 0 --0,5s--> Power-Relais = 1
+* halt: 
