@@ -1,5 +1,7 @@
 # Rolladen: Befehls-Reaktionstabelle
 
+Position des Rolladens wird im Folgenden mit Pos abgekürzt. 
+
 |               | Zustand: unten gestoppt | Zustand: oben gestoppt | Zustand: mittig gestoppt | Zustand: faehrt abwaerts | Zustand: faehrt aufwaerts   |
 | --------      | ------------   | ----          | --------        | ---             | ---                |
 | **Befehl**                                                                                              |
