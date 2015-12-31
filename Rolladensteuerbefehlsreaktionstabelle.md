@@ -26,7 +26,9 @@
 
 Hinweis: Während der 0,5s Wartezeit wird jeder weitere Befehl abgeblockt. 
 
-## Laufzeittimer (zur automatische Abschaltung des Rolladenantriebes)
+## Laufzeittimer 
+Der Laufzeittimer dient dem automatischen Anhalten des Rolladenantriebes. 
+
 **Power-Relais = 1** führt zum Starten des Laufzeittimers und mit 
 **Power-Relais = 0** wird der Laufzeittimer wieder gestoppt.
 
