@@ -11,18 +11,19 @@
 ## Reaktionen im Detail
 
 * zufahren:  
-  * SollPos = 0, **Power-Relais = 1**
+  * SollPos = 0, **Dir-Relais = 1**   --- 0,5 s --->   **Power-Relais = 1**
 
 * auffahren: 
-  * SollPos = 100, **Dir-Relais = 1**   --- 0,5 s --->   **Power-Relais = 1**
+  * SollPos = 100, **Power-Relais = 1**
 
 * fahre zu Pos: 
-  * SollPos > IstPos, **Dir-Relais = 1**   --- 0,5 s --->   **Power-Relais = 1**
-  * SollPos < IstPos, **Power-Relais = 1**
+  * SollPos > IstPos, **Power-Relais = 1**
+  * SollPos < IstPos, **Dir-Relais = 1**   --- 0,5 s --->   **Power-Relais = 1**
   * SollPos = IstPos, keine Reaktion (-)
 
 * anhalten: 
-  * **Dir-Relais = 0**   --- 0,5 s --->   **Power-Relais = 0**
+  * abwaertsfahrt: **Dir-Relais = 0**   --- 0,5 s --->   **Power-Relais = 0**
+  * aufwaertsfahrt: **Power-Relais = 0**
 
 Hinweis: Während der 0,5 s Wartezeit (blockingtimer) wird jeder weitere Befehl abgeblockt. 
 Die Wartezeit, bevor das Power-Relais angesprochen werden darf, ist immer dann notwendig, wenn sich der Zustand des Dir-Relais aendert.
