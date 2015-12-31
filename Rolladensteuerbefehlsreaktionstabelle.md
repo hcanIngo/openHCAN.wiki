@@ -5,7 +5,7 @@
 | **Befehl**                                                                                              |
 | SollPos = 100 (auf)   | auffahren      | -             | auffahren       | anhalten        | anhalten           |
 | SollPos = 0 (zu) | -              | zufahren      | zufahren        | anhalten        | anhalten           |
-| POS           | fahre zu Pos   | fahre zu Pos  | fahre zu Pos    | anhalten        | anhalten           |
+| SollPos = x          | fahre zu Pos   | fahre zu Pos  | fahre zu Pos    | anhalten        | anhalten           |
 | STOP          | -              | -             | -               | anhalten        | anhalten           |
 
 ## Reaktionen im Detail
