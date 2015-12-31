@@ -3,7 +3,6 @@
 
 |               | unten gestoppt | oben gestoppt | mittig gestoppt | faehrt abwaerts | faehrt aufwaerts   |
 | --------      | ------------   | ----          | --------        | ---             | ---                |
-|               |           gestoppt                             ||| faehrt                              ||
 | **Befehl**    |                |               |                 |                 |                    |
 | AUF           | auf            | -             | auf             | halt            | halt               |
 | ZU            | -              | zu            | zu              | halt            | halt               |
