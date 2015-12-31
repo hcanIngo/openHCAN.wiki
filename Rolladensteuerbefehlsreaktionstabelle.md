@@ -5,7 +5,7 @@
 | **Befehl**                                                                                              |
 | SollPos = 100 (auf)   | auffahren      | -             | auffahren       | anhalten        | anhalten           |
 | SollPos = 0 (zu) | -              | zufahren      | zufahren        | anhalten        | anhalten           |
-| SollPos = x          | fahre zu Pos   | fahre zu Pos  | fahre zu Pos    | anhalten        | anhalten           |
+| SollPos = x          | fahre zur Pos  | fahre zur Pos | fahre zur Pos   | anhalten        | anhalten           |
 | STOP          | -              | -             | -               | anhalten        | anhalten           |
 
 ## Reaktionen im Detail
@@ -16,7 +16,7 @@
 * auffahren: 
   * SollPos = 100, **Power-Relais = 1**
 
-* fahre zu Pos: 
+* fahre zur Pos: 
   * SollPos > IstPos, **Power-Relais = 1**
   * SollPos < IstPos, **Dir-Relais = 1**   --- 0,5 s --->   **Power-Relais = 1**
   * SollPos = IstPos, keine Reaktion (-)
