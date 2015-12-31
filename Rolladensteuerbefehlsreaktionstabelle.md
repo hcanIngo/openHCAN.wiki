@@ -21,5 +21,6 @@
   * SollPos < IstPos, **Dir-Relais = 0**   -- 0,5s -->   **Power-Relais = 1**
 
 * halt: 
-  **Dir-Relais = 0**   -- 0,5s -->   **Power-Relais = 0**
-  
+  * **Dir-Relais = 0**   -- 0,5s -->   **Power-Relais = 0**
+
+Hinweis: Während der 0,5s Wartezeit wird jeder weitere Befehl abgeblockt. 
