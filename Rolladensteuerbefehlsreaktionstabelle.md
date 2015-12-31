@@ -1,7 +1,7 @@
 # Rolladen: Befehls-Reaktionstabelle
 
 
-|               | unten gestoppt | oben gestoppt | mittig gestoppt | faehrt abwaerts | faehrt aufwaerts   |
+|               | Zustand: unten gestoppt | Zustand: oben gestoppt | Zustand: mittig gestoppt | Zustand: faehrt abwaerts | Zustand: faehrt aufwaerts   |
 | --------      | ------------   | ----          | --------        | ---             | ---                |
 | **Befehl**                                                                                              |
 | AUF           | auf            | -             | auf             | halt            | halt               |
