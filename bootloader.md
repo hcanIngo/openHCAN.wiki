@@ -31,9 +31,13 @@ compilieren:
     $ make clean
     $ make
 
+Ist der ATmega32/ATmega644p schon einmal verwendet wurden, dann ist das Loeschen des EEPROM sinnvoll:  
+
+    $ make erase_eeprom
+
 Dann wird er geflasht:
 
-    $ make load
+    $ make flash
 
 Nun sollten - wenn alles geklappt hat - FIRMWARE_CRC16_ERROR Frames auf
 dem HCAN Bus mit der Absender-Adresse 1023 erscheinen.
