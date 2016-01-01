@@ -1,4 +1,4 @@
-# Beispielabfragen auf den C1612-Server
+# Beispielabfragen an den C1612-Server
 
 ## Ueber den CAN-Bus per telican
 
