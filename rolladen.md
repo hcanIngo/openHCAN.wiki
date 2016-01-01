@@ -94,4 +94,4 @@ ROLLADEN_POSITION_REQUEST | gruppe im Frame gleich einer der Felder *gruppe0..3*
 
 ## Genaue Funktionsweise, State-Machine
 
-Weitere Details zur genauen Implementierung finden sich in *firmwares/controllerboard-1612-v01/rolladen.c*. Ein Bild der State-Machine ist *firmwares/controllerboard-1612-v01/rolladen-statemachine.png*. Hier Implementierungsdetail die [Steuerbefehlsreaktionstabelle](Rolladensteuerbefehlsreaktionstabelle). 
+Weitere Details zur genauen Implementierung finden sich in *firmwares/controllerboard-1612-v01/rolladen.c*. Ein Bild der State-Machine ist *firmwares/controllerboard-1612-v01/rolladen-statemachine.png*.  [Steuerbefehlsreaktionstabelle](Rolladensteuerbefehlsreaktionstabelle). 
