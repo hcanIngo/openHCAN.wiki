@@ -23,7 +23,7 @@ Mit der hier vorgestellten Lösung wird die HCAN-Homeautomation um ein Webinterf
 
 ### Einrichten des C1612-Server
 
-Nach Verdrahtung des ENC28J60-Mini-3-3V-5V-Ethernet-Module an das C1612-Board [Verdrahtung des C1612-Server](Verdrahtung des C1612-Server) wird der ATmega644 wie ein anderes C1612-Board geflasht (daher zuerst der Bootloader und dann die C1612-Firmeware über CAN) und per LAN-Leitung an das heimische Netzwerk (z.B. den DSL-Router) angeschlossen. Der C1612-Server bezieht nach Hochlauf automatisch seine IP-Adresse. Diese IP im Router-Interface in Erfahrung bringen und im hcanweb-Client in den Einstellungen eintragen. Hier ein paar Beispielabfragen auf dem [C1612-Server](BeispielabfragenC1612Server). 
+Nach Verdrahtung des ENC28J60-Mini-3-3V-5V-Ethernet-Module an das C1612-Board ([Verdrahtung des C1612-Server](Verdrahtung des C1612-Server)) wird der ATmega644 wie ein anderes C1612-Board geflasht (daher zuerst der Bootloader und dann die C1612-Firmeware über CAN) und per LAN-Leitung an das heimische Netzwerk (z.B. den DSL-Router) angeschlossen. Der C1612-Server bezieht nach Hochlauf automatisch seine IP-Adresse. Diese IP im Router-Interface in Erfahrung bringen und im hcanweb-Client in den Einstellungen eintragen. Hier ein paar Beispielabfragen auf dem [C1612-Server](BeispielabfragenC1612Server). 
 
 ### Installation des hcanweb-Client
 
