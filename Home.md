@@ -10,6 +10,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 - Openhab-Integration: [hcanhab](hcanhab), unter Verwendung des [C1612-Server](C1612-Server) 
 - [SMD-C1612-Controllerboard] (controller_1612_smd)
 - [Unterputz-Rolladenboard](rolladenboard)
+- Neues Device analogComparator
 
 # New @ 2014:
 - DCF77-Modul für das C1612-Board [DCF77](DCF77)
