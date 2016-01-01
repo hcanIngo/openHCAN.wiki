@@ -20,7 +20,7 @@
     34 days, 2:13
 
     > list
-    Nichts, da keine eds-Konfiguration.
+    Nichts, da keine EDS-Konfiguration.
 
     > show ee 4
     4
