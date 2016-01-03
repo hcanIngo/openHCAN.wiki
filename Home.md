@@ -59,3 +59,4 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
    * [multitaster](multitaster)
    * [poti](poti)
    * [zentralheizungspumpe](zentralheizungspumpe)
+ * Verwendung des ATmega644p anstelle des ATmega32 ermoeglicht
