@@ -28,7 +28,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 - [mkuserpanelconf](mkuserpanelconf): ein Script, welches Bedienfeld Configs erleichert
 - [check_hcan](check_hcan): ein Nagios-Plugin, mit dem eine HCAN Installation ueberwacht werden kann
 
-## Verbesserungen, Erweiterungen, Bugfixes
+### Verbesserungen, Erweiterungen, Bugfixes
 *  Firmware Controller-1612
     * Reedkontakte senden REEDKONTAKT_STATE_CHANGE Frames
     * Heizungen um HCAN-Frames zum Editieren ausgestattet (Vorbereitungen für GUI)
