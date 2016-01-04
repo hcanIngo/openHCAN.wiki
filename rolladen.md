@@ -62,7 +62,7 @@ Verhalten, wenn der Eintaster-Betrieb verwendet wird:
 *  ein langer "Stopp"-Tasterdruck wechselt die Richtung fuer den naechsten Tastendruck
 
 Im 2-Taster-Betrieb:
-Taster AUF und Taster AB starten den Rolladen in die dem Taster zugeordnete Richtung oder stoppen den Rolladen. 
+* Taster AUF und Taster AB starten den Rolladen in die dem Taster zugeordnete Richtung oder stoppen den Rolladen. 
 
 ## Kalibrieren der Laufzeit
 
