@@ -57,9 +57,12 @@ gruppe0..3  |     | primaere und weitere Gruppen des Rolladens                  
 
 ## Bedienung
 
-Es wird ein Eintaster-Betrieb verwendet:
+Verhalten, wenn der Eintaster-Betrieb verwendet wird:
 *  ein kurzer Tasterdruck startet oder stoppt den Rolladen
-*  ein langer Tasterdruck wechselt die Richtung
+*  ein langer "Stopp"-Tasterdruck wechselt die Richtung fuer den naechsten Tastendruck
+
+Im 2-Taster-Betrieb:
+Taster AUF und Taster AB starten den Rolladen in die dem Taster zugeordnete Richtung oder stoppen den Rolladen. 
 
 ## Kalibrieren der Laufzeit
 
