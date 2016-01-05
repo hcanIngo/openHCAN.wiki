@@ -83,9 +83,9 @@ Ist- und Soll-Zustand ueberein.
 
 Wird als Defaultwert 0 verwendet, so wird bei jedem unteren Anschlag kalibriert.
 
-Nach Reboot eines Controllerboards mit rolladen wissen die aktuelle Position des Rolladen nicht. Daher wird der Status so gesetzt, dass rekalibriert wird und in der Mitte steht (Pos. = 50 %), sodass sowohl ein AUF- als auch ein AB-Fahrauftrag den Rolladen vollstaendig hoch bzw. runter faehrt. 
+Nach Reboot eines Controllerboards mit Rolladen (-Device), wissen wir die aktuelle Position des Rolladen nicht. Der Status wird so gesetzt, dass rekalibriert wird und der Rolladen in der Mitte steht (Pos. = 50 %). So faehrt ein AUF- als auch ein AB-Fahrauftrag den Rolladen vollstaendig hoch bzw. runter. 
 
-Abgeschlossen ist die Kalibrierung, wenn der Rolladen in Untenfahrt gestoppt wird. Wird eine Kalibrierfahrt vor Erreichen der Untenlage gestoppt, so liegen die virtuelle Endlagen falsch, der Rolladen kann nicht vollstaendig oeffnen. Vorraussetzung ist selbstverstaendlich die realitaetsnahe Konfiguration der tatsaechlichen Laufzeit.
+Abgeschlossen ist die Kalibrierung, wenn der Rolladen in Untenfahrt gestoppt wird. Wird eine Kalibrierfahrt vor Erreichen der Untenlage gestoppt, so liegen die virtuelle Endlagen falsch, der Rolladen kann nicht vollstaendig oeffnen. Voraussetzung ist selbstverstaendlich die realitaetsnahe Konfiguration der tatsaechlichen Laufzeit.
 
 Bei einem Position-Set-Fahrauftrag wird niemals kalibriert.
 
