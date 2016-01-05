@@ -1,8 +1,10 @@
 # Allgemeines
 
-Eine Zeitzone hat kein physisches Aequivalent: sie repraesentiert einen
+Eine Zeitzone hat kein physisches Aequivalent: Sie repraesentiert einen
 Zeitbereich, der pro Wochentag gelten kann. Verwendet werden Zeitzonen u.a. von
 [Heizungen](heizung) und [Zeitschaltuhren](zeitschaltuhr).
+
+Eine Zeitzone muss auf dem Board konfiguriert sein, auf dem auch die Devices konfiguriert sind, die sie verwenden. So muss z.B. das Device Heizung und ihre Zeitzone im EDS des selben C1612-Controllerboards konfiguriert sein.
 
 # EDS Konfiguration
 
