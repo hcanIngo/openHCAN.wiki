@@ -79,9 +79,15 @@ multiplizieren und in *laufzeit* eintragen. Das wars!
 der oberen Endlage kalibiert werden soll. Das bedeutet: Wenn der Rolladen auf
 100% fahren soll (ganz hoch), dann schaltet das Relais erst nach weiteren 50%
 der Gesamtlaufzeit ab; damit ist er auf jeden Fall oben und damit stimmen der
-Ist- und Soll-Zustand ueberein. Da diese Kalibrierung aber in der Praxis kein
-Problem ist, sollte hier als Defaultwert 0 verwendet werden, so dass bei jedem
-oberen Anschlag kalibriert wird.
+Ist- und Soll-Zustand ueberein. 
+
+Wird als Defaultwert 0 verwendet, so wird bei jedem unteren Anschlag kalibriert.
+
+Nach Reboot eines Controllerboards mit rolladen wissen die aktuelle Position des Rolladen nicht. Daher wird der Status so gesetzt, dass rekalibriert wird und in der Mitte steht (Pos. = 50 %), sodass sowohl ein AUF- als auch ein AB-Fahrauftrag den Rolladen vollstaendig hoch bzw. runter faehrt. 
+
+Abgeschlossen ist die Kalibrierung, wenn der Rolladen in Untenfahrt gestoppt wird. Wird eine Kalibrierfahrt vor Erreichen der Untenlage gestoppt, so liegen die virtuelle Endlagen falsch, der Rolladen kann nicht vollstaendig oeffnen. Vorraussetzung ist selbstverstaendlich die realitaetsnahe Konfiguration der tatsaechlichen Laufzeit.
+
+Bei einem Position-Set-Fahrauftrag wird niemals kalibriert.
 
 ## Reaktion auf HCAN Frames
 
