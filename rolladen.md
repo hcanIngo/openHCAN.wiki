@@ -87,8 +87,9 @@ Nach Reboot eines Controllerboards mit Rolladen (-Device), wissen wir die aktuel
 
 Abgeschlossen ist die Kalibrierung, wenn der Rolladen in Untenfahrt gestoppt wird. Wird eine Kalibrierfahrt vor Erreichen der Untenlage gestoppt, so liegen die virtuelle Endlagen falsch, der Rolladen kann nicht vollstaendig oeffnen. Voraussetzung ist selbstverstaendlich die realitaetsnahe Konfiguration der tatsaechlichen Laufzeit.
 
-Bei einem Position-Set-Fahrauftrag wird niemals kalibriert.
-
+Bei einem Position-Set-Fahrauftrag (Position 0 % bis 100 %) wird niemals kalibriert. Im 2-Taster-Betrieb kann mit dem Rolladentaster-"ZU" manuell eine Kalibrierung angestossen werden. Wenn der Rolladen gestoppt ist und der 
+Rolladentaster-"ZU" laenger gerdrueckt wird. 
+ 
 ## Reaktion auf HCAN Frames
 
 Der Rolladen kann natuerlich auch ueber den HCAN Bus gesteuert werden; im
