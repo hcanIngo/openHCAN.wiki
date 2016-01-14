@@ -48,10 +48,15 @@ Feldname    | Bit | Beschreibung                                                
 port_power  |     | Output Port des Power Relais                                | 0..11                      
 port_dir    |     | Output Port des Direction Relais                            | 0..11                      
 taster      |     | Gruppe des Tasters, welcher den Rolladen steuert            | 1..254                     
-feature     |     | zur Zeit nicht verwendet                                    | default: 0                 
+feature     |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht | default: 0
+            | 0   | Die Obenlage kalibrieren. Sonst die Untenlage.              | default: 0           
 laufzeit    |     | Gesamtlaufzeit in 1/10s                                     | 0..65535, sinnvoll: 50..200
 max_rekalib |     | Gesamtlaufzeit, nach welcher die obere Lage kalibriert wird | default: 0                 
 gruppe0..3  |     | primaere und weitere Gruppen des Rolladens                  | 1..255; Ersatzwert: 255    
+
+# Feature
+Ist das Feature-Bit 0 gesetzt, so wird die Obenlage kalibriert. Sonst die Untenlage. 
+Kalibrierung der Obenlage ist z.B. fuer Raffstores interessant. 
 
 # Funktionsbeschreibung
 
