@@ -56,7 +56,7 @@ gruppe0..3  |     | primaere und weitere Gruppen des Rolladens                  
 
 # Feature
 Ist das Feature-Bit 0 gesetzt, so wird die Obenlage kalibriert. Sonst die Untenlage. 
-Kalibrierung der Obenlage ist z.B. fuer Raffstores interessant. 
+Kalibrierung der Obenlage fuer z.B. Raffstores. 
 
 # Funktionsbeschreibung
 
