@@ -51,7 +51,7 @@ taster      |     | Gruppe des Tasters, welcher den Rolladen steuert            
 feature     |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht | default: 0
             | 0   | Die Obenlage kalibrieren. Sonst die Untenlage.              | default: 0           
 laufzeit    |     | Gesamtlaufzeit in 1/10s                                     | 0..65535, sinnvoll: 50..200
-max_rekalib |     | Gesamtlaufzeit, nach welcher die obere Lage kalibriert wird | default: 0                 
+max_rekalib |     | Gesamtlaufzeit, nach welcher die Untenlage (opt. Obenlage) kalibriert wird | default: 0                 
 gruppe0..3  |     | primaere und weitere Gruppen des Rolladens                  | 1..255; Ersatzwert: 255    
 
 # Feature
