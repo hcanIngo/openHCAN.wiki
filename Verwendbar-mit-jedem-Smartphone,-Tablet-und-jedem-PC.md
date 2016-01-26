@@ -1,6 +1,6 @@
 # hcanweb - Kompatibilitätstabellen des Client
 
-Die App ist durch die verwendete Technik prinzipell mit jedem Smartphone, Tablet und jedem PC verwendbar.\\
+Die App ist durch die verwendete Technik prinzipell mit jedem Smartphone, Tablet und jedem PC verwendbar.
 
 Ja, leider gibt es wie immer ein aber: Das Gerät muss Anforderungen erfüllen, damit es überhaupt bzw. zufriedenstellend funktioniert: 
 *  Unterstüzung von HTML5
