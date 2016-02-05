@@ -4,8 +4,8 @@ Das ASCII Protocol ist eine eine alternative Transportschicht zum CAN Bus und fi
 Verwendung zwischen dem [Hostinterface](hostinterface_v02) und dem
 [hcanhid](hcanhid). Darunter liegt eine serielle Verbindung ueber USB.
 
-//Hinweis: Genau genommen muesste man hier nochmals trennen zwischen der
-eigentlichen ASCII-Repraesentation der HCAN Frames und den Steuerungsbefehlen.//
+Hinweis: Genau genommen muesste man hier nochmals trennen zwischen der
+eigentlichen ASCII-Repraesentation der HCAN Frames und den Steuerungsbefehlen.
 
 Die HCAN Frames werden als hex-codierte Zahlenketten uebertragen:
 
@@ -22,7 +22,7 @@ Ein Beispiel:
     C36a11000020402F
 
 Dabei stellt das *C* den Start und das *F* das Ende des Frames dar; die
-ersten 32bit (//36a11000//) stellen den 29bit Extended Identifier des CAN
+ersten 32bit (36a11000) stellen den 29bit Extended Identifier des CAN
 Protokolls dar (siehe [HCAN Protocol](hcan-protocol)).
 
 Es folgt das *size* Byte, ebenfalls hex-codiert: in diesem Falle *02*.
