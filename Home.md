@@ -5,9 +5,10 @@
 Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 # New @ 2016:
-- Redesign fuer das Device [rolladen](rolladen)
-- C1612-Server-Update: tuxgraphics TCP/IP stack Version 5.7 auf 5.10 angehoben (DHCP-Korrektur)
+- hcan4mqttc: HCAN-MQTT-Client
 - Vereinfachung fuer die Erstellung eigener Devices (C1612-Controllerboard-Devices)
+- C1612-Server-Update: tuxgraphics TCP/IP stack Version 5.7 auf 5.10 angehoben (DHCP-Korrektur)
+- Redesign fuer das Device [rolladen](rolladen)
 
 # New @ 2015:
 - [Bananapi als Hostinterface](bananapi-hi) (Hostinterfaces-Ersatz)
