@@ -8,7 +8,7 @@ Bus miteinander kommunizieren. Die eigentliche Arbeit erledigen die
 Controller-Module: hier sind Relais zum Schalten von 230V-Lasten und Sensoren
 wie Taster, Reedkontakte, Temperatur-Sensoren etc angeschlossen.
 
-Bedient wird die Hausautomatisierung ueber die Bedienfelder, kleine Unterputz-
+Bedient wird die Hausautomatisierung ueber Webinterface, die Bedienfelder, kleine Unterputz-
 Module mit einen LCD-Display und ein paar Tastern. Hier kann man z.B. die
 Raumtemperatur einstellen, Stati abfragen etc. Triviale Dinge wie Licht
 einschalten o.ae. kann natuerlich weiterhin per Taster gemacht werden.
