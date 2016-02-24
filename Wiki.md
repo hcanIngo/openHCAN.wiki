@@ -1,6 +1,7 @@
 # openHCAN Wiki
 
 ![logo](https://cloud.githubusercontent.com/assets/4243148/11906546/aa26f62e-a5cd-11e5-9f51-9ae772fecefe.jpg)
+[zur Webseite] (http://hcaningo.github.io/openHCAN/)
 
 Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
