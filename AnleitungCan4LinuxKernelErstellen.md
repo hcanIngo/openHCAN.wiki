@@ -38,7 +38,7 @@
   * cd ~
 
 ## can4linux holen und übersetzen
-  * svn checkout https://svn.code.sf.net/p/can4linux/code/trunk can4linux-code
+  * svn checkout https://svn.code.sf.net/p/can4linux/code/trunk@502 can4linux-code-502
   * cd /root/can4linux-code/can4linux/
   * make TARGET=BANANAPI
 
