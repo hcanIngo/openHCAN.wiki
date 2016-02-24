@@ -1,3 +1,5 @@
+[![logo](https://cloud.githubusercontent.com/assets/4243148/11906546/aa26f62e-a5cd-11e5-9f51-9ae772fecefe.jpg)](http://hcaningo.github.io/openHCAN/)
+
 *  [Einfuehrung](einfuehrung)
 
 *  [Ziele, Anforderungen und Features](features)
