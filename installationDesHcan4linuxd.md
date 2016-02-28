@@ -33,6 +33,7 @@
     HC2:2345:respawn:/usr/sbin/hcan4linuxd
     HC3:2345:respawn:/usr/sbin/hcanaddressd
     HC4:2345:respawn:/usr/bin/telican --timed
+    HC5:2345:respawn:/usr/sbin/hcan4mqttc
     
 ####  Kontrolle welche Prozesse laufen (nach Reboot)
 
