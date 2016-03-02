@@ -49,6 +49,7 @@
       * [EDS - EEPROM Data System](eds)
     * [Patches](patch/index)
     * [HCAN Protokoll](hcan-protocol)
+    * [HCAN Protokoll Referenz](hcan-protocol-referenz)
 
 *  [openHCAN Webseite](http://hcaningo.github.io/openHCAN/)
 *  [openHCAN Forum](http://openhcan.org)
