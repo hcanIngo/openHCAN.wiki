@@ -12,3 +12,8 @@
 *  sudo apt-get install libreadline-gplv2-dev
 *  sudo apt-get install libxml++2.6-dev
 *  sudo apt-get install pkg-config
+
+#### Alles compilieren und installieren
+
+*  cd openHCAN
+*  make
