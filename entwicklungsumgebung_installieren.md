@@ -4,7 +4,7 @@
 
 *  git clone https://github.com/hcanIngo/openHCAN.git
 *  sudo apt-get install indent xalan g++ libboost-dev libboost-program-options-dev libboost-regex-dev libreadline-gplv2-dev libxml++2.6-dev pkg-config
-*  sudo apt-get install avr-gcc avr-libc avrdude avarice gdb-avr
+*  sudo apt-get install gcc-avr avr-libc avrdude avarice gdb-avr
 
 #### Alles compilieren und installieren
 
