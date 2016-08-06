@@ -10,6 +10,7 @@
     * [Inbetriebnahme des Starterkits](inbetriebnahme)
     * [Lampenschaltungen](lampenschaltungen)
     * [telican](telican-tutorial)
+    * [Entwicklungsumgebung installieren](entwicklungsumgebung_installieren)
 
 *  FAQ
     * [Terminologie](terminologie)
