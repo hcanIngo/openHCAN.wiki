@@ -1,4 +1,4 @@
-# Entwicklungsumgebung installieren (angewendet @ Ubuntu 16.04)
+# Entwicklungsumgebung installieren (angewendet @ Ubuntu 16.04 - 64 Bit)
 
 #### Aktuelle HCAN-Quellen holen und Buildumgebung installieren
 
