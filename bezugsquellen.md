@@ -7,7 +7,7 @@ Reichelt kann alle Bauteile liefern (Stand: 20091012). **Der MCP 2515 I/P (DIP) 
 Alternative Lieferanten fuer MCP2515 (Stand 20090726) z.B.:
 
 
-*  [https://www.it-wns.de](https///www.it-wns.de)
+*  [https://www.it-wns.de](https://www.it-wns.de/)
 
 *  [http://de.farnell.com](http://de.farnell.com)
 
