@@ -8,7 +8,7 @@ OpenHAB eröffnet diverse Möglichkeiten zur Erweiterung der Haussteuerung und b
 
 
 
-## OpenHab auf dem Pi kontollieren
+## OpenHab auf dem Pi vom Entwicklungs-PC aus kontrollieren
 ### OpenHab stoppen
     openHCAN/hcanhab$ make stop
     Stopping Open Home Automation Bus Daemon
