@@ -1,5 +1,7 @@
 # Installation der HCAN-Dienste
 
+#### Alternativ siehe auch: [Entwicklungsumgebung installieren](entwicklungsumgebung_installieren)
+
 #### Aktuelle HCAN-Quellen holen und Buildumgebung installieren
 
 *  git clone https://github.com/hcanIngo/openHCAN.git
