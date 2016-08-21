@@ -1,4 +1,4 @@
-# Schritte zum neuen Device
+# Schritte zum neuen Device (C1612-Controllerboard-Device)
 
 1. In der openHCAN/xml/eds.xml unter z.B. block type="10" eine Nummer fuer das Device vergeben, 
    die im System noch nicht verwendet wird. Und einen eindeutigen Namen, sowie die benoetigten Daten.
