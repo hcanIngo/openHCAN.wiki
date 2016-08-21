@@ -5,7 +5,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 # New @ 2016:
 - Anleitung: [Entwicklungsumgebung installieren](entwicklungsumgebung_installieren) (unter Ubuntu 16.04)
 - hcan4mqttc: HCAN-MQTT-Client (can4linux <-> mqtt)
-- Vereinfachung fuer die Erstellung eigener Devices (C1612-Controllerboard-Devices)
+- Vereinfachung fuer die [Erstellung eigener Devices](ErstellungEinesC1612Device) (C1612-Controllerboard-Devices)
 - C1612-Server-Update: tuxgraphics TCP/IP stack Version 5.7 auf 5.10 angehoben (DHCP-Korrektur)
 - Redesign fuer das Device [rolladen](rolladen)
 
