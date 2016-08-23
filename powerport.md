@@ -21,7 +21,8 @@ Collector). Das Relais/SSR schaltet dann einer 230V Phase zu einem Verbraucher.
     set gruppe0 1
     set gruppe1 255
     set gruppe2 255
-    set gruppe3 255
+    set timer 255
+    set mute 255
     exit
 
 Feldname   | Bit | Beschreibung                                                                     | Belegung
@@ -68,7 +69,7 @@ dem anfragenden Teilnehmer beruecksichtigt werden!
 Impulsausgang, verzögert ein, automatisch aus, Nachlauf.
 Sowie die Implementierung eines Kurzzeitwecker (weck_page) als einen Anwendungsfall für "Verzögert ein".
 
-Für die Feature-Bits 1 bis 3 ist in gruppe3 ein Timerwert in Sekunden einzutragen (max. 127 Sekunden). Wenn das MSB in gruppe3 == 0 ist, dann wird der Timerwert in Minuten interpretiert (max. 2 Stunden und 12 Minuten).
+Für die Feature-Bits 1 bis 3 ist in timer ein Timerwert in Sekunden einzutragen (max. 127 Sekunden). Wenn das MSB in timer 0 ist, dann wird der Timerwert in Minuten interpretiert (max. 2 Stunden und 12 Minuten).
 
 **__Beispiel verzögert_ein:__**
 
@@ -78,7 +79,8 @@ Für die Feature-Bits 1 bis 3 ist in gruppe3 ein Timerwert in Sekunden einzutrag
     set gruppe0 33
     set gruppe1 255
     set gruppe2 255
-    set gruppe3 158  # 30 s verzögert ein +128 (obere Bit fuer Sek)
+    set timer 158  # 30 s verzögert ein +128 (obere Bit fuer Sek)
+    set mute 255
     exit
 
 
@@ -90,7 +92,8 @@ Für die Feature-Bits 1 bis 3 ist in gruppe3 ein Timerwert in Sekunden einzutrag
     set gruppe0 81
     set gruppe1 255
     set gruppe2 255
-    set gruppe3 133  # 5 s auto-aus +128 (obere Bit fuer Sek)
+    set timer 133  # 5 s auto-aus +128 (obere Bit fuer Sek)
+    set mute 255
     exit
 
 
@@ -102,5 +105,6 @@ Für die Feature-Bits 1 bis 3 ist in gruppe3 ein Timerwert in Sekunden einzutrag
     set gruppe0 8    # schalter (Bewegungsmelder)
     set gruppe1 255
     set gruppe2 255
-    set gruppe3 1    # 1 min
+    set timer 1    # 1 min
+    set mute 255
     exit
