@@ -19,7 +19,7 @@ ist liegen am Taster-Port 5V (durch den internen Pullup) an.
 Feldname | Bit | Beschreibung                                                                | Belegung  
 -------- | --- | ------------                                                                | --------  
 port     |     | Nummer des Input-Ports, an dem der Taster angeschlossen ist                 | 0..15     
-gruppe   |     | Gruppe, im TASTER_DOWN-/TASTER_UP-Frame                                     | 1..254    
+gruppe   |     | Gruppe im TASTER_DOWN-/TASTER_UP-Frame                                     | 1..254    
 feature  |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht                 | default: 0
          | 0   | Entprellzeit: 1: 1000ms; 0: 30ms                                            | default: 0
          | 1   | Konfiguration als Rollladentaster AUF                                       | default: 0
