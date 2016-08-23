@@ -6,11 +6,21 @@ Zusätzlich ist es möglich den Schalter erst unterhalb einer konfigurierten Hel
 
     create schalter
     set port 14
-    set feature 1 #invertieren
+    set feature 1 # invertieren
     set gruppe 45
     exit
 
+Feldname | Bit | Beschreibung                                                                         | Belegung  
+-------- | --- | ------------                                                                         | --------  
+port     |     | Nummer des Input-Ports, an dem der Schalter angeschlossen ist                        | 0..15     
+gruppe   |     | Gruppe, welche beim Versenden der POWER_GROUP_ON/POWER_GROUP_OFF Frames gesetzt wird | 1..254    
+feature  |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht                          | default: 0
+         | 0   | Invertiert den am port gelesenen Zustand                                             | default: 0
+         | 1   | Deaktiviert den internen Pullup am port                                              | default: 0
+
+
+
 
 **__Schalter-Feature Bits (Aktivierung durch Setzen):__**
-- Bit 0: Invertiert den am port gelesenen Zustand
-- Bit 1: Deaktiviert den internen Pullup am port
+- Bit 0: 
+- Bit 1: 
