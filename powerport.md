@@ -48,12 +48,12 @@ Ein Powerport reagiert folgendermassen:
 Falls eine Gruppe der Gruppen-Felder gleich der Gruppe im Frame ist, toggled er
 (aendert seinen Zustand); d.h. war er aus, so schaltet er ein und umgekehrt.
 
-## POWER_GROUP_ON
+## POWER_GROUP_ON oder SCHALTER_GROUP_ON
 
 Falls eine Gruppe der Gruppen-Felder gleich der Gruppe im
 Frame ist, schaltet er ein, sofern er aus war.
 
-## POWER_GROUP_OFF
+## POWER_GROUP_OFF oder SCHALTER_GROUP_OFF
 
 Falls eine Gruppe der Gruppen-Felder gleich der Gruppe im
 Frame ist, schaltet aus ein, sofern er an war.
