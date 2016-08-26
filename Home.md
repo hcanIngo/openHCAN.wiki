@@ -3,7 +3,7 @@
 Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 # New @ 2016:
-- mute (de-/aktivieren) fuer die Devices [powerport](powerport) und [rolladen](rolladen)
+- mute (de-/aktivieren) fuer die Devices [powerport](powerport) und [rolladen](rolladen). **Achtung:** Die Konfiguration der beiden Devices ist erweitert!
 - Anleitung: [Entwicklungsumgebung installieren](entwicklungsumgebung_installieren) (unter Ubuntu 16.04)
 - hcan4mqttc: HCAN-MQTT-Client (can4linux <-> mqtt)
 - Vereinfachung fuer die [Erstellung eigener Devices](ErstellungEinesC1612Device) (C1612-Controllerboard-Devices)
