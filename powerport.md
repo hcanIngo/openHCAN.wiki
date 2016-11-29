@@ -36,7 +36,7 @@ feature    |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht  
            | 4   | Benötigt für Wecker (weck_page) und daher freizuhalten.                          | default: 0
            | 5   | Benötigt für Wecker (weck_page) und daher freizuhalten.                          | default: 0
 gruppe0..2 |     | Gruppen-IDs, siehe Funktionsbeschreibung                                         | 1..255; Ersatzwert: 255
-timer      |     | Timeoutzeitdauer, falls ein entsprechendes Feature gesetzt ist                   | 1..255
+timer      |     | Timeoutzeitdauer, falls ein entsprechendes Feature gesetzt ist. Daher für die Zeitfunktion  unbedingt das gewünschte Featurebit setzen!                   | 1..255
 mute       |     | Gruppen-ID ueber den dieser Powerport de-/aktiviert wird                          | 1..255; Ersatzwert: 255
 
 # Funktionsbeschreibung
