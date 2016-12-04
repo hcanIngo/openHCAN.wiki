@@ -126,7 +126,7 @@ sind folgende Optionen moeglich:
 
 *  wenn [hcand](hcand) und [hcanaddressd](hcanaddressd) nicht auf dem gleichen Rechner laufen, so kann mit ''-a'' die IP-Adresse mitgeteilt werden
 
-* {{hcan20.jpg}}wenn [hcand](hcand) und [hcanaddressd](hcanaddressd) nicht auf dem gleichen Rechner wie telican laufen, so kann die Shell-Umgebungsvariable HCAND_ADDRESS mit der IP Adresse gesetzt werden; dadurch spart man sich den ''-a'' Parameter
+* Wenn [hcand](hcand) und [hcanaddressd](hcanaddressd) nicht auf dem gleichen Rechner wie telican laufen, so kann die Shell-Umgebungsvariable HCAND_ADDRESS mit der IP Adresse gesetzt werden; dadurch spart man sich den ''-a'' Parameter
 
 *  mit ''--ignore-type'' wird der Board-Typ ignoriert; es wird der einfachste Driver fuer das Board geladen
 
