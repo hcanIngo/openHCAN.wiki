@@ -82,7 +82,7 @@ kann im EEPROM an der Adresse 5 gesetzt werden:
     > set ee 5 4
     > quit
 
-oder: {{hcan20.jpg}}
+oder: 
     
     $ telican -c 412
     > set sysloglevel 4
