@@ -7,11 +7,11 @@
 *  [Ueberblick ueber das Gesamtsystem](systemueberblick)
 
 *  Tutorials
+    * [Entwicklungsumgebung installieren](entwicklungsumgebung_installieren)
     * [Inbetriebnahme Kurzanleitung](inbetriebnahme_kurz)
     * [Inbetriebnahme des Starterkits](inbetriebnahme)
     * [Lampenschaltungen](lampenschaltungen)
     * [telican](telican-tutorial)
-    * [Entwicklungsumgebung installieren](entwicklungsumgebung_installieren)
 
 *  FAQ
     * [Terminologie](terminologie)
