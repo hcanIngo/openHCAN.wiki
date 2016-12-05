@@ -7,6 +7,7 @@
 *  [Ueberblick ueber das Gesamtsystem](systemueberblick)
 
 *  Tutorials
+    * [Inbetriebnahme kurz](inbetriebnahme_kurz)
     * [Inbetriebnahme des Starterkits](inbetriebnahme)
     * [Lampenschaltungen](lampenschaltungen)
     * [telican](telican-tutorial)
