@@ -17,3 +17,4 @@ gruppe   |     | Gruppe im  SCHALTER_ON-/SCHALTER_OFF-Frame                     
 feature  |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht               | default: 0
          | 0   | Invertiert den am port gelesenen Zustand                                  | default: 0
          | 1   | Deaktiviert den internen Pullup am port                                   | default: 0
+         | 2   | Schalter als Mute-Schalter verwendet (Mute ein/aus)                       | default: 0
