@@ -127,14 +127,14 @@ Uebrigens: Bei den Konfigurationen der Bedienfelder hilft [mkuserpanelconf](mkus
 
 ## Statusanzeige auf der Screensaverpage (Hauptseite mit Datum und Uhrzeit)
 
-- Lampen: z.B. "L3" 3 Lampen sind aktiv
+- Lampen: z.B. "L3" drei Lampen sind aktiv
 
-- Sonstige:  z.B. "S2" 2 Sonstige sind aktiv
+- Sonstige:  z.B. "S2" zwei Sonstige sind aktiv
 
-- Mute: z.B. "P1" 1 Passiv-Zustand liegt vor
+- Mute: z.B. "P1" ein Passiv-Zustand liegt vor
 
-- Fenster: z.B. "F4" 4 Fenster sind offen
+- Fenster: z.B. "F4" vier Fenster sind offen
 
-- Heizungen: z.B. "H8" die Solltemperatur betraegt fuer 8 Heizungen > 15°C
-             z.B. "h6" die Solltemperatur betraegt fuer 6 Heizungen > 0°C (Frostschutz)
-             z.B. keine Anzeige mit h, dann sind alle Heizungen aus
+- Heizungen: z.B. "H8" die Solltemperatur betraegt fuer acht Heizungen > 15°C
+             z.B. "h6" die Solltemperatur betraegt fuer sechs Heizungen > 0°C (Frostschutz)
+             z.B. keine Anzeige mit "h" oder "H", dann sind alle Heizungen aus
