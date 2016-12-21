@@ -20,7 +20,7 @@ Adresse   | Verwendung
 Hinweis: HCAN Adressen sind nicht zu verwechseln mit Gruppen bzw. IDs von
 Devices!
 
-Es ist zu unterscheiden zwischen Unicast- und Multicast-Adressen. Erstere werdenfuer Endgeraete verwendet; somit ist eine End-zu-End-Kommunikation moeglich. Multicast Adressen sind einem speziellen Dienst oder einer Dienst-Art zugewiesen. Ein Frame an eine Multicast-Adresse wird von allen Geraeten verarbeitet, die sich
+Es ist zu unterscheiden zwischen Unicast- und Multicast-Adressen. Erstere werden fuer Endgeraete verwendet; somit ist eine End-zu-End-Kommunikation moeglich. Multicast Adressen sind einem speziellen Dienst oder einer Dienst-Art zugewiesen. Ein Frame an eine Multicast-Adresse wird von allen Geraeten verarbeitet, die sich
 fuer diese Adresse interessieren.
 
 Hinweis: Zur Zeit waere eine Unterscheidung zwischen Unicast- und Multicast
