@@ -1,11 +1,11 @@
 # Userpanel Statusanzeige
 
 In der Hauptseite des Bedienpanels können Zustände wie 
-- Aktive Kindersicherungen
-- Aktive Heizungen
-- Geöffnete Fenster
-- Eingeschaltete Lampen
-- Eingeschaltete Sonstige
+- Aktive Kindersicherungen (P)
+- Aktive Heizungen (H)
+- Geöffnete Fenster (F)
+- Eingeschaltete Lampen (L)
+- Eingeschaltete Sonstige (S)
 angezeigt werden. 
  
 # EDS Konfiguration
