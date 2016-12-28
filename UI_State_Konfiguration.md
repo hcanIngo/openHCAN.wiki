@@ -1,6 +1,12 @@
 # Userpanel Statusanzeige
 
-TODO
+In der Hauptseite des Bedienpanels können Zustände wie 
+- Aktive Kindersicherungen
+- Aktive Heizungen
+- Geöffnete Fenster
+- Eingeschaltete Lampen
+- Eingeschaltete Sonstige
+angezeigt werden. 
  
 # EDS Konfiguration
 
