@@ -3,6 +3,7 @@
 Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 # Ausblick:  New @ 2017:
+- Release 3.0
 - Statusanzeige im Bedienpanel und "Leave and Come"-Page
 
 # New @ 2016:
