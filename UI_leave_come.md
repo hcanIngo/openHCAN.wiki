@@ -6,11 +6,11 @@ Diese entscheidet anhand des [Heizungszustandes] (UI_State_Konfiguration), ob wi
 Ermittelt das System: 
 - Leave 
   - LCD-Anzeige:  "Verbraucher abschalten?"
-  - Drücken der Ok-Taste führt zum Abschalten aller Verbraucher, die in der UI-State-Konfiguration (UI_State_Konfiguration) eingetragen sind und nicht als ignore-Gruppe. 
+  - Drücken der Ok-Taste führt zum Abschalten aller Verbraucher, die in der [UI-State-Konfiguration] (UI_State_Konfiguration) eingetragen sind und nicht als ignore-Gruppe. 
 
 - Come 
   - LCD-Anzeige:  "Automatik-Modus fuer Heizungen?"
-  - Drücken der Ok-Taste führt zum aktivieren der Automatik aller Heizungen, die in der UI-State-Konfiguration (UI_State_Konfiguration) eingetragen sind
+  - Drücken der Ok-Taste führt zum aktivieren der Automatik aller Heizungen, die in der [UI-State-Konfiguration] (UI_State_Konfiguration) eingetragen sind
 
 # EDS Konfiguration 
 
