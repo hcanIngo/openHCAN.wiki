@@ -128,7 +128,7 @@ Eingeschaltete Lampen (L = Lampe; L4 = vier eingeschaltete Lampen).
     set lampe23 255
     exit
     
-Eingeschaltete Sonstige (S = Sonstiges; S1 = ein eingeschaltetes Sonstiges Betriebmittel).
+Eingeschaltete Sonstige (S = Sonstiges; S1 = ein eingeschaltetes sonstiges Betriebmittel).
     
     create userpanel_sonstige
     set sonstiges0 107	# Musik-Anlage
