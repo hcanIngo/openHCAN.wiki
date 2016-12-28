@@ -4,6 +4,9 @@ TODO
  
 # EDS Konfiguration
 
+Aktive Kindersicherungen (P = Passiv, daher Kindersicherung aktiv; P3 = drei Kindersicherungen aktiv).  
+Es erfolgt keine Anzeige, wenn alles aktiv ist, daher keine Kindersicherung zur Passivitaet führt. 
+
     create userpanel_mute
     set mute0 110 	# EG 
     set mute1 255
@@ -31,11 +34,13 @@ TODO
     set mute23 255
     exit
     
+Aktive Heizungen / Solltemperatur (H = Heizungen > 15°C, h = Heizungen > 0°C).
+Es erfolgt keine Anzeige, wenn alle Heizungen aus sind (alle 0°C melden).  
     
     create userpanel_heizungen
     set heizung0 112 	# EG Flur
-    set heizung1 255
-    set heizung2 255
+    set heizung1 255    # z.B. Kindersicherung im Kinderzimmer 1
+    set heizung2 255    # z.B. Kindersicherung im Kinderzimmer 2
     set heizung3 255
     set heizung4 255
     set heizung5 255
@@ -59,6 +64,7 @@ TODO
     set heizung23 255
     exit
     
+Geöffnete Fenster (F = Fenster; F2 = zwei offene Fenster).
     
     create userpanel_reedkontakte
     set reed0 24 		# S-Tuer OG
@@ -87,6 +93,7 @@ TODO
     set reed23 255
     exit
     
+Eingeschaltete Lampen (L = Lampe; L4 = vier eingeschaltete Lampen).
     
     create userpanel_lampen
     set lampe0 36		# OG S-Decke
@@ -115,6 +122,7 @@ TODO
     set lampe23 255
     exit
     
+Eingeschaltete Sonstige (S = Sonstiges; S1 = ein eingeschaltetes Sonstiges Betriebmittel).
     
     create userpanel_sonstige
     set sonstiges0 107	# Musik-Anlage
