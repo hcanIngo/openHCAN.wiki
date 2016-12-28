@@ -4,7 +4,7 @@ In der Hauptseite des Bedienpanels gelangen wir mit drücken der Ok-Taste zur "L
 Diese entscheidet anhand des [Heizungszustandes] (UI_State_Konfiguration) und eingeschalteter Lampen und Sonstigen, ob wir das Haus verlassen wollen (Leave) oder zuhause ankommen (Come). Daher Heizungen auf Frostschutz, Lampen und Sonstige ausschalten. 
 
 Hinweis: 
-Come hängt aktuell daran, ob alle Heizungen auf Frostschutz stehen. Diese Abfrage ist für den Sommen sicherlich ungeeignet und wird ggf. in einer späteren Version entsprechend angepasst. 
+Come hängt aktuell daran, ob alle Heizungen auf Frostschutz stehen. Diese Abfrage ist zum einen nach ca. 11h hinfällig und für den Sommer sicherlich ungeeignet und wird ggf. in einer späteren Version entsprechend angepasst. 
 
 Ermittelt das System: 
 - Leave 
