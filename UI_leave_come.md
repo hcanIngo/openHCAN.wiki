@@ -1,7 +1,7 @@
 # Userpanel "Leave and Come"-Page
 
 In der Hauptseite des Bedienpanels gelangen wir mit drücken der Ok-Taste zur "Leave and Come"-Page.
-Diese entscheidet anhand des Heizungszustandes, ob wir das Haus verlassen wollen (Leave) oder zuhause ankommen (Come). 
+Diese entscheidet anhand des [Heizungszustandes] (UI_State_Konfiguration), ob wir das Haus verlassen wollen (Leave) oder zuhause ankommen (Come). 
 
 # EDS Konfiguration 
 
