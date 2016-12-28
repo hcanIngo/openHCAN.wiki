@@ -5,7 +5,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 # Ausblick:  New @ 2017:
 - Release 3.0
 - [Statusanzeige im Bedienpanel] (UI_State_Konfiguration)
-- ["Leave and Come"-Page] (UI_leave_come)
+- ["Leave and Come"-Page] (UI_leave_come) im Bedienpanel
 - Bugfixes für das Bedienpanel (z.B. die Gesamt-Heiz-Page)
 
 # New @ 2016:
