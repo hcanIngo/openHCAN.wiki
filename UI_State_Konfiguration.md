@@ -1,7 +1,7 @@
 # Userpanel Statusanzeige
 
 In der Hauptseite des Bedienpanels können Zustände wie 
-- Aktive Kindersicherungen (P)
+- Passiv (P)
 - Aktive Heizungen (H)
 - Geöffnete Fenster (F)
 - Eingeschaltete Lampen (L)
