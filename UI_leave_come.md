@@ -3,6 +3,15 @@
 In der Hauptseite des Bedienpanels gelangen wir mit drücken der Ok-Taste zur "Leave and Come"-Page.
 Diese entscheidet anhand des [Heizungszustandes] (UI_State_Konfiguration), ob wir das Haus verlassen wollen (Leave) oder zuhause ankommen (Come). 
 
+Ermittelt das System: 
+- Leave 
+  - LCD-Anzeige:  "Verbraucher abschalten?"
+  - Drücken der Ok-Taste führt zum Abschalten aller Verbraucher, die in der UI-State-Konfiguration (UI_State_Konfiguration) eingetragen sind und nicht als ignore-Gruppe. 
+
+- Come 
+  - LCD-Anzeige:  "Automatik-Modus fuer Heizungen?"
+  - Drücken der Ok-Taste führt zum aktivieren der Automatik aller Heizungen, die in der UI-State-Konfiguration (UI_State_Konfiguration) eingetragen sind
+
 # EDS Konfiguration 
 
     create leave_come_page
