@@ -10,7 +10,7 @@ Diese entscheidet anhand des [Heizungszustandes] (UI_State_Konfiguration), ob wi
     set parent_id 1
     set next_id 4
     set prev_id 0
-    set ignore0 162 	# AB G-B
+    set ignore0 13 	# AB Lampe
     set ignore1 255
     set ignore2 255
     set ignore3 255
