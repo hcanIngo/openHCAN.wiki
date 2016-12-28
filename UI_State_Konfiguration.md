@@ -4,7 +4,7 @@ TODO
  
 # EDS Konfiguration
 
-create userpanel_mute
+  create userpanel_mute
   set mute0 110 	# EG 
   set mute1 255
   set mute2 255
@@ -29,10 +29,10 @@ create userpanel_mute
   set mute21 255
   set mute22 255
   set mute23 255
-exit
+  exit
 
 
-create userpanel_heizungen
+  create userpanel_heizungen
   set heizung0 112 	# EG Flur
   set heizung1 255
   set heizung2 255
@@ -57,10 +57,10 @@ create userpanel_heizungen
   set heizung21 255
   set heizung22 255
   set heizung23 255
-exit
+  exit
 
 
-create userpanel_reedkontakte
+  create userpanel_reedkontakte
   set reed0 24 		# S-Tuer OG
   set reed1 255
   set reed2 255
@@ -85,10 +85,10 @@ create userpanel_reedkontakte
   set reed21 255
   set reed22 255 
   set reed23 255
-exit
+  exit
 
 
-create userpanel_lampen
+  create userpanel_lampen
   set lampe0 36		# OG S-Decke
   set lampe1 255
   set lampe2 255
@@ -113,10 +113,10 @@ create userpanel_lampen
   set lampe21 255
   set lampe22 255
   set lampe23 255
-exit
+  exit
 
 
-create userpanel_sonstige
+  create userpanel_sonstige
   set sonstiges0 107	# Musik-Anlage
   set sonstiges1 255
   set sonstiges2 255
@@ -141,4 +141,4 @@ create userpanel_sonstige
   set sonstiges21 255	
   set sonstiges22 255	
   set sonstiges23 255
-exit
+  exit
