@@ -47,7 +47,8 @@ Konfiguration auf Controller A:
     set gruppe0 101
     set gruppe1 1
     set gruppe2 2
-    set gruppe3 3
+    set timer 255     # ex. gr 3 = 3
+    set mute 255
     exit
 
 
@@ -91,7 +92,8 @@ Konfiguration auf Controller A:
     set gruppe0 102
     set gruppe1 255
     set gruppe2 255
-    set gruppe3 255
+    set timer 255
+    set mute 255
     exit
 
 Konfiguration auf Controller B:
@@ -110,7 +112,8 @@ Konfiguration auf Controller B:
     set gruppe0 104
     set gruppe1 255
     set gruppe2 255
-    set gruppe3 255
+    set timer 255
+    set mute 255
     exit
     
     # Die Lichtzonendefinition als "Schaltzentrale"
@@ -222,7 +225,8 @@ Die beiden Powerports schalten ab.
     set gruppe0 101
     set gruppe1 1
     set gruppe2 254
-    set gruppe3 255
+    set timer 255
+    set mute 255
     exit
     
     # Taster T2
@@ -239,7 +243,8 @@ Die beiden Powerports schalten ab.
     set gruppe0 102
     set gruppe1 2
     set gruppe2 254
-    set gruppe3 255
+    set timer 255
+    set mute 255
     exit
     
     # Taster T3
@@ -263,7 +268,8 @@ Die beiden Powerports schalten ab.
     set gruppe0 103
     set gruppe1 255
     set gruppe2 255
-    set gruppe3 255
+    set timer 255
+    set mute 255
     exit
     
     # Lampe L4
@@ -273,7 +279,8 @@ Die beiden Powerports schalten ab.
     set gruppe0 104
     set gruppe1 255
     set gruppe2 255
-    set gruppe3 255
+    set timer 255
+    set mute 255
     exit
     
     # Lichtzone fuer L3 und L4
