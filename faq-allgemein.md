@@ -1,6 +1,6 @@
 # Allgemeine FAQ
 
-**Q: Braucht man dazu Linux oder laeuft das auch unter Windows ?**
+**Q: Braucht man dazu Linux oder laeuft das auch unter Windows?**
 
 Zur Zeit laufen die PC-basierten Tools ([telican](telican),[hcand](hcand),[hcanhid](hcanhid)) nur
 unter Linux.  Ich persoenlich nutze kein Windows, daher hat ein Port fuer mich
@@ -42,7 +42,7 @@ eine oder andere koennte in den naechsten Jahren sicher dazukommen!
 
 HCAN ist Opensource, feel free :-)
 
-**Q: Muss denn ein Linux Server laufen, damit der Hausbus funktioniert ?**
+**Q: Muss denn ein Linux Server laufen, damit der Hausbus funktioniert?**
 
 Nein, es wird kein Server zum reinen Betrieb benoetigt. Die Module sind
 Bus-Master, d.h. sie senden und emfpangen selbststaendig, vergleichbar mit
