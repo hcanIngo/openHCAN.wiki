@@ -8,12 +8,12 @@ Come hängt aktuell daran, ob alle Heizungen auf Frostschutz stehen. Diese Abfra
 
 Ermittelt das System: 
 - Leave 
-  - LCD-Anzeige:  "Verbraucher abschalten?"
-  - Drücken der Ok-Taste führt zum Abschalten aller Verbraucher, die in der [UI-State-Konfiguration] (UI_State_Konfiguration) eingetragen sind und nicht als ignore-Gruppe. 
+  - Erfolgt die LCD-Anzeige:  "Verbraucher abschalten?"
+  - Ein Ok-Tasten-Druck führt zum Abschalten aller Verbraucher, die in der [UI-State-Konfiguration] (UI_State_Konfiguration) eingetragen sind und nicht als ignore-Gruppe. 
 
 - Come 
-  - LCD-Anzeige:  "Automatik-Modus fuer Heizungen?"
-  - Drücken der Ok-Taste führt zum aktivieren der Automatik aller Heizungen, die in der [UI-State-Konfiguration] (UI_State_Konfiguration) eingetragen sind
+  - Erfolgt die LCD-Anzeige:  "Automatik-Modus fuer Heizungen?"
+  - Ein Ok-Tasten-Druck führt zum Aktivieren der Automatik aller Heizungen, die in der [UI-State-Konfiguration] (UI_State_Konfiguration) eingetragen sind
 
 # EDS Konfiguration 
 
