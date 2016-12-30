@@ -7,7 +7,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 - [Statusanzeige im Bedienpanel] (UI_State_Konfiguration)
 - ["Leave and Come"-Page] (UI_leave_come) im Bedienpanel
 - Bugfixes für das Bedienpanel (z.B. die Gesamt-Heiz-Page)
-- Installationsverbesserung: (z.B. wird hcan-discover nun mit installiert  und  es wurde auf die Verwendung der Umgebungsvariablen HCAND_ADDRESS umgestellt)
+- Installationsverbesserung (z.B. wird hcan-discover nun mit installiert  und  es wurde auf die Verwendung der Umgebungsvariablen HCAND_ADDRESS umgestellt)
 
 # New @ 2016:
 - Kindersicherung: mute (de-/aktivieren) fuer die Devices [powerport](powerport) und [rolladen](rolladen). **Achtung:** Die Konfiguration der beiden Devices ist erweitert!
