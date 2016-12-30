@@ -59,7 +59,7 @@ anschliessen, sofern man keinen Server durchlaufen lassen moechte.
 Die Controller, die die Backup-Time-Services anbieten, verlieren bei
 Stromabschaltung ihre Zeit.
 
-**Q: Braucht man die USV ?**
+**Q: Braucht man die USV?**
 
 Die Controller halten die Konfiguration im EEPROM. Nur der aktuelle Zustand
 (welches Licht ist an, ist der Rolladen nun oben oder unten?) halten sie im
