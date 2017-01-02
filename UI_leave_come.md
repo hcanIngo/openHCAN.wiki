@@ -6,7 +6,7 @@ Diese entscheidet anhand des [Heizungszustandes] (UI_State_Konfiguration) und ei
 Hinweis: 
 Come hängt aktuell daran, ob alle Heizungen auf Frostschutz stehen. Diese Abfrage ist zum einen nach ca. 11h hinfällig und für den Sommer sicherlich ungeeignet und wird ggf. in einer späteren Version entsprechend angepasst. 
 
-Ermittelt das System: 
+Ermittelt das System mit erreichen der "Leave and Come"-Page: 
 - Leave 
   - Erfolgt die LCD-Anzeige:  "Verbraucher abschalten?"
   - Ein Ok-Tasten-Druck führt zum Abschalten aller Verbraucher, die in der [UI-State-Konfiguration] (UI_State_Konfiguration) eingetragen sind und nicht als ignore-Gruppe. 
