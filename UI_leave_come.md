@@ -1,17 +1,17 @@
 # Userpanel "Leave and Come"-Page
 
 In der Hauptseite des Bedienpanels gelangen wir mit drücken der Ok-Taste zur "Leave and Come"-Page.
-Diese entscheidet anhand des [Heizungszustandes] (UI_State_Konfiguration) und eingeschalteter Lampen und Sonstigen, ob wir das Haus verlassen wollen (Leave) oder zuhause ankommen (Come). Daher Heizungen auf Frostschutz, Lampen und Sonstige ausschalten. 
 
-Hinweis: 
-Come hängt aktuell daran, ob alle Heizungen auf Frostschutz stehen. Diese Abfrage ist zum einen nach ca. 11h hinfällig und für den Sommer sicherlich ungeeignet und wird ggf. in einer späteren Version entsprechend angepasst. 
+Diese entscheidet anhand des [Heizungszustandes] (UI_State_Konfiguration), ob wir das Haus verlassen wollen "Leave" oder zuhause ankommen "Come". Beim Verlassen wird angeboten alle Heizungen auf Frostschutz zu stellen und alle Lampen und Sonstige ausschalten. 
+
+Im Sommer sind die Heizungen in der Regel ausgeschaltet. Sind alle Heizungen aus, dann wird "Leave" oder "Come" aus den eingeschalteten Lampen und Sonstigen abgeleitet.  
 
 Ermittelt das System mit erreichen der "Leave and Come"-Page: 
-- Leave 
+- "Leave"
   - Erfolgt die LCD-Anzeige:  "Verbraucher abschalten?"
   - Ein Ok-Tasten-Druck führt zum Abschalten aller Verbraucher, die in der [UI-State-Konfiguration] (UI_State_Konfiguration) eingetragen sind und nicht als ignore-Gruppe. 
 
-- Come 
+- "Come"
   - Erfolgt die LCD-Anzeige:  "Automatik-Modus fuer Heizungen?"
   - Ein Ok-Tasten-Druck führt zum Aktivieren der Automatik aller Heizungen, die in der [UI-State-Konfiguration] (UI_State_Konfiguration) eingetragen sind
 
