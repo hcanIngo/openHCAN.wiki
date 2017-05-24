@@ -20,7 +20,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 # New @ 2015:
 - hcan4linuxd: [Bananapi als Hostinterface](bananapi-hi) (Hostinterfaces-Ersatz)
 - Openhab-Integration: [hcanhab](hcanhab), unter Verwendung des [C1612-Server](C1612-Server) 
-- [SMD-C1612-Controllerboard] (controller_1612_smd)
+- [SMD-C1612-Controllerboard](controller_1612_smd)
 - [Unterputz-Rolladenboard](rolladenboard)
 - Neues Device analogComparator
 
