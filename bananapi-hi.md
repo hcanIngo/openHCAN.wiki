@@ -11,7 +11,7 @@ Somit wird zum Anschluss an den CAN-Bus lediglich ein CAN-Bus-Transceiver (hier:
 
 #   CON3 GPIO Header
 
-wiringPi | GPIO | Funktion        | Pin    | Pin    | Funktion         | GPIO     | wiringPi 
+wiringPi | GPIO | Funktion        | Pin    | Pin    | Funktion         | GPIO     | wiringPi
 -------- | ---- | --------        | ---    | ---    | --------         | ----     | --------
          |      | VCC-3V3         | 1      | 2      | VCC-5V           |         
 8        | PB21 | TWI2-SDA        | 3      | 4      | VCC-5V           |         
