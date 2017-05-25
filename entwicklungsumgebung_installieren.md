@@ -5,7 +5,7 @@
 *  git clone https://github.com/hcanIngo/openHCAN.git
 *  sudo apt-get install pkg-config indent xalan g++ libboost-dev libboost-program-options-dev libboost-regex-dev libreadline-gplv2-dev libxml++2.6-dev pkg-config
 *  sudo apt-get install gcc-avr avr-libc avrdude avarice gdb-avr
-*  sudo apt install yui-compressor
+*  sudo apt install yui-compressor zip
 
 #### Alles compilieren und installieren
 
