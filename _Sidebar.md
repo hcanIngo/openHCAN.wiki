@@ -56,4 +56,4 @@
 *  [openHCAN Webseite](http://hcaningo.github.io/openHCAN/)
 *  [openHCAN Forum](http://openhcan.org)
 *  [openHCAN Mailingliste](https://groups.google.com/forum/?hl=de#!forum/openhcan)
-*  [HCAN Mailingliste](http://groups.google.com/group/hcan_list?hl=de)
+*  [abgekündigt: HCAN Mailingliste](http://groups.google.com/group/hcan_list?hl=de)
