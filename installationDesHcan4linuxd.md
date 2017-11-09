@@ -22,7 +22,7 @@
 *  cd hcanaddressd/; sudo make all; sudo make install
 *  cd libhcan++/; sudo make dep; sudo make all; sudo make install
 *  cd telican/; sudo make dep; sudo make all; sudo make install
-*  cd hcan4linuxd/; sudo make dep; sudo make all; sudo make install
+*  cd hcansocketd/; sudo make dep; sudo make all; sudo make install
 *  make strukturen xx=install
 
 
