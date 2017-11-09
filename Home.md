@@ -3,6 +3,7 @@
 Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 # New @ 2017:
+- hcan4mqttpc: socketCAN-MQTT-Paho-Client (socketCAN <-> mqtt)
 - Release 3.0
 - [Statusanzeige im Bedienpanel](UI_State_Konfiguration)
 - ["Leave and Come"-Page](UI_leave_come) im Bedienpanel
