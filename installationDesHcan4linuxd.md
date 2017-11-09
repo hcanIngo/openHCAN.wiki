@@ -30,7 +30,7 @@
 ####  Autostart-Konfiguration in /etc/inittab
 
     HC1:2345:respawn:/usr/sbin/hcand
-    HC2:2345:respawn:/usr/sbin/hcan4linuxd
+    HC2:2345:respawn:/usr/sbin/hcansocketd
     HC3:2345:respawn:/usr/sbin/hcanaddressd
     HC4:2345:respawn:/usr/bin/telican --timed
     HC5:2345:respawn:/usr/sbin/hcan4mqttc
