@@ -48,10 +48,10 @@
       * controller1612
       * [userpanel](userpanel)
       * [Devices](device)
-      * [EDS - EEPROM Data System](eds)
     * [Patches](patch/index)
+    * [EDS - EEPROM Data System](eds)
     * [HCAN Protokoll](hcan-protocol)
-    * [HCAN Protokoll Referenz](hcan-protocol-referenz)
+    * [HCAN Protokoll - Referenz](hcan-protocol-referenz)
 
 *  [openHCAN Webseite](http://hcaningo.github.io/openHCAN/)
 *  [openHCAN Forum](http://openhcan.org)
