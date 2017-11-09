@@ -2,7 +2,7 @@ Wenn der CAN-Transceiver falsch angeschlossen ist...
 
 ...dann könnte das so aussehen: 
 
-    ./hcan4linuxd -D
+    ./hcansocketd -D
     
     got can fd 5
     Wrote 1 bytes to can
