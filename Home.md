@@ -4,7 +4,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 # New @ 2017:
 - Statische Codeanalyse ueber das Haupt-Makefile
-- OpenHAB2-Integration: hcanhab2_mqtt
+- OpenHAB2-Integration inkl. Alexa: hcanhab2_mqtt
 - hcan4mqttpc: socketCAN-MQTT-Paho-Client (socketCAN <-> mqtt)
 - Release 3.0
 - [Statusanzeige im Bedienpanel](UI_State_Konfiguration)
