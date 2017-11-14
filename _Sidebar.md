@@ -24,7 +24,7 @@
 
 *  Referenz
     * Konzepte
-      * [HCAN Real Time System](HCAN Real Time System)
+      * [HCAN Real Time System](HCAN-Real-Time-System)
     * Hardware
       * [Hostinterface v02](hostinterface_v02) oder [Bananapi](bananapi-hi)
       * [Controller-1612](controller_1612)
