@@ -1,4 +1,4 @@
-# Entwicklungsumgebung installieren (angewendet @ Ubuntu 17.04 - 64 Bit)
+# Entwicklungsumgebung installieren (angewendet @ Ubuntu 17.04 - 32 Bit)
 
 #### Aktuelle HCAN-Quellen holen und die Buildumgebung installieren
 
