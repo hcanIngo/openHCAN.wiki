@@ -127,16 +127,16 @@ Uebrigens: Bei den Konfigurationen der Bedienfelder hilft [mkuserpanelconf](mkus
 
 ## Statusanzeige auf der Screensaverpage (Hauptseite mit Datum und Uhrzeit)
 
-- Lampen: 
+- Lampen:  
   z.B. "L3" drei Lampen sind aktiv
 
 - Sonstige:  
   z.B. "S2" zwei Sonstige sind aktiv
 
-- Mute: 
+- Mute:  
   z.B. "P1" ein Passiv-Zustand liegt vor
 
-- Fenster: 
+- Fenster:  
   z.B. "F4" vier Fenster sind offen
 
 - Heizungen: 
