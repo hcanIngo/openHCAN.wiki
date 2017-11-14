@@ -12,10 +12,10 @@ Somit wird zum Anschluss an den CAN-Bus lediglich ein CAN-Bus-Transceiver (hier:
 #   CON3 GPIO Header
 
 wiringPi | GPIO | Funktion        | Pin    | Pin    | Funktion         | GPIO     | wiringPi
--------- | ---- | --------        | ---    | ---    | --------         | ----     | --------
-         |      | VCC-3V3         | 1      | 2      | VCC-5V           |         
-8        | PB21 | TWI2-SDA        | 3      | 4      | VCC-5V           |         
-9        | PB20 | TWI2-SCK        | 5      | 6      | GND              |         
+-------- | ---- | --------------- | ------ | ------ | ---------------- | -------- | --------
+         |      | VCC-3V3         | 1      | 2      | VCC-5V           |          |
+8        | PB21 | TWI2-SDA        | 3      | 4      | VCC-5V           |          |
+9        | PB20 | TWI2-SCK        | 5      | 6      | GND              |          |
 7        | PI3  | GPCLK           | 7      | 8      | UART3-TX         | PH0      | 15
          |      | GND             | 9      | 10     | UART3-RX         | PH1      | 15
 0        | PI19 | IO-0(UART2-RX)  | 11     | 12     | IO-1             | PH2      | 1 
@@ -27,10 +27,11 @@ wiringPi | GPIO | Funktion        | Pin    | Pin    | Funktion         | GPIO   
 14       | PI11 | SPI0_CLK        | 23     | 24     | SPI0_CS0         | PI10     | 10   
          |      | GND             | 25     | 26     | SPI0_CS1         | PI14     | 11   
 
+
 # Verbindung zum CAN-Transceiver
 
 SN65HVD230D               | Bananapi-CON3-Pin
------------               | -----------------
+------------------------- | -----------------
 Pin 1 - CAN_TX            | 16               
 Pin 2 - GND               | 14               
 Pin 3 - 3.3V              | 17               
