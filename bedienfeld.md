@@ -139,7 +139,7 @@ Uebrigens: Bei den Konfigurationen der Bedienfelder hilft [mkuserpanelconf](mkus
 - Fenster:  
   z.B. "F4" vier Fenster sind offen
 
-- Heizungen: 
-  z.B. "H8" die Solltemperatur betraegt fuer acht Heizungen > 15°C
-  z.B. "h6" die Solltemperatur betraegt fuer sechs Heizungen > 0°C (Frostschutz)
-  z.B. keine Anzeige mit "h" oder "H", dann sind alle Heizungen aus
+- Heizungen:  
+  z.B. "H8" die Solltemperatur betraegt fuer acht Heizungen > 15°C  
+  z.B. "h6" die Solltemperatur betraegt fuer sechs Heizungen > 0°C (Frostschutz)  
+  z.B. keine Anzeige mit "h" oder "H", dann sind alle Heizungen aus  
