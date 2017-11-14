@@ -31,7 +31,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 # New @ 2014:
 - DCF77-Modul für das C1612-Board [DCF77](DCF77)
 - F_CPU-Patch zur Verwendung unterschiedlicher Quarze am C1612-Board [F_CPU](F_CPU)
-- [C1612-Controllerboard IO-Erweiterung](C1612 IO Erweiterung) (ports-Device)
+- [C1612-Controllerboard IO-Erweiterung](C1612-IO-Erweiterung)  (ports-Device)
 - Web-App und C1612-Server [hcanweb](hcanweb)
 
 # New @ 2013:
