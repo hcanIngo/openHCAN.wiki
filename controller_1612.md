@@ -89,21 +89,21 @@ Erweiterungsmodul zu versorgen.
 
 # Elektrische Daten
 
-Anschluss  | Groesse     | Wertebereich     | 
----------  | -------     | ------------     | 
-Eingaenge  | U           | 0 < x < 5,5V     | 
-           | I           | 0 < x < 20 mA    | 
-           | R(pullup)   | ca. 20 kOhm      | 
-Ausgaenge  | U           | 0 < x < 24V      | 
-           | I(1Paar)    | 0 < x < 500mA    | 
-           | Pd(1Paar)   | 0 < x < 1W       | 
-Versorgung | U(LM2574)   | 0 < x < 45VDC    | 
-           | U(Varistor) | max 33VAC        | 
-           | I(@24V)     | typ. 16mA        | 
-           | P(@24V)     | typ. 385mW       | 
-CAN Hi,Lo  | U           | -8 < x < 18V     | 
-           | U(abs/GND)  | typ 2.5 < x < 4V | 
-           | U(diff)     | 1.5 < x < 3V     | 
+| Anschluss  | Groesse     | Wertebereich     | 
+| ---------  | -------     | ------------     | 
+| Eingaenge  | U           | 0 < x < 5,5V     | 
+|            | I           | 0 < x < 20 mA    | 
+|            | R(pullup)   | ca. 20 kOhm      | 
+| Ausgaenge  | U           | 0 < x < 24V      | 
+|            | I(1Paar)    | 0 < x < 500mA    | 
+|            | Pd(1Paar)   | 0 < x < 1W       | 
+| Versorgung | U(LM2574)   | 0 < x < 45VDC    | 
+|            | U(Varistor) | max 33VAC        | 
+|            | I(@24V)     | typ. 16mA        | 
+|            | P(@24V)     | typ. 385mW       | 
+| CAN Hi,Lo  | U           | -8 < x < 18V     | 
+|            | U(abs/GND)  | typ 2.5 < x < 4V | 
+|            | U(diff)     | 1.5 < x < 3V     | 
 
 # Bootloader und Firmware
 
