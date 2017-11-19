@@ -47,18 +47,19 @@ Beispiele fuer elektrothermischer Stellantriebe:
     set reed7 255
     exit
 
-Feldname       | Bit | Beschreibung                                                            | Belegung                 
--------- | --- | ------------                                                                  | --------                
-id             |     | Nummer der Heizung                                                      | 1..254                  
-port           |     | Nummer des Output-Ports, an dem das Stellglied angeschlossen ist        | 0..11                   
-pwm_periode    |     | Pulsweitenmodulation/Periode; nur noch verwendet im manuellen Modus     | default: 10              
-sensor_id      |     | ID des Temperatur-Sensors, der fuer den Raum zustaendig ist             | 1..254                  
-zeitzoneX_id   |     | ID der [Zeitzone](zeitzone), fuer die der folgende Sollwert gilt        | 1..254; Ersatzwert: 255 
-zeitzoneX_temp |     | Sollwert der voran genannten Zeitzone in 1/16 Grad Celsius              | Ersatzwert: 65535       
-feature        |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht             | default: 0              
-               | 0   | bei 1: Heizung meldet im Waermebedarfsfalle doppelten Bedarf (2 HK!)    |                         
-hysterese      |     | Auto/Thermostat-Modus: Ein-/Ausschalt-Hysterese fuer den Sollwert in 1/16 Grad Celsius | 1..7, default: 3        
-reedX          |     | Reedkontakte von Fenstern im beheizten Raum                             | 1..255; Ersatzwert: 255 
+| Feldname       | Bit | Beschreibung                                                       | Belegung    |               
+| --------       | --- | ------------                                                       | --------    |              
+| id             |     | Nr der Heizung                                                     | 1..254      |              
+| port           |     | Nr des Output-Ports, an dem das Stellglied angeschlossen ist       | 0..11       |              
+| pwm_periode    |     | Pulsweitenmodulation/Periode                                       | default: 10 |
+| sensor_id      |     | ID des Temperatur-Sensors, der fuer den Raum zustaendig ist        | 1..254      |                
+| zeitzoneX_id   |     | ID der [Zeitzone](zeitzone), fuer die der folgende Sollwert gilt   | 1..254; Ersatzwert: 255 |
+| zeitzoneX_temp |     | Sollwert der voran genannten Zeitzone in 1/16 °C                   | Ersatzwert: 65535       |
+| feature        |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht        | default: 0              |
+|                | 0   | bei 1: Heizung meldet bei Waermebedarf doppelten Bedarf (2 HK!)    |                         |
+| hysterese      |     | Auto/Thermostat-Modus: Sollwert-Ein-/Ausschalt-Hysterese in 1/16°C | 1..7, default: 3        |
+| reedX          |     | Reedkontakte von Fenstern im beheizten Raum                        | 1..255; Ersatzwert: 255 |
+
 
 Hinweis: Es wird immer die erste aktive Zeitzone verwendet. So die zeitzone0_id vor der zeitzone1_id usw. Anders gesagt: Sollten zu einer Uhrzeit zwei konfigurierte Zeitzonen passen (z.B. zeitzone0_id und zeitzone1_id), so wird zeitzone0_temp verwendet und zeitzone1_temp ignoriert. So ist es beispielsweise möglich eine Frostschutzzeitzone zu erstellen, welche die ganze Woche aktiv ist und die letzte konfigurierte Zeitzone sein sollte. 
 
