@@ -25,19 +25,19 @@ Collector). Das Relais/SSR schaltet dann einer 230V Phase zu einem Verbraucher.
     set mute 255
     exit
 
-Feldname   | Bit | Beschreibung                                                                     | Belegung
---------   | --- | ------------                                                                     | -------   
-port       |     | Nummer des Output-Ports, an dem der Verbraucher angeschlossen ist                | 0..11      
-feature    |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht                      | default: 0 
-           | 0   | Impulsausgang (zur Ansteuerung bistabiler Relais)                                | default: 0
-           | 1   | Verzögert ein (z.B. Badzimmerlüfter)                                             | default: 0
-           | 2   | Automatisch aus (z.B. Speisekammerlüfter, Haustürklingel, Treppenhausbeleuchtung)| default: 0 
-           | 3   | Nachlauf (z.B. Beamersteckdose)                                                  | default: 0
-           | 4   | Benötigt für Wecker (weck_page) und daher freizuhalten.                          | default: 0
-           | 5   | Benötigt für Wecker (weck_page) und daher freizuhalten.                          | default: 0
-gruppe0..2 |     | Gruppen-IDs, siehe Funktionsbeschreibung                                         | 1..255; Ersatzwert: 255
-timer      |     | Timeoutzeitdauer, falls ein entsprechendes Feature gesetzt ist. Daher für die Zeitfunktion  unbedingt das gewünschte Featurebit setzen!                   | 1..255
-mute       |     | Gruppen-ID ueber den dieser Powerport de-/aktiviert wird                          | 1..255; Ersatzwert: 255
+| Feldname   | Bit | Beschreibung                                                                     | Belegung      |
+| --------   | --- | ------------                                                                     | -------       |
+| port       |     | Nummer des Output-Ports, an dem der Verbraucher angeschlossen ist                | 0..11         |
+| feature    |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht                      | default: 0    |
+|            | 0   | Impulsausgang (zur Ansteuerung bistabiler Relais)                                | default: 0    |
+|            | 1   | Verzögert ein (z.B. Badzimmerlüfter)                                             | default: 0    |
+|            | 2   | Automatisch aus (z.B. Speisekammerlüfter, Haustürklingel, Treppenhausbeleuchtung)| default: 0    |
+|            | 3   | Nachlauf (z.B. Beamersteckdose)                                                  | default: 0    |
+|            | 4   | Benötigt für Wecker (weck_page) und daher freizuhalten.                          | default: 0    |
+|            | 5   | Benötigt für Wecker (weck_page) und daher freizuhalten.                          | default: 0    |
+| gruppe0..2 |     | Gruppen-IDs, siehe Funktionsbeschreibung                                         | 1..255; Ersatzwert: 255|
+| timer      |     | Timeoutzeitdauer, falls ein entsprechendes Feature gesetzt ist. Daher für die Zeitfunktion  unbedingt das gewünschte Featurebit setzen!                   | 1..255 |
+| mute       |     | Gruppen-ID ueber den dieser Powerport de-/aktiviert wird                          | 1..255; Ersatzwert: 255 |
 
 # Funktionsbeschreibung
 
