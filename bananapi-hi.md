@@ -52,9 +52,7 @@ Somit wird zum Anschluss an den CAN-Bus lediglich ein CAN-Bus-Transceiver (hier:
 CAN-Transceiver Breakout-Board, z. B.: 
 "SN65HVD230 CAN bus transceiver communication module For Arduino". Oder selbst löten :-)
 
-# Betriebssystem: Bananian 15.04
-
-In Bananian 15.04 fehlt aktuell das can4linux-Kernelmodul, welches den CAN-Controller des Bananapi unterstützt. Daher muss ein Kernel mit can4linux nach dieser [Anleitung](AnleitungCan4LinuxKernelErstellen) erstellt werden.
+# Betriebssystem: Armbian
 
 Auf dem Bananapi werden noch die benötigten hcan-Dienste [installiert](installationDesHcan4linuxd). Fertig. Der Dienst [hcan4linuxd](hcan4linuxd) ist der hcanhid-Ersatz.
 
