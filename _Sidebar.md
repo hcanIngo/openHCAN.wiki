@@ -34,7 +34,7 @@
       * [Ueberspannungsschutz-Modul fuer 24V und CAN-Bus](ueschutz)
     * Software/PC
       * [hcand](hcand)
-      * [hcanhid](hcanhid) oder [hcansocketd](hcansocketd_hcanhid)
+      * [hcanhid](hcanhid) oder [hcansocketd](hcanhid)
       * [hcanaddressd](hcanaddressd)
       * [telican](telican)
       * [hcanweb](hcanweb)
