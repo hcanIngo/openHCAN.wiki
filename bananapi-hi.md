@@ -27,15 +27,6 @@ Somit wird zum Anschluss an den CAN-Bus lediglich ein CAN-Bus-Transceiver (hier:
 | 14       | PI11 | SPI0_CLK        | 23     | 24     | SPI0_CS0         | PI10     | 10       |
 |          |      | GND             | 25     | 26     | SPI0_CS1         | PI14     | 11       |
 
-
-
-# serielle Schnittstelle (UART2)
-
-    rot — 3,3V (J12 / P02)
-    grün — RX (J11 / P02)
-    weiß — TX (J11 / P01)
-    schwarz — GND (J12 / P08)
-
 # Verbindung zum CAN-Transceiver
 
  | SN65HVD230D               | Bananapi-CON3-Pin |
