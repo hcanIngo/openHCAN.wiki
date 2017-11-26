@@ -43,7 +43,7 @@ Somit wird zum Anschluss an den CAN-Bus lediglich ein CAN-Bus-Transceiver (hier:
 CAN-Transceiver Breakout-Board, z. B.: 
 "SN65HVD230 CAN bus transceiver communication module For Arduino". Oder selbst löten :-)
 
-# Betriebssystem: Armbian
+# Betriebssystem: Armbian 5.34 (Debian 9 - Stretch)
 
 Auf dem Bananapi werden noch die benötigten hcan-Dienste [installiert](installationDesHcan4linuxd). Fertig. Der Dienst [hcan4linuxd](hcan4linuxd) ist der hcanhid-Ersatz.
 
