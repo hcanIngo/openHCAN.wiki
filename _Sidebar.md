@@ -54,6 +54,4 @@
     * [HCAN Protokoll - Referenz](hcan-protocol-referenz)
 
 *  [openHCAN Webseite](http://hcaningo.github.io/openHCAN/)
-*  [openHCAN Forum](http://openhcan.org)
 *  [openHCAN Mailingliste](https://groups.google.com/forum/?hl=de#!forum/openhcan)
-*  [abgekündigt: HCAN Mailingliste](http://groups.google.com/group/hcan_list?hl=de)
