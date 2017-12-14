@@ -5,7 +5,6 @@ Das Device Zentralheizungspumpe sendet den Befehl zum ein- oder ausschalten an e
 # EDS Konfiguration
 
     create zentralheizungspumpe
-    set port 255  # ungenutzt
     set feature 0
     set gruppe 106
     exit
