@@ -7,8 +7,8 @@ unter Linux.  Ich persoenlich nutze kein Windows, daher hat ein Port fuer mich
 keine Prioritaet.  Da HCAN Opensource ist, ist es jedem freigestellt, die Tools
 nach Windows (oder einem anderen OS) zu portieren.
 
-Wenn Du ein aktuelles Debian System einsetzt, so kannst Du die Debian Pakete
-verwenden und musst die hcan-tools nicht selbst compilieren.
+Durch die Moeglichkeit openHCAN auf einem [Banana Pi](bananapi-hi) zu betreiben, haben auch Leute die mit Windows arbeiten wollen/muessen die Moeglichkeit openHCAN "vollstaendig" zu betreiben.
+Tutorials fur die Grund Installation von einem Banana Pi finden sich zu Hauf im Netz.
 
 **Q: Ist HCAN denn auch fuer Linux-Anfaenger geeignet?**
 
