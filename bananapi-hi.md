@@ -4,8 +4,12 @@ Das Hostinterface verbindet das LAN mit dem HCAN Bus. Es leitet HCAN
 Frames transparent in beiden Richtungen weiter - es besitzt keine eigene HCAN
 Adresse.
 
-Der Bananapi bietet sich als Hostinterface an, da seine "Cortex-A7 A20" CPU einen CAN-Controller integriert hat. 
-Somit wird zum Anschluss an den CAN-Bus lediglich ein CAN-Bus-Transceiver (hier: SN65HVD230D) benötigt, welcher an CON3 angeschlossen wird. 
+Der Banana Pi BPI-M1(+) bietet sich als Hostinterface an, da seine "Cortex-A7 A20" CPU einen CAN-Controller integriert hat. 
+Somit wird zum Anschluss an den CAN-Bus lediglich ein CAN-Bus-Transceiver (hier: SN65HVD230D) benötigt, welcher an CON3 angeschlossen wird.
+
+**Achtung nur der Banana Pi BPI-M1 und der Banana Pi BPI-M1+ haben den besagten Can-Controller in der CPU integriert!**<br>
+Den Banana Pi BPI-M1 erkennt man leicht an dem gelben Anschluss wie auf dem Bild unten.<br>
+Den Banana Pi BPI-M1+ erkennt man grossen "A20" Schriftzug auf dem Chip in der Mitte.
 
 ![pin_def_gpio](https://cloud.githubusercontent.com/assets/4243148/11914688/d66a5744-a686-11e5-975d-4e5486899bf6.jpg)
 
