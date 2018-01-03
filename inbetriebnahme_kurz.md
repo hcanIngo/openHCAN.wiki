@@ -6,10 +6,8 @@
  *  make flash
 
 2. Ein jungfreulicher "µC" hat die Adresse 1023. Daher kann ein Verbindung zu ihm wie folgt aufgebaut werden.
-telican -c 1023 --arch atmega644  --ignore-type
-Wichtig: 
- - Nur je einen neuen µC an den Bus schließen!
- - "--arch atmega644", da sonst "transport connection error: timeout while waiting for packet"
+telican -c 1023
+Wichtig: Nur je einen neuen µC an den Bus schließen!
 
 3. hcan-address aendern zu 0161:
  *  telican -c 1023 --arch atmega644: 
