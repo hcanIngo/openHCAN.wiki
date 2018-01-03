@@ -1,6 +1,7 @@
 # Inbetriebnahme Kurzanleitung
 
 1. Bootloader (BL) flashen:
+ *  in der ARCH.INC z.B. MCU = atmega644p wählen
  *  cd openHCAN/hcanbl
  *  make all
  *  make flash
