@@ -11,13 +11,13 @@ Wichtig:
  - Nur je einen neuen µC an den Bus schließen!
  - "--arch atmega644", da sonst "transport connection error: timeout while waiting for packet"
 
-3. Boardtyp setzen: 
- *  "set ee 4 4" (fuer C1612)
- *  "set ee 4 5" (fuers UI)
-
-4. hcan-address aendern zu 0161:
+3. hcan-address aendern zu 0161:
  *  telican -c 1023 --arch atmega644: 
  *  "set address 0161"
+
+4. Boardtyp setzen: 
+ *  "set ee 4 4" (fuer C1612)
+ *  "set ee 4 5" (fuers UI)
 
 5. Loglevel setzen:
  *  "set sysloglevel 2"   (critical und error -Meldungen)
