@@ -7,7 +7,7 @@
  *  cd hcanbl
  *  make flash
 
-#### 2. hcan-address aendern zu 161:
+#### 2. hcan-address ändern zu 161:
  *  telican -c 1023
  *  -> "set address 161" \
 \
