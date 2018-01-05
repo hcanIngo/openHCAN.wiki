@@ -6,16 +6,18 @@
  *  make all
  *  make flash
 
-#### 2. hcan-address aendern zu 0161:
- *  telican -c 1023   -> "set address 0161" \
+#### 2. hcan-address aendern zu 161:
+ *  telican -c 1023
+ *  -> "set address 161" \
 \
 Ein jungfreulicher "µC" hat die Adresse 1023. Daher kann ein Verbindung zu ihm wie folgt aufgebaut werden: 
 telican -c 1023 \
 (Wichtig: Nur je einen neuen µC an den Bus schließen!)
 
 #### 3. Boardtyp setzen: 
- *  "set ee 4 4" (fuer C1612)
- *  "set ee 4 5" (fuers UI)
+ *  telican -c 161    
+ *  -> "set ee 4 4" (fuer C1612)
+ *  -> "set ee 4 5" (fuers UI)
 
 #### 4. App flashen:
  *  cd openHCAN/firmwares/controllerboard-1612-v01
@@ -24,4 +26,5 @@ telican -c 1023 \
 
 #### optional - Übersicht verschaffen, Loglevel setzen:
  *  hcan-discover zeigt die am Bus befindlichen Boards an
- *  "set sysloglevel 2"   (critical und error -Meldungen)
+ *  telican -c 161 
+ *  -> "set sysloglevel 2"   (critical und error -Meldungen)
