@@ -1,29 +1,29 @@
 # Inbetriebnahme Kurzanleitung
 
-1. Bootloader (BL) flashen:
+#### 1. Bootloader (BL) flashen:
  *  in der ARCH.INC z.B. MCU = atmega644p wählen
  *  cd openHCAN/hcanbl
  *  make all
  *  make flash
 
-2. Ein jungfreulicher "µC" hat die Adresse 1023. Daher kann ein Verbindung zu ihm wie folgt aufgebaut werden.
+#### 2. Ein jungfreulicher "µC" hat die Adresse 1023. Daher kann ein Verbindung zu ihm wie folgt aufgebaut werden.
 telican -c 1023
 Wichtig: Nur je einen neuen µC an den Bus schließen!
 
-3. hcan-address aendern zu 0161:
+#### 3. hcan-address aendern zu 0161:
  *  telican -c 1023   -> set address 0161
 
-4. Boardtyp setzen: 
+#### 4. Boardtyp setzen: 
  *  "set ee 4 4" (fuer C1612)
  *  "set ee 4 5" (fuers UI)
 
-5. Loglevel setzen:
+#### 5. Loglevel setzen:
  *  "set sysloglevel 2"   (critical und error -Meldungen)
 
-6. App flashen:
+#### 6. App flashen:
  *  cd openHCAN/firmwares/controllerboard-1612-v01
  *  make all
- *  make load adr=168
+ *  make load adr=161
 
-7. Übersicht verschaffen:
+#### 7. Übersicht verschaffen:
  *  hcan-discover zeigt die am Bus befindlichen Boards an.
