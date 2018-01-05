@@ -11,7 +11,7 @@ telican -c 1023
 Wichtig: Nur je einen neuen µC an den Bus schließen!
 
 3. hcan-address aendern zu 0161:
- *  telican -c 1023 --arch atmega644: 
+ *  telican -c 1023: 
  *  "set address 0161"
 
 4. Boardtyp setzen: 
