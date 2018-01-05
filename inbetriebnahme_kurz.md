@@ -12,7 +12,7 @@
 \
 Ein jungfreulicher "µC" hat die Adresse 1023. Daher kann ein Verbindung zu ihm wie folgt aufgebaut werden: 
 telican -c 1023 \
-(Wichtig: Nur je einen neuen µC an den Bus schließen!)
+(Wichtig: Nur je einen jungfreulichen µC an den Bus schließen!)
 
 #### 3. Boardtyp setzen: 
  *  telican -c 161    
