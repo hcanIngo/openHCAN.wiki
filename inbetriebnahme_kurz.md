@@ -21,7 +21,7 @@ telican -c 1023 \
  *  -> "set boardtyp 5" (fuers UI)
 
 #### 4. App flashen:
- *  cd openHCAN/firmwares/controllerboard-1612-v01
+ *  cd openHCAN/firmwares/controllerboard
  *  make all
  *  make load adr=161
 
