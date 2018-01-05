@@ -17,8 +17,8 @@ telican -c 1023 \
 
 #### 3. Boardtyp setzen: 
  *  telican -c 161    
- *  -> "set ee 4 4" (fuer C1612)
- *  -> "set ee 4 5" (fuers UI)
+ *  -> "set boardtyp 4" (fuer C1612) // alternativ: "set ee 4 4"
+ *  -> "set boardtyp 5" (fuers UI)
 
 #### 4. App flashen:
  *  cd openHCAN/firmwares/controllerboard-1612-v01
