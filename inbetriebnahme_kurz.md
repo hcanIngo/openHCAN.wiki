@@ -25,6 +25,9 @@ telican -c 1023 \
  *  make all
  *  make load adr=161
 
+#### 5. Konfiguration einspielen
+ *  telican -c 161  ...
+
 #### optional - Übersicht verschaffen, Loglevel setzen:
  *  hcan-discover zeigt die am Bus befindlichen Boards an
  *  telican -c 161 
