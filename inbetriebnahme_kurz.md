@@ -7,7 +7,7 @@
  *  make flash
 
 #### 2. hcan-address aendern zu 0161:
- *  telican -c 1023   -> set address 0161 \
+ *  telican -c 1023   -> "set address 0161" \
 \
 Ein jungfreulicher "µC" hat die Adresse 1023. Daher kann ein Verbindung zu ihm wie folgt aufgebaut werden: 
 telican -c 1023 \
