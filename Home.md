@@ -2,6 +2,11 @@
 
 Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
+# New @ 2018:
+- hcanhab-Interface (hcanhab/hcan4mqttpc) zur Steuerung der Heizungen verbessert
+- Unterstützungen eines neuen µC-Typs (Achtung: experimental)
+- 
+
 # New @ 2017:
 - EDS-Konfigurationsanpassung fuer das [Device Zentralheizungspumpe](https://github.com/hcanIngo/openHCAN/wiki/zentralheizungspumpe)!
 - Unterstuetzung zur Installation der zentralen Funktionen auf einem PI (Bananapi)
@@ -50,7 +55,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
     * Heizungen um HCAN-Frames zum Editieren ausgestattet (Vorbereitungen für GUI)
     * Heizungen fuehren nun automatisch einmal pro Woche eine Ventilbewegung durch; damit wird das Festsetzen der Ventile verhindert
     * Dunstabzugssteuerung: Oder-Verknuepfung von 2 Reedkontakten
-    * Inkrementelles Flashen (experimental)
+    * Inkrementelles Flashen
     
 
 *  [telican](telican) & libhcan++
