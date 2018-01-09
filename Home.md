@@ -5,7 +5,7 @@ Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 # New @ 2018:
 - hcanhab-Interface (hcanhab/hcan4mqttpc) zur Steuerung der Heizungen verbessert
 - Unterstützungen eines neuen µC-Typs (Achtung: experimental)
-- telican "set boardtyp" hinzugefuegt
+- telican "set boardtyp" hinzugefügt
 - Aufräumarbeiten / Bugfixes
 
 # New @ 2017:
