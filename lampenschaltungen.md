@@ -211,6 +211,8 @@ Die beiden Powerports schalten ab.
 
 *  T4 soll alle Lampen ausschalten
 
+Folgenden Konfiguration ist anzulegen:
+
     # Taster T1
     create taster
     set port 0
