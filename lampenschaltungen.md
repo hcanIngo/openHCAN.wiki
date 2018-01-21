@@ -24,6 +24,10 @@ wollen nun verschiedene Licht-Szenen konfigurieren.
 
 *  L1 soll von T1, T2 und T3 ein- und ausgeschaltet werden
 
+Das ist insofern etwas komplizierter, als dass bei einem Powerport nur 3 Gruppen definiert werden koennen.
+Also kann man entweder genau die drei Taster Gruppen eintragen (Dann hat der Powerport aber keine Eindeutige Gruppe mehr)
+Oder man traegt bei zwei Tastern die selbe Gruppe ein, idealerweise bei den Tastern die auf dem selben Controller definiert sind. Da im TASTER_DOWN Frame/Message die Gruppe und die jeweilige Port Nummer mit kommt. So kann man bei Problemen "den" Taster identifizieren. Fuer das System ist es freilich egal, ob TASTER_DOWN vom Taster1 oder Taster2 kommt.
+
 Konfiguration auf Controller A:
 
     # Taster T1
@@ -37,7 +41,7 @@ Konfiguration auf Controller A:
     create taster
     set port 1
     set feature 0
-    set gruppe 2
+    set gruppe 1
     exit
     
     # Lampe L1
@@ -47,7 +51,7 @@ Konfiguration auf Controller A:
     set gruppe0 101
     set gruppe1 1
     set gruppe2 2
-    set timer 255     # ex. gr 3 = 3
+    set timer 255
     set mute 255
     exit
 
@@ -58,7 +62,7 @@ Konfiguration auf Controller B:
     create taster
     set port 5
     set feature 0
-    set gruppe 3
+    set gruppe 2
     exit
 
 Bei der [Device](device)-Definition der Lampe L1 ist das Gruppen Feld 0 (gruppe0) mit
