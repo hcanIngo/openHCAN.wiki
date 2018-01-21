@@ -1,4 +1,4 @@
-# openHCAN Wiki
+# openHCAN / HCAN Wiki
 
 Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
