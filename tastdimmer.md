@@ -42,6 +42,6 @@ Das tastdimmer-Device reagiert auf TASTER_DOWN/TASTER_UP Frames die eine seiner 
 
 Das tastdimmer-Device ist aktuell im Ordner DevicePool. Das heisst, wenn man dass verwenden will, muss man die beiden Dateien (tastdimmer.c und tastdimmer.h) vor dem kompilieren in den uebergeordneten Ordner verschieben:
 
-`mv firmwares/controllerboard/devices/devicePool/dunstabzugport.* firmwares/controllerboard/devices/`
+`mv firmwares/controllerboard/devices/devicePool/tastdimmer.* firmwares/controllerboard/devices/`
 
 danach `make alles` ausführen
