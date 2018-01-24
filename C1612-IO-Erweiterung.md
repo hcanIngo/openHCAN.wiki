@@ -76,3 +76,6 @@ Konfiguration am C1612-Controllerboard mit einer 64er-IN-Erweiterung:
     set expander2  15  # MCP-IC mit Adr 4 und 5: 64er Teil a) IN-Erweiterung ist "an"
     set expander3  15  # MCP-IC mit Adr 6 und 7: 64er Teil b) IN-Erweiterung ist "an"
     exit
+
+## Hinweis
+Ist ein ports-Device konfiguriert, aber am Controllerboard nicht angeschlossen, so rebootet das Controllerboard und ist auch nur mit Angabe des Boardtyps erreichbar.
