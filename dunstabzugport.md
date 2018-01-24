@@ -27,3 +27,12 @@ reed_gruppe0      |     | Reekontakt-Gruppe
 reed_gruppe1      |     | Reekontakt-Gruppe                                      
 freischalt_taster |     | Taster, der eine temporaere Freischaltung ermoeglicht  
 freischalt_zeit   |     | Anzahl der Minuten der Freischaltung
+
+
+# Wichtig!
+
+Das dunstabzugport-Device ist aktuell im Ordner DevicePool. Das heisst, wenn man dass verwenden will, muss man die beiden Dateien (dunstabzugport.c und dunstabzugport.h) vor dem kompilieren in den uebergeordneten Ordner verschieben:
+
+`mv firmwares/controllerboard/devices/devicePool/dunstabzugport.* firmwares/controllerboard/devices/`
+
+danach `make alles` ausführen
