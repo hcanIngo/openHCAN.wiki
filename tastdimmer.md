@@ -29,7 +29,7 @@ Der Output Port verhaelt sich analog zum [powerport](powerport).
 
 | Feldname         | Bit | Beschreibung                                                                       | Belegung   |
 | ---------------- | --- | ------------                                                                       | --------   |
-| port             |     | Nummer des Output-Ports, an dem z.B. der Universal-Dimmschalter angeschlossen ist  | 0..15      |
+| port             |     | Nummer des Output-Ports, an dem z.B. der Universal-Dimmschalter angeschlossen ist  | 0..11      |
 | feedback_gruppe  |     | aktuell noch unbelegt                                                              | 1..254     |
 | feature          |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht                        | default: 0 |
 | gruppe0..7       |     | Gruppe im TASTER_DOWN-/TASTER_UP-Frame                                             | 1..254     |
