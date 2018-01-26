@@ -1,6 +1,6 @@
-# openHCAN / HCAN Wiki
+# openHCAN - HCAN Wiki
 
-Das openHCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
+Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 # New @ 2018:
 - Release-Kandidat v4.0rc
