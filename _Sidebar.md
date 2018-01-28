@@ -53,7 +53,7 @@
     * [HCAN Protokoll](hcan-protocol)
     * [HCAN Protokoll - Referenz](hcan-protocol-referenz)
 
-*  [Idee/Wunsch/Plan]{Idee_Wunsch_Plan}
+*  [Idee/Wunsch/Plan](Idee_Wunsch_Plan)
 
 *  [openHCAN Webseite](http://hcaningo.github.io/openHCAN/)
 *  [openHCAN Mailingliste](https://groups.google.com/forum/?hl=de#!forum/openhcan)
