@@ -90,9 +90,9 @@ Ganz einfach: aus der *xml/hcan-protocols.xml* bzw.
 */usr/share/hcan/hcan-protocol.xml*. Wie das Protokoll genau aufgebaut ist,
 findet sich in [hcan-protocol](hcan-protocol).
 
-# 1WIRE_TEMPERATURE Frames interpretieren
+# Frames mit 16Bit Werten interpretieren
 
-Eine in manchen Faellen (bisher nur fuer 1WIRE_TEMPERATURE implementiert) sehr
+Eine in manchen Faellen (1WIRE_TEMPERATURE und HELLIGKEITS_INFO) sehr
 hilfreiche Funktion ist das Interpretieren von Frames (Parameter '-I').
 Beispiel:
 
@@ -102,7 +102,17 @@ Beispiel:
     $ hcandq -i /var/hcan/hdump/20090207.hdump -q 'd0 5 = d1 34 = &&' -l2 -I
     Sat Feb  7 15:09:04 2009  tempsensor: 71 temp: 18.9375
     Sat Feb  7 15:09:08 2009  tempsensor: 72 temp: 17.9375
+
+und
+
+    $ hcandq -i /run/hcan/hdump/20180128.hdump -q 'd0 5 = d1 71 = &&' -l2
+    Sun Jan 28 19:17:08 2018  0348 -> 0035 :SFP HES HELLIGKEITS_INFO gruppe:145 brightness_hi:0 brightness_lo:7 
+    Sun Jan 28 19:18:09 2018  0348 -> 0035 :SFP HES HELLIGKEITS_INFO gruppe:145 brightness_hi:0 brightness_lo:7
+    $ hcandq -i /run/hcan/hdump/20180128.hdump -q 'd0 5 = d1 71 = &&' -l2 -I
+    Sun Jan 28 19:19:10 2018  helligkeitssensor: 145 helligkeit: 1
+    Sun Jan 28 19:20:11 2018  helligkeitssensor: 145 helligkeit: 1
     
+
 # Anwenungsbeispiel: Graphik der Aussentemperatur
 
 Es werden die letzten 300 1WIRE_TEMPERATURE Frames des Sensors 10 interpretiert
