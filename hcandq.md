@@ -109,8 +109,8 @@ und
     Sun Jan 28 19:17:08 2018  0348 -> 0035 :SFP HES HELLIGKEITS_INFO gruppe:145 brightness_hi:0 brightness_lo:7 
     Sun Jan 28 19:18:09 2018  0348 -> 0035 :SFP HES HELLIGKEITS_INFO gruppe:145 brightness_hi:0 brightness_lo:7
     $ hcandq -i /run/hcan/hdump/20180128.hdump -q 'd0 5 = d1 71 = &&' -l2 -I
-    Sun Jan 28 19:19:10 2018  helligkeitssensor: 145 helligkeit: 1
-    Sun Jan 28 19:20:11 2018  helligkeitssensor: 145 helligkeit: 1
+    Sun Jan 28 19:17:08 2018  helligkeitssensor: 145 helligkeit: 7
+    Sun Jan 28 19:18:09 2018  helligkeitssensor: 145 helligkeit: 7
     
 
 # Anwenungsbeispiel: Graphik der Aussentemperatur
