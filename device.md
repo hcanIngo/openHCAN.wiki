@@ -31,3 +31,13 @@ Folgende Devices existieren:
 * [zeitzone](zeitzone)             bildet einen Zeitbereich mit Wochen- und Tageszeit ab                         
 * [dunstabzugport](dunstabzugport) steuert einen Dunstabzug in Abhaengigkeit von offenen Fenstern/Tueren         
 * [zentralheizungspumpe](zentralheizungspumpe) Ansteuerung einer Umwälzpumpe im Heizkreis von Zentralheizungen
+
+
+# Achtung Falle
+Alles was im Ordner devicePool ist, wird nicht in die Firmware rein kompiliert.  
+Das ist an und fuer sich hilfreich fuer Devices die noch im Test bzw. der Entwicklung sind, oder wenn man mal die Firmware ohne ein bestimmtest Device testen will. Auch kann es passieren, dass man aus Platzgruenden einzelne Devices weg lassen muss.
+
+Wenn man ein Device im Board anlegt, dass die Firmware nicht kennt, gibt es beim booten vom Board eine Syslogmeldung:
+
+    Feb 02 21:23:55 458  debug  EDS: data space is formated.
+    Feb 02 21:23:55 458  ERROR  EDS_BLOCK_TYPE unknown:228 EDS Addr:113
