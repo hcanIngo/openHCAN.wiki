@@ -399,7 +399,7 @@ Parameter|Beschreibung
 ---------|------------
 gruppe  |  Gruppe
 status  |  1 = an, 0 = aus
-timer  |  dekrementiert
+timer  |  dekrementiert (in Minuten!)
 
 
 **POWER_GROUP_TIMER_QUERY (14)**
