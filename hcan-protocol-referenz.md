@@ -852,6 +852,7 @@ Wecker incl Parameter
 Parameter|Beschreibung
 ---------|------------
 id  |  Wecker-ID
+feature  |  "4" = verzoegert ein; "5" = sofort ein, verzoegert aus
 duration_hi  |  Timer in x Sekunden (MSB)
 duration_lo  |  Timer in x Sekunden (LSB)
 
