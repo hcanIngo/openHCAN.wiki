@@ -3,6 +3,7 @@
 Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 # New @ 2018:
+- [hcanhab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab) - OpenHAB2-Integration: Anpassung an OpenHAB-Version 2.3.0 
 - Release-Kandidat v4.0rc
 - hcanhab-Interface (hcanhab/hcan4mqttpc) zur Steuerung der Heizungen verbessert
 - Unterstützungen eines neuen µC-Typs (Achtung: experimental)
