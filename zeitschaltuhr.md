@@ -47,3 +47,7 @@ Warmwasser-Umwaelzpumpe (angeschlossen an powerport 17) laufen.
     exit
 
 Diese Beispielkonfiguration folgt der Zeitzoneneinstellung der zeitzone 27 und kann bei Bedarf ueber den Schalter 109 (automatikEin_schalter_gruppe) de-/aktiviert werden. 
+
+# Regelmaessige Meldungen
+Das Device versendet in reglmaessigen Abstaenden seinen aktuellen Status, damit z.B. ein Controller der eben erst gebootet hat den Status nicht erst bei der naechsten Aenderung mitbekommt.  
+Das Interval wird ueber die Konstante ZEITSCHALTUHR_UPDATE_INTERVAL definiert und steht aktuell auf ca. 2,8 Minuten.
