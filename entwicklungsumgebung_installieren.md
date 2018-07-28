@@ -15,8 +15,9 @@
 
 ### Manjaro Linux - 64 Bit
 *  sudo pacman -S git
-*  sudo pacman -S pkg-config indent xalan g++ libboost-dev libboost-program-options-dev libboost-regex-dev libreadline-gplv2-dev libxml++2.6-dev clang sshpass
-*  sudo apt-get gcc-avr avr-libc avrdude avarice gdb-avr
+*  git clone https://github.com/hcanIngo/openHCAN.git
+*  sudo pacman -S pkg-config indent xalan-c gcc boost-libs readline libxml++2.6 clang sshpass
+*  sudo pacman -S gcc-avr avr-libc avrdude avarice gdb-avr
 
 
 ## Alles compilieren und installieren
