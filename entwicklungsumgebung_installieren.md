@@ -17,7 +17,7 @@
 *  sudo pacman -S git
 *  git clone https://github.com/hcanIngo/openHCAN.git
 *  sudo pacman -S pkg-config indent xalan-c gcc boost-libs readline libxml++2.6 clang sshpass
-*  sudo pacman -S gcc-avr avr-libc avrdude avarice gdb-avr
+*  sudo pacman -S avr-gcc avr-libc avrdude avrdude avr-gdb
 
 
 ## Alles compilieren und installieren
