@@ -5,7 +5,7 @@
 
 ### Ubuntu 17.04 - 32 Bit
 ### Ubuntu 18.04 - 64 Bit (erfolgreicher Test auf Compilierbarkeit)
-### Armbian
+### Armbian 5.34 (Bananapi)
 
 *  sudo apt-get install git
 *  git clone https://github.com/hcanIngo/openHCAN.git
