@@ -3,7 +3,6 @@
 
 ## Aktuelle HCAN-Quellen holen und die Buildumgebung installieren
 
-### Ubuntu 17.04 - 32 Bit
 ### Ubuntu 18.04 - 64 Bit _(erfolgreicher Test auf Compilierbarkeit)_
 ### Armbian 5.34 (Bananapi)
 
