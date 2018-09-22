@@ -79,3 +79,6 @@ Konfiguration am C1612-Controllerboard mit einer 64er-IN-Erweiterung:
 
 ## Hinweis
 Ist ein ports-Device konfiguriert, aber am Controllerboard nicht angeschlossen, so rebootet das Controllerboard und ist auch nur mit Angabe des Boardtyps erreichbar.
+
+### Schaltpläne
+[eagle-io-Expander.zip](https://github.com/hcanIngo/openHCAN/files/2407753/eagle-io-Expander.zip)
