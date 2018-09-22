@@ -119,11 +119,17 @@ Uebrigens: Bei den Konfigurationen der Bedienfelder hilft [mkuserpanelconf](mkus
 
 # Schaltpläne
 
-![userpanel-v01-seite1](https://cloud.githubusercontent.com/assets/4243148/12049713/2bb2d660-aeeb-11e5-95ae-8a5f577cfcdf.png)
+![hcan-bedienpanel-interface-v01-layout](https://user-images.githubusercontent.com/4243148/45916951-b9578200-be6e-11e8-82ce-d02d86965d1c.png)
+[HCAN-Bedienpanel-Interface-v01-partlist.txt](https://github.com/hcanIngo/openHCAN/files/2407739/HCAN-Bedienpanel-Interface-v01-partlist.txt)
+![hcan-bedienpanel-v01-layout](https://user-images.githubusercontent.com/4243148/45916952-b9578200-be6e-11e8-807a-ee0fc660f312.png)
 
-![userpanel-v01-seite2](https://cloud.githubusercontent.com/assets/4243148/12049711/2bb0ecec-aeeb-11e5-8045-474ee59189c5.png)
+![userpanel-v01-seite1](https://user-images.githubusercontent.com/4243148/45916957-bb214580-be6e-11e8-96e2-344a217ad417.png)
+![userpanel-v01-seite2](https://user-images.githubusercontent.com/4243148/45916958-bb214580-be6e-11e8-9f9d-1d1349cf8720.png)
+![userpanel-v01-seite3](https://user-images.githubusercontent.com/4243148/45916959-bbb9dc00-be6e-11e8-9517-b481078c4112.png)
 
-![userpanel-v01-seite3](https://cloud.githubusercontent.com/assets/4243148/12049715/2bc69682-aeeb-11e5-8ff5-6713d336ed6e.png)
+[eagle-bedienpanel-v01.zip](https://github.com/hcanIngo/openHCAN/files/2407751/eagle-bedienpanel-v01.zip)
+
+[HCAN-Bedienpanel-v01-partlist.txt](https://github.com/hcanIngo/openHCAN/files/2407740/HCAN-Bedienpanel-v01-partlist.txt)
 
 ## Statusanzeige auf der Screensaverpage (Hauptseite mit Datum und Uhrzeit)
 
