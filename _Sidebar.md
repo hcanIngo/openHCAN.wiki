@@ -29,9 +29,9 @@
       * [Hostinterface v02](hostinterface_v02) oder [Bananapi](bananapi-hi)
       * [Controller-1612](controller_1612)
       * [Controller-1612-IO-Erweiterung](C1612-IO-Erweiterung)
-      * [Controller-1612-smd](controller_1612_smd)
+      * [Idee: Controller-1612-smd](controller_1612_smd)
+      * [Idee: Rolladenboard](rolladenboard)
       * [Bedienfeld](bedienfeld)
-      * [Rolladenboard](rolladenboard)
       * [Ueberspannungsschutz-Modul fuer 24V und CAN-Bus](ueschutz)
     * Software/PC
       * [hcand](hcand)
