@@ -123,6 +123,12 @@ Der gesamte Vorgang des Flashens des Bootloaders und der Firmware ist im
 Der ATmega644 bietet im Vergleich zum ATmega32 die doppelte Kapazität an RAM und EEPROM. Dadurch kann die EDS-Konfiguration doppelt so groß werden, welches z.B. bei der IO-Erweitung [C1612-IO-Erweiterung](C1612-IO-Erweiterung) notwendig wird.  
 
 # Schaltpläne
-![controller-1612-v04-seite1](https://cloud.githubusercontent.com/assets/4243148/12049708/2bab24c4-aeeb-11e5-9500-a00a0294aad3.png)
+![controller-1612-v04-seite1](https://user-images.githubusercontent.com/4243148/45916949-b8beeb80-be6e-11e8-8f56-f231da18923e.png)
+![controller-1612-v04-seite2](https://user-images.githubusercontent.com/4243148/45916950-b8beeb80-be6e-11e8-819c-f94118ae6fc1.png)
 
-![controller-1612-v04-seite2](https://cloud.githubusercontent.com/assets/4243148/12049709/2bac17a8-aeeb-11e5-9021-e67ab55a4602.png)
+![hcan-controller-1612-v04-layout](https://user-images.githubusercontent.com/4243148/45916953-b9f01880-be6e-11e8-8fbd-51cbad3bf56c.png)
+
+[eagle-controller-1612-v04.zip](https://github.com/hcanIngo/openHCAN/files/2407752/eagle-controller-1612-v04.zip)
+
+[Controller-1612-v04-partlist.txt](https://github.com/hcanIngo/openHCAN/files/2407738/Controller-1612-v04-partlist.txt)
+
