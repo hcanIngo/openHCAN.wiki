@@ -46,7 +46,7 @@
     * Software/Firmware
       * [Bootloader](bootloader)
       * canix
-      * controller1612
+      * [controller1612](https://github.com/hcanIngo/openHCAN/blob/master/firmwares/controllerboard/devices/README.md)
       * [userpanel](userpanel)
       * [Devices](device)
     * [Patches](patch/index)
