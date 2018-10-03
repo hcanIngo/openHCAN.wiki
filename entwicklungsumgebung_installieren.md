@@ -10,7 +10,7 @@
 *  sudo apt-get install gcc-avr avr-libc avrdude avarice gdb-avr
 
 
-### Manjaro Linux 17.1 - 64 Bit _(Einstieg, falls jemand openHcan auf ein Arch-Linux bringen moechte!)_
+### Manjaro Linux 17.1 - 64 Bit _(Einstieg -nicht fertig-, falls jemand openHcan auf ein Arch-Linux bringen moechte!)_
 *  sudo pacman -S git
 *  git clone https://github.com/hcanIngo/openHCAN.git
 *  sudo pacman -S pkg-config indent xalan-c gcc boost-libs readline libxml++2.6 clang sshpass
