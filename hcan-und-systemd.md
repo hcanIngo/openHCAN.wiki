@@ -1,80 +1,79 @@
 # hcan Dienste als Daemons mit systemd
 
-## start Script
-folgende Datei anlegen z.B. im homedir:
+## openHCAN Dienste
+Folgenden Dienste gibt es:  
+[hcand](hcand)  
+[hcansocketd](hcansocketd)  
+[hcanaddressd](hcanaddressd)  
+[hcanswd](hcanswd) (Optional)  
+[hcan4mqttpc](hcan4mqttpc) (Optional)  
+[Telican im Time Modus](telican) (Optional)  
 
-    nano /home/USER/startHcanDienste.sh
-mit z.B. diesem Inhalt:
-
-    #!/bin/sh
-    echo Starte die HCAN-Dienste
-    /usr/sbin/hcand &
-    /usr/sbin/hcanaddressd &
-    /usr/sbin/hcansocketd &
-    /usr/bin/telican --timed &
-    /usr/sbin/hcan4mqttpc &
-Dienste die man nicht braucht, kann man mit # auskommentieren
-
-Ausfuehrbar machen:
-
-    chmod u+x /home/USER/startHcanDienste.sh
+Um in der Nomenklatur zu bleiben bietet sich für Telican im Time Modus der Dienstname "hcantime" an.
+Dadurch kann man die Dienste spaeter einfach per Wildcard (z.B. `systemctl start hcan*`) starten ([siehe unten](#alles-auf-einmal))
 
 ## systemd Konfiguration
-folgende Datei anlegen. Der Name "hcan" kann frei gewählt werden:
+es muss für jeden gewünschten Dienst eine <DIENSTNAME>.service Datei angelegt werden
 
-    nano /etc/systemd/system/hcan.service
+    nano /etc/systemd/system/<DIENSTNAME>.service
 
-mit diesem Inhalt ("USER" durch den Benutzernamen ersetzen):
+Die Dateien sehen alle gleich aus. Mit diesem Inhalt ("USER" durch den Benutzernamen ersetzen):
 
     [Unit]
-    Description=OpenHCAN: Homeautomation CAN (Systemd)
+    Description=OpenHCAN: <DIENSTNAME>
 
     [Service]
-    Type=forking
-    GuessMainPID=yes
-    ExecStart=/home/USER/startHcanDienste.sh
-    User=USER
-    WorkingDirectory=/home/USER
+    Type=simple
+    ExecStart=<PFAD ZUM PROGRAMM z.B.: /usr/sbin/hcanaddressd>
+    User=<USER>
+    Restart=always
+    RestartSec=5s
 
     [Install]
     WantedBy=multi-user.target
 
-Danach die systemd Konfiguration neu laden:
+Durch die Option `Restart=always` wird der einzelne Dienst immer automatisch neugestartet, wenn er nicht durch `systemctl stop ...` beendet wurde.
+
+## Aktivierung
+Wenn alle Dateiein angelegt sind, die systemd Konfiguration neu laden:
 
     systemctl daemon-reload
 
-Und den Dienst "einschalten". Dadurch wird der Dienst beim Systemstart automatisch gestartet
+Jetzt kann man die Dienste "einschalten". Dadurch werden die Dienste beim Systemstart automatisch gestartet.
 
-    systemctl enable hcan.service
+    systemctl enable <DIENSTNAME>.service
 
+## Bedienung
 Jetzt können die Dienste so gesteuert werden:  
 Starten:
 
-    systemctl start hcan.service
+    systemctl start <DIENSTNAME>.service
 
 Status:
 
-    systemctl status hcan.service
+    systemctl status <DIENSTNAME>.service
 
-sieht dann z.B. so aus:
+Neustart:
 
-    ● hcan.service - OpenHCAN: Homeautomation CAN (Systemd)
-       Loaded: loaded (/etc/systemd/system/hcan.service; enabled; vendor preset: enabled)
-       Active: active (running) since Sat 2018-11-24 16:21:18 CET; 8min ago
-        Tasks: 3 (limit: 2055)
-       CGroup: /system.slice/hcan.service
-               ├─8700 /usr/sbin/hcand
-               ├─8701 /usr/sbin/hcanaddressd
-               └─8702 /usr/sbin/hcansocketd
-
-    Nov 24 16:21:18 bananapi systemd[1]: Starting OpenHCAN: Homeautomation CAN (Systemd)..
-    Nov 24 16:21:18 bananapi startHcanDienste.sh[8699]: Starte die HCAN-Dienste
-    Nov 24 16:21:18 bananapi systemd[1]: Started OpenHCAN: Homeautomation CAN (Systemd).
-    Nov 24 16:21:18 bananapi startHcanDienste.sh[8699]: hcanaddressd[8701]: hcanaddressd
-    Nov 24 16:21:18 bananapi hcanaddressd[8701]: hcanaddressd started.
-    Nov 24 16:21:18 bananapi startHcanDienste.sh[8699]: hcand[8700]: hcand started.
-    Nov 24 16:21:18 bananapi hcand[8700]: hcand started.
+    systemctl restart <DIENSTNAME>.service
 
 Stop:
 
-    systemctl stop hcan.service
+    systemctl stop <DIENSTNAME>.service
+
+
+Autostart dekativieren:
+
+    systemctl disable <DIENSTNAME>.service
+
+## Alles auf Einmal
+Alternativ kann man bei allen Befehlen oben auch hcan* verwenden. Sofern alle Dienstnamen mit hcan beginnen
+Also z.B.:
+
+    systemctl enable hcan*
+    systemctl disable hcan*
+    systemctl start hcan*
+    systemctl status hcan*
+    systemctl restart hcan*
+    systemctl stop hcan*
+
