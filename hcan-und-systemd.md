@@ -3,11 +3,11 @@
 ## openHCAN Dienste
 Folgenden Dienste gibt es:  
 [hcand](hcand)  
-[hcansocketd](hcansocketd)  
+[hcansocketd](hcanhid)  
 [hcanaddressd](hcanaddressd)  
 [hcanswd](hcanswd) (Optional)  
 [hcan4mqttpc](hcan4mqttpc) (Optional)  
-[Telican im Time Modus](telican) (Optional)  
+[Telican im Time Modus](telican#time-daemon) (Optional)  
 
 Um in der Nomenklatur zu bleiben bietet sich für Telican im Time Modus der Dienstname "hcantime" an.
 Dadurch kann man die Dienste spaeter einfach per Wildcard (z.B. `systemctl start hcan*`) starten ([siehe unten](#alles-auf-einmal))
