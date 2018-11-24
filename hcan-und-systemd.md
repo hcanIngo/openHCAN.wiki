@@ -1,5 +1,7 @@
 # hcan Dienste als Daemons mit systemd
 
+Am Beispiel Armbian 5.65 (Ubuntu Bionic Beaver Kernel 4.14.78)
+
 ## openHCAN Dienste
 Folgenden Dienste gibt es:  
 [hcand](hcand)  
