@@ -8,8 +8,24 @@ Betrieb umfassen.
 _Hinweis: Die Daemons auf dem PC sind nicht wirklich betriebsrelevant - sie sind nur fuer die Administration und fuer "Spielereien" vom PC aus relevant. Der Bus mit den Boards selbst ist autonom und unabhaengig._
 
 Sofern man einen Server 24x7 laufen hat, bietet sich es sich an, die
-verschiedenen HCAN Daemons ueber den init Prozess starten und ueberwachen zu
-lassen. So sieht eine Beispiel-Konfiguration in /etc/inittab aus:
+verschiedenen HCAN Daemons ueber automatisch starten und ueberwachen zu lassen.  
+Hier muss man unterscheiden ob die Linux Distrubution mit dem alten "init" oder mit dem neueren "systemd" arbeitet.
+Am einfachsten geht das mit dem Befehl `pstree`:
+
+    root@bananapi:~# pstree
+    init─┬─apache2───6*[apache2]
+
+oder  
+
+    root@bananapi2:~# pstree
+    systemd─┬─NetworkManager───2*[{NetworkManager}]
+
+### Bei systemd geht man so vor:
+[Daemons unter systemd einrichten und starten](hcan-und-systemd)
+
+
+### Bei init geht man so vor:  
+So sieht eine Beispiel-Konfiguration in /etc/inittab aus:
 
     HC1:2345:respawn:/usr/sbin/hcand
     HC2:2345:respawn:/usr/sbin/hcanaddressd
