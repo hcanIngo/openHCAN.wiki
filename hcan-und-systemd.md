@@ -11,11 +11,11 @@ Folgenden Dienste gibt es:
 [hcan4mqttpc](hcan4mqttpc) (Optional)  
 [Telican im Time Modus](telican#time-daemon) (Optional)  
 
-Um in der Nomenklatur zu bleiben bietet sich für Telican im Time Modus der Dienstname "hcantime" an.
+Um in der Nomenklatur zu bleiben, bietet sich fuer Telican im Time Modus der Dienstname "hcantime" an.
 Dadurch kann man die Dienste spaeter einfach per Wildcard (z.B. `systemctl start hcan*`) starten ([siehe unten](#alles-auf-einmal))
 
 ## systemd Konfiguration
-es muss für jeden gewünschten Dienst eine <DIENSTNAME>.service Datei angelegt werden
+es muss fuer jeden gewuenschten Dienst eine <DIENSTNAME>.service Datei angelegt werden
 
     nano /etc/systemd/system/<DIENSTNAME>.service
 
@@ -34,7 +34,14 @@ Die Dateien sehen alle gleich aus. Mit diesem Inhalt ("USER" durch den Benutzern
     [Install]
     WantedBy=multi-user.target
 
-Durch die Option `Restart=always` wird der einzelne Dienst immer automatisch neugestartet, wenn er nicht durch `systemctl stop ...` beendet wurde.
+Durch die Option `Restart=always` wird der einzelne Dienst immer automatisch neugestartet, wenn er nicht durch `systemctl stop ...` beendet wurde.  
+
+Speziell bei hcanswd kann man noch diese Eigenschaften unter "[Unit]" einfuegen:  
+
+    After=hcansocketd.service
+    Requires=hcansocketd.service
+Das bewirkt dass hcanswd erst nach hcansocketd gestartet wird und bei bei einem neustarte von hcansocketd wird auch hcanswd neugestartet.
+
 
 ## Aktivierung
 Wenn alle Dateiein angelegt sind, die systemd Konfiguration neu laden:
@@ -46,7 +53,7 @@ Jetzt kann man die Dienste "einschalten". Dadurch werden die Dienste beim System
     systemctl enable <DIENSTNAME>.service
 
 ## Bedienung
-Jetzt können die Dienste so gesteuert werden:  
+Jetzt koennen die Dienste so gesteuert werden:  
 Starten:
 
     systemctl start <DIENSTNAME>.service
@@ -79,3 +86,5 @@ Also z.B.:
     systemctl restart hcan*
     systemctl stop hcan*
 
+## weitere Infos
+Mehr Infos zu systemd und den Diensten gibts z.B. im [Ubuntuusers Wiki](https://wiki.ubuntuusers.de/wiki/tags/systemd/) 
