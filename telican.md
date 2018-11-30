@@ -14,24 +14,32 @@ Zum Testen kann ein Teilnehmer angepingt werden:
 
     $ telican -p 402
     sending ping packets from 512 to 402...
-   [1] 23 msec
-   [2] 25 msec
-   [3] 23 msec
-   [4] 22 msec
-   [5] 24 msec
+    [1] 23 msec
+    [2] 25 msec
+    [3] 23 msec
+    [4] 22 msec
+    [5] 24 msec
 
 Selten genutzt wird die Floodping Variante, welche so viel Frames wie moeglich
 zum Ziel sendet:
 
     $ telican -P 402
     sending flood ping packets from 512 to 402...
-   [1] 588 msec
-   [2] 653 msec
-   [4] 509 msec
-   [5] 2 msec
-   [6] 604 msec
-   [7] 105 msec
-   [8] 574 msec
+    [1] 588 msec
+    [2] 653 msec
+    [4] 509 msec
+    [5] 2 msec
+    [6] 604 msec
+    [7] 105 msec
+    [8] 574 msec
+
+Fuer sehr spezielle Faelle gibt es die Ping Once Variante, welche exakt einen Frame zum Ziel sendet:
+
+    $ telican --pingonce 402
+    sending one ping packet from 512 to 402...
+    [1] 6 msec  
+
+Das wird z.B. im Script hcan-discover verwendet
 
 ### Time-Daemon
 
@@ -103,12 +111,24 @@ Normalerweise ist das aber nicht noetig.
 Aehnlich einem tcpdump ist der telican-Dump:
 
     $ telican -d
-   0408 -> 0036 :SFP HES HEIZUNG_WAERMEBEDARF_INFO id:163 value:0 
-   0401 -> 0036 :SFP HES 1WIRE_TEMPERATURE gruppe:4 temp_hi:0 temp_lo:240
+    0328 -> 0036 :SFP HES HEIZUNG_WAERMEBEDARF_INFO id:137 value:0
+    0328 -> 0970 :SYSLOG [ 0x04 0x49 0x44 0x3a 0x20 0x31 0x33 0x37 ] ID: 137
+    0328 -> 0970 :SYSLOG [ 0x20 0x70 0x77 0x6d 0x3a 0x20 0x30 0x20 ]  pwm: 0 
+    0328 -> 0970 :SYSLOG [ 0x50 0x49 0x44 0x3a 0x20 0x2d 0x32 0x33 ] PID: -23
+    0328 -> 0970 :SYSLOG [ 0x30 0x34 0x30 0x0a ] 040
+    0418 -> 0036 :SFP HES 1WIRE_TEMPERATURE gruppe:26 temp_hi:1 temp_lo:29
 
 Um die Farb-Ausgabe zu unterdruecken, kann ''--nocolor'' gesetzt werden. Um
 die Interpretation der Frames zu unterbinden, kann ''--numeric'' 
-verwendet werden.
+verwendet werden.  
+
+Der Dump Mode gibt auch die Syslogmeldungen aus. Da diese ja auch als CAN Frames versendet werden.  
+Diese sind aber hier schlechter lesbar als im --syslog Modus.  
+Um diese teilweise sehr ausführlichen Syslogmeldungen im Dump Modus zu unterdruecken gibt es die Option "--dump-no-syslog"  
+
+    $ telican --dump-no-syslog
+    0328 -> 0036 :SFP HES HEIZUNG_WAERMEBEDARF_INFO id:137 value:0
+    0418 -> 0036 :SFP HES 1WIRE_TEMPERATURE gruppe:26 temp_hi:1 temp_lo:29
 
 ## Verbindung zu einem Board (board connection)
 
