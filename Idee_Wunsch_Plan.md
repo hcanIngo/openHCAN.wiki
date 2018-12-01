@@ -1,6 +1,6 @@
 ### Idee / Wunsch / Plan
 
-* MQTT TSL/SSL-Sicherung
+* MQTT TLS/SSL-Sicherung
 * Konfigurationskontrolle (z.B. grafisch)
 * Autokonfiguration
 * telican Autovervollständigung auch im nicht Control Modus
