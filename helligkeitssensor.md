@@ -6,7 +6,10 @@ Ein Spannungsteiler aus einen SFH300 (www.reichelt.de: SFH 300-3/4) und 47kOhm W
 ![phototransistorsfh300anschluss](https://cloud.githubusercontent.com/assets/4243148/11919413/64d22248-a752-11e5-83b5-96e3f26488d0.png)
 
 Der NPN-Fototransistor SFH 300-3/4 hat nur Emitter und Kollektor herausgeführt. Der kürzere Bauteilanschluss ist der Kollektor.
-Spektraler Bereich der Fotoempfindlichkeit: 450 ... 1100 nm
+Spektraler Bereich der Fotoempfindlichkeit: 450 ... 1100 nm  
+
+Der angegebene Spannungsteiler eignet sich um den Helligkeitssensor zentral draussen anzubringen.
+Moechte man den individuellen Helligekeitswert in einem Raum messen, muss man den Spannungsteiler anders aufteilen. Infos folgen ...
 
 Datenblatt: [SFH300_Datasheet.pdf](https://github.com/hcanIngo/openHCAN/files/67910/SFH300_Datasheet.pdf)
 
