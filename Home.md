@@ -11,6 +11,7 @@ Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 - telican "set boardtyp" hinzugefügt
 - telican prueft nun vor dem flashen die Größe der HEX Datei
 - Aufräumarbeiten / Bugfixes
+- Grafische Aufbereitung einer UI-Konfiguration
 
 # New @ 2017:
 - EDS-Konfigurationsanpassung fuer das [Device Zentralheizungspumpe](https://github.com/hcanIngo/openHCAN/wiki/zentralheizungspumpe)!
