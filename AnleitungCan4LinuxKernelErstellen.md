@@ -63,3 +63,5 @@
   * sudo echo 125 > /proc/sys/dev/Can/Baud
   * reboot
   * less /proc/sys/dev/Can/Baud
+  * ggf. muss die Baud-Rate auch in /etc/sysctl.conf eingetragen werden.  
+    dev/Can/Baud=125
