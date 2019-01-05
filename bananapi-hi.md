@@ -51,6 +51,10 @@ CAN-Transceiver Breakout-Board, z. B.:
 
 Auf dem Bananapi werden noch die benötigten hcan-Dienste [installiert](installationDesHcan4linuxd). Fertig. Der Dienst [hcan4linuxd](hcan4linuxd) ist der hcanhid-Ersatz.
 
+# Betriebssystem: Bananian
+
+Eine Anleitung wie man den Kernel unter Bananian CAN "beibringt" gibts [hier](AnleitungCan4LinuxKernelErstellen)
+
 # Anhang
 
 [Wenn der CAN-Transceiver falsch angeschlossen ist...](fehlerCanTransceiver)
