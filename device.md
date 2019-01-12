@@ -8,6 +8,7 @@ Jedes [Board](board) kann mehrere Devices beherrbergen.
 Folgende Devices existieren:
 
 * [taster](taster)                 sendet Frames, wenn ein angeschlossener Taster gedrueckt wird     
+  * Integration des [HC-SR501 Bewegungsmelders](HC-SR501)
 * [multitaster](multitaster) Taster der abhängig von der Stellung des Poti-Drehgebers die entsprechend konfigurierten Funktionen ausführt
 * [poti](poti) Realisierung eines Drehgebers durch Auswertung der Position eines Potentiometers (z.B. zur Dimmersteuerung oder Multitasterwahl)
 * [schalter](schalter) Schalter statt Taster. Anwendungsbeispiele: 
