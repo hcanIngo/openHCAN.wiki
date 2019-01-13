@@ -1,7 +1,6 @@
-
 # HCAN Protokoll Referenz
 
-**ACHTUNG: Diese Datei wird automatisch generiert! Aenderungen gehen verloren!**
+** Die Datei (xml/hcan-protocol-referenz.txt) wird automatisch generiert (aus xml/hcan-protocol.xml)! **
 
 		
 # HMS - HCAN Management Service (1)
@@ -53,7 +52,7 @@ Liefert den Geraete-Typ
 
 Parameter|Beschreibung
 ---------|------------
-arch  |  0 = Atmega8, 1 = Atmega32, 2 = Atmega644p
+arch  |  0x11 = Atmega32, 0x22 = Atmega644p, 0x33 = Atmega328p
 type  |  Hardware-Board-Typ
 
 
@@ -195,8 +194,8 @@ Liefert die CAN Error Counter Staende
 
 Parameter|Beschreibung
 ---------|------------
-REC  |  RX Error Counter
-TEC  |  TX Error Counter
+hi  |  TX Error Counter, Hi Teil
+lo  |  TX Error Counter, Lo Teil
 
 
 **FLASH_CRC16_QUERY (37)**
@@ -309,7 +308,7 @@ Meldet den Wert des Resetflag-Registers direkt nach dem Booten1: Power-on Reset 
 
 Parameter|Beschreibung
 ---------|------------
-flag  |  siehe Atmega8 Referenz-Handbuch, S.39
+flag  |  siehe Atmega Referenz-Handbuch
 
 
 **FIRMWARE_CRC16_ERROR (2)**
@@ -360,9 +359,9 @@ gruppe  |  Taster-Gruppe
 index  |  Index des Taster-Ports
 
 
-**SCHALTER_STATE_QUERY (4)**
+**BOARD_ACTIVE (4)**
 
-HCAN_HES_SCHALTER_STATE_QUERY kommt immer wenn ein C1612 gerade hochgelaufen ist (reboot)
+Das Device meldet seinen Hochlauf.
 
 **POWER_GROUP_ON (10)**
 
@@ -399,7 +398,7 @@ Parameter|Beschreibung
 ---------|------------
 gruppe  |  Gruppe
 status  |  1 = an, 0 = aus
-timer  |  dekrementiert (in Minuten!)
+timer  |  dekrementiert
 
 
 **POWER_GROUP_TIMER_QUERY (14)**
@@ -492,6 +491,42 @@ gruppe  |  Gruppe
 position  |  Position im Bereich [0..100]; 100% = oben
 cmdsrc_hi  |  Source-Adresse des Befehls (0 = manuell ueber Taster), MSB
 cmdsrc_lo  |  LSB
+
+
+**SCHALTER_ON (25)**
+
+Schalter ist an
+
+Parameter|Beschreibung
+---------|------------
+gruppe  |  Gruppe
+
+
+**SCHALTER_OFF (26)**
+
+Schalter ist aus
+
+Parameter|Beschreibung
+---------|------------
+gruppe  |  Gruppe
+
+
+**MUTE_ON (27)**
+
+Mute ist aktiviert (passiver Zustand)
+
+Parameter|Beschreibung
+---------|------------
+gruppe  |  Gruppe
+
+
+**MUTE_OFF (28)**
+
+Mute ist deaktiviert (aktiver Zustand)
+
+Parameter|Beschreibung
+---------|------------
+gruppe  |  Gruppe
 
 
 **1WIRE_DISCOVER (30)**
@@ -852,7 +887,7 @@ Wecker incl Parameter
 Parameter|Beschreibung
 ---------|------------
 id  |  Wecker-ID
-feature  |  "4" = verzoegert ein; "5" = sofort ein, verzoegert aus
+feature  |  folgenden Dezimal Werte sind zu senden: Verzoegert_ein: 4 oder Auto_aus: 5
 duration_hi  |  Timer in x Sekunden (MSB)
 duration_lo  |  Timer in x Sekunden (LSB)
 
@@ -883,7 +918,7 @@ Liefert die Helligkeit am ADC (Aufloesung: 10Bit)
 
 Parameter|Beschreibung
 ---------|------------
-guppe  |  Helligkeits-Gruppe
+gruppe  |  Helligkeits-Gruppe
 brightness_hi  |  hi byte der Helligkeit
 brightness_lo  |  lo hyte der Helligkeit
 
@@ -894,10 +929,14 @@ Liefert die Position des Potis (Aufloesung: 10Bit)
 
 Parameter|Beschreibung
 ---------|------------
-guppe  |  Poti-Gruppe
+gruppe  |  Poti-Gruppe
 pos_hi  |  hi byte der Position
 pos_lo  |  lo hyte der Position
 
+
+**DEVICE_STATES_REQUEST (75)**
+
+Sendet der MQTT-Client, nach Connect zum Broker und CAN-Bus.      Daraufhin erhaelt der Broker zeitnah alle CAN-Bus-Devicezustaende von den Controllerboard.
 
 **DCF77_ERROR (80)**
 
@@ -911,7 +950,7 @@ error  |  Fehlercode
 
 **DCF77_PULSE_DURATION (81)**
 
-Liefert die Länge des letzten Pulse in 1/100s
+Liefert die LÃ¤nge des letzten Pulse in 1/100s
 
 Parameter|Beschreibung
 ---------|------------
@@ -1015,6 +1054,9 @@ address  |  Adresse oder ID des nicht gefundenen Expanders
 
 Error message for ports Device
 
+
+
+
 # RTS - Real Time Service (6)
 		
 **TIME_INFO (1)**
@@ -1049,6 +1091,19 @@ Fragt die aktuelle Zeit: Replay ist TIME_INFO
 **DATE_REQUEST (4)**
 
 Fragt das aktuelle Datum: Replay ist DATE_INFO
+
+**SUNSET_SUNDOWN_INFO (5)**
+
+Meldet die aktuelle Sonnenauf und Untergangszeit
+
+Parameter|Beschreibung
+---------|------------
+level  |  Date Level; regelt den Master-/Slave Betrieb
+hour_sunset  |  Stunde [0..23] Sonnenaufgang
+minute_sunset  |  Minute [0..59] Sonnenaufgang
+hour_sundown  |  Stunde [0..23] Sonnenuntergang
+minute_sundown  |  Minute [0..59] Sonnenuntergang
+
 
 # EDS - EEPROM Data System Service (7)
 		
@@ -1422,4 +1477,3 @@ Parameter|Beschreibung
 oid  |  Objekt ID
 fid  |  Field ID
 idx  |  opt. Array Index
-
