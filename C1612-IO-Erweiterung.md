@@ -54,6 +54,41 @@ Pinbelegung/Index-Belegung (Port-Index 16 ... 79). Die MCP23017-IC's liegen unte
 
 Sollte ein MCP23017-IC mit der Initialisierung beim Systemstart des C1612-Controllers als nicht erreichbar gemeldet werden, so kann mit der obigen Adressbelegung das ggf. defekte IC gezielt ausgetauscht werden.
 
+## Konfigurationsmöglichkeiten der 32er IN/OUT Erweiterung  
+Die Adresse der MCP23017 IC's wird über die Ports A0, A1 und A2 bestimmt:  
+- Alle drei auf GND (Binär 000) = Adresse 0  
+- A0 von VCC und die anderen auf GND (Binär 001) = Adresse 1  
+
+Die Funktion der Ports wird dann in der Konfiguration bestimmt:
+- `set expander0   0` bedeutet alle 32 Ports sind als Output geschaltet
+    - Adresse 0 GPA0-GPA7 = OUT (Port12 - Port19)
+    - Adresse 1 GPA0-GPA7 = OUT (Port20 - Port27)
+    - Adresse 0 GPB0-GPB7 = OUT (Port35 - Port28)
+    - Adresse 1 GPB0-GPB7 = OUT (Port43 - Port36)
+- `set expander0   1` bedeutet 24 Ports sind als Output geschaltet und 8 als Input
+    - Adresse 0 GPA0-GPA7 = IN  (Port16 - Port23)
+    - Adresse 1 GPA0-GPA7 = OUT (Port12 - Port19)
+    - Adresse 0 GPB0-GPB7 = OUT (Port27 - Port20)
+    - Adresse 1 GPB0-GPB7 = OUT (Port35 - Port28)
+- `set expander0   2` bedeutet 16 Ports sind als Output geschaltet und 16 als Input
+    - Adresse 0 GPA0-GPA7 = IN  (Port16 - Port23)
+    - Adresse 1 GPA0-GPA7 = IN  (Port24 - Port31)
+    - Adresse 0 GPB0-GPB7 = OUT (Port19 - Port12)
+    - Adresse 1 GPB0-GPB7 = OUT (Port27 - Port20)
+- `set expander0   7` bedeutet 8 Ports sind als Output geschaltet und 24 als Input
+    - Adresse 0 GPA0-GPA7 = IN  (Port16 - Port23)
+    - Adresse 1 GPA0-GPA7 = IN  (Port24 - Port31)
+    - Adresse 0 GPB0-GPB7 = IN  (Port39 - Port32)
+    - Adresse 1 GPB0-GPB7 = OUT (Port12 - Port19)
+- `set expander0   15` bedeutet alle 32 Ports sind als Input geschaltet
+    - Adresse 0 GPA0-GPA7 = IN  (Port16 - Port23)
+    - Adresse 1 GPA0-GPA7 = IN  (Port24 - Port31)
+    - Adresse 0 GPB0-GPB7 = IN  (Port39 - Port32)
+    - Adresse 1 GPB0-GPB7 = IN  (Port47 - Port40)
+  
+Die Nummerierung der Ports:  
+Bei `base 128` beginnen die Out Ports immer bei 12 und die Input Ports immer bei 16  
+
 
 ## EDS Konfiguration (Beispiel 1)
 Konfiguration am C1612-Controllerboard mit einer 32er-Out-Erweiterung:
