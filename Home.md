@@ -4,7 +4,7 @@ Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 # New @ 2019:
 - Naechstes Release kommt unter GPLv3
-- Device ws2812b (RGB LED Band) eingebaut
+- Device [ws2812b](ws2812b) (RGB LED Band) eingebaut
 - telican Bugfixes und Erweiterung
 
 # New @ 2018:
