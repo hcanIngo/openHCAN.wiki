@@ -2,6 +2,11 @@
 
 Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
+# New @ 2019:
+- Naechstes Release kommt unter GPLv3
+- Device ws2812b (RGB LED Band) eingebaut
+- telican Bugfixes und Erweiterung
+
 # New @ 2018:
 - Unter den Hardwarebeschreibungen sind nun auch die eagle-Dateien zu finden
 - [hcanhab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab) - OpenHAB2-Integration: Anpassung an OpenHAB-Version 2.3.0 
