@@ -23,7 +23,6 @@ elektrischen Verbrauchern wie PC's zu platzieren.
     set takeover_time 90
     set dummy0 1
     set port 2
-    set monitor_port 2
     set id 100
     set enable_error_reporting 1
     exit
@@ -35,15 +34,11 @@ level                  |     | Priorität des Devices im HCAN RTS               
 takeover_time          |     | Zeitdauer in Sekunden, die das Device wartet, bis es selbst sendet - solange, bis ein Device mit niedrigerem Level sendet   | 0 .. 255, sinnvoll: 61..255
 dummy0                 |     | nicht genutzter Eintrag für den Parameter *interval*, ist aus Kompatibilitätsgründen zu anderen Zeit-Devices definiert | 0 .. 255
 port                   |     | Eingangsport, an dem das DCF77-Modul angeschlossen ist     | 0..15
-monitor_port           |     | Ausgabeport zur Empfangskontrolle                          | 0 ..11, bei Werten über 11 wird der Parameter ignoriert.
 id                     |     | ID des Moduls, wird bei der Fehlerausgabe mitgesendet      | 0 .. 255
 enable_error_reporting |     | '0': keine Fehlerangaben, '1..255': Fehlercodes werden ggf. im Minutentakt gesendet.       | 0..255
 
 Der für ein [timeservice](timeservice)-Device definierte Parameter *interval* ist für das DCF77-Modul entfallen, da das Modul nur minütlich senden kann.
 Eine weitere Einschränkung des Sendeintervalls scheint nicht sinnvoll. Der Parameter dummy0 repräsentiert den weggelassenen Parameter *interval*, der auf diese Weise ohne Änderung der Struktur nachträglich eingefügt werden könnte.
-
-Die Ausgabemögichkeit via *monitor_port* dient einfachen optischen Rückmeldung, ob das Modul das DCF77-Signal erkennt bzw. ob das Modul anders platziert oder die Antenne anders ausgerichtet werden muß.
-Mit ein wenig Übung kann man auch die nachfolgend beschriebenen Bitfolgen mit dem Auge erkennen :-)
 
 # Funktionsbeschreibung
 
@@ -120,8 +115,6 @@ Fall wird der interne Sekundenzähler (newtime.second) auf Null gesetzt.
 
 Für jede Sekunde wird die Pulslänge (dcf77_pulse) des Informationsbits ermittelt, d.h. 
 es werden die Ticks zwischen einem 1->0 und dem nachfolgenden 0->1 Übergang gezählt.
-Jeder Flankenwechsel wird optional am Ausgang monitor_port signalisiert. Eine hier angeschlossene LED zeichnet den Flankenwechsel nach, d.h.
-blinkt im Sekundentakt.
 Weicht die Pulslänge von den Zielgrößen 6 bzw. 12 ab, 
 liegt ein Empfangsfehler vor (DCF77_ILLEGAL_PULSE_LENGTH). 
 
