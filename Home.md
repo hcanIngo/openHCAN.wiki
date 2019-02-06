@@ -6,6 +6,7 @@ Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 - Naechstes Release kommt unter GPLv3
 - Device [ws2812b](ws2812b) (RGB LED Band) eingebaut
 - telican Bugfixes und Erweiterung
+- Firmware Bugfixes
 
 # New @ 2018:
 - Unter den Hardwarebeschreibungen sind nun auch die eagle-Dateien zu finden
