@@ -75,3 +75,5 @@ Nummern können auch direkt Hexadezimal eingegeben werden:
 > 	Parameter 1: day_of_month (Tag des Monats [1..31] )  
 > 	Parameter 2: month_of_year (Monat [1..12] )  
 > 	Parameter 3: year (Jahr 2000 + [1..255] = [ 2001..2255 ])  
+
+Natürlich wird stets auf die XML aus dem letzten Bildvorgang zurückgegriffen, so das eingene Änderungen/Devices hier auch erscheinen.
