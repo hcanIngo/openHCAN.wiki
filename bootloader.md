@@ -31,9 +31,9 @@ compilieren:
     $ make clean
     $ make
 
-Ist der ATmega32/ATmega644p schon einmal verwendet wurden, dann ist das Loeschen des EEPROM sinnvoll:  
+Ist der ATmega32/ATmega644p schon einmal verwendet wurden, dann ist das Loeschen des Chips (inkl. EEPROM) sinnvoll:  
 
-    $ make erase_eeprom
+    $ make erase_chip
 
 Dann wird er geflasht:
 
