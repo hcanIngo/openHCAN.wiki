@@ -18,7 +18,9 @@ Die Botschaften sehen so aus:
     0036 -> 0036 :SFP RTS TIME_INFO level:0 day_of_week:6 hour:11 minute:38 second: 0
     0036 -> 0036 :SFP RTS DATE_INFO level:0 day_of_month:26 month_of_year:8 year:6 
 Zeit- und Datumsbotschaften werden immer an die Info Broadcast Adresse 36
-versendet. telican verwendet im ''--timed'' Modus auch die 36 als Quelladresse.
+versendet. telican verwendet im ''--timed'' Modus auch die 36 als Quelladresse.  
+
+TODO: Telican versendet am Tag der Zeitumstellung weiterhin die alte Uhrzeit. Dienst neustarten hilft.  
 
 Jeder Time Server hat einen Level zugewiesen: je kleiner die Level-Zahl, desto
 hoeher seine Prioritaet bzw sein Rang. telican sendet mit Level 0;
