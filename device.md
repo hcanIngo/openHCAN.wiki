@@ -15,7 +15,7 @@ Folgende Devices existieren:
   * Türschalter, Automatikmodus de-/aktivieren
   * Integration des [Mini-Panasonic-Bewegungsmelder](Mini-Panasonic-Bewegungsmelder)
 * [powerport](powerport)           schaltet einen 230V Verbraucher ueber ein externes Relais/SSR
-* [powerportAutomat](powerportAutomat) Powerports nach Zeit oder nach Helligkeit (innerhalb eines Zeitfensters) ein- oder ausschalten. Optional per Schalter deaktivierbar.
+* [powerportAutomat](powerportAutomat) Powerports je nach Helligkeit einschalten. Optional per Schalter deaktivierbar.
 * [tastdimmer](tastdimmer)         leitet einen Tastimpuls 1:1 an einen Out Port weiter
 * [ports](C1612-IO-Erweiterung) Erweitert digitale Ein- und Ausgänge kostengünstig und platzsparend (am C1612-Controllerboard)
 * [heizung](heizung)               steuert ein Heizkoerperventil
