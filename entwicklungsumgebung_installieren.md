@@ -9,13 +9,7 @@
 *  sudo apt-get install pkg-config indent xalan g++ libboost-dev libboost-program-options-dev libboost-regex-dev libreadline-gplv2-dev libxml++2.6-dev clang sshpass
 *  sudo apt-get install gcc-avr avr-libc avrdude avarice gdb-avr
 
-
-### Manjaro Linux 17.1 - 64 Bit _(Einstieg -**nicht** fertig-, falls jemand openHcan auf ein Arch-Linux bringen moechte!)_
-*  sudo pacman -S git
-*  git clone https://github.com/hcanIngo/openHCAN.git
-*  sudo pacman -S pkg-config indent xalan-c gcc boost-libs readline libxml++2.6 clang sshpass
-*  sudo pacman -S avr-gcc avr-libc avrdude avrdude avr-gdb
-
+### Unter Arch-Linux würde aus "sudo apt-get install" jeweils "sudo pacman -S"
 
 ## Alles compilieren und installieren
 
