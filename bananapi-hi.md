@@ -50,7 +50,7 @@ Prinzipiell scheint der SN65HVD230 am Banana Pi wesentlich zuverlässiger zu fun
 
 # Betriebssystem: Armbian 5.34 (Debian 9 - Stretch)
 
-Auf dem Bananapi werden noch die benötigten hcan-Dienste [installiert](installationDesHcan4linuxd). Fertig. Der Dienst [hcan4linuxd](hcan4linuxd) ist der hcanhid-Ersatz.
+Auf dem Bananapi werden noch die benötigten hcan-Dienste [installiert](installationDesHcan4linuxd). Fertig. Der Dienst [hcansocketd](hcanhid) ist der hcanhid-Ersatz.
 
 # Betriebssystem: Bananian
 
