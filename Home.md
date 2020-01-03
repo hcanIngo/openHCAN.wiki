@@ -25,7 +25,7 @@ Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 - Unterstuetzung zur Installation der zentralen Funktionen auf einem PI (Bananapi)
 - Statische Codeanalyse ueber das Haupt-Makefile
 - [hcanhab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab) - OpenHAB2-Integration incl. Alexa: hcanhab2_mqtt
-- hcan4mqttpc: socketCAN-MQTT-Paho-Client (socketCAN <-> mqtt)
+- [hcan4mqttpc](https://github.com/hcanIngo/openHCAN/blob/master/hcan4mqttpc/README.md): socketCAN-MQTT-Paho-Client (socketCAN <-> mqtt)
 - Release 3.0
 - [Statusanzeige im Bedienpanel](UI_State_Konfiguration)
 - ["Leave and Come"-Page](UI_leave_come) im Bedienpanel
