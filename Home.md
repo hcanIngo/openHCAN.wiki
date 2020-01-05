@@ -2,6 +2,11 @@
 
 Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
+# New @ 2020:
+- Ansteuerung des Device [ws2812b](ws2812b) (RGB LED Band) ueber OpenHab: 
+  * hcan4mqttpc um ws2812b-Komandos erweitert
+  * Generierung der OpenHab-Konfigurationsdateien fuer ws2812b 
+
 # New @ 2019:
 - Naechstes Release kommt unter GPLv3
 - Device [ws2812b](ws2812b) (RGB LED Band) eingebaut
