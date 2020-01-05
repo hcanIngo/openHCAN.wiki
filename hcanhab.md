@@ -12,7 +12,7 @@ Bsp.:
 
 
 
-Seit OpenHab2 ist am Ende der Installation noch folgender manueller Schritt ueber PaperUI notwendig:
+Seit OpenHab2 ist am Ende der Installation noch folgender manueller Schritt ueber PaperUI notwendig: Aktivierung von Include_Lagacy 1.x Bindings.
 
 ![Include_Lagacy 1 x Bindings](https://user-images.githubusercontent.com/4243148/71781837-783ba080-2fd3-11ea-8263-dde5cef045b6.png)
 
