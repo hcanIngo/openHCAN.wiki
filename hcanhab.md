@@ -6,8 +6,15 @@ Aus der installation.xml werden alle notwendigen Konfigurationsdateien erzeugt u
 
 OpenHAB eroeffnet diverse Moeglichkeiten zur Erweiterung der Haussteuerung und bietet verschiedene Bedienoberflaechen (siehe [openHAB](http://www.openhab.org/)).  
 
-
+Bsp.:
 ![RgbBand_ws2812b](https://user-images.githubusercontent.com/4243148/71780122-f9d50380-2fbe-11ea-8a57-b40ac3862957.png)
+
+
+
+
+Seit OpenHab2 ist am Ende der Installation noch folgender manueller Schritt ueber PaperUI notwendig:
+
+![Include_Lagacy 1 x Bindings](https://user-images.githubusercontent.com/4243148/71781837-783ba080-2fd3-11ea-8263-dde5cef045b6.png)
 
 
 ## OpenHab auf dem Pi vom Entwicklungs-PC aus kontrollieren
