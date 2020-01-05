@@ -6,11 +6,11 @@ Aus der installation.xml werden alle notwendigen Konfigurationsdateien erzeugt u
 
 OpenHAB eroeffnet diverse Moeglichkeiten zur Erweiterung der Haussteuerung und bietet verschiedene Bedienoberflaechen (siehe [openHAB](http://www.openhab.org/)).  
 
-Bsp.:
+Bsp. RGB-Band die durch hcanhab2 generiert ist:
 ![RgbBand_ws2812b](https://user-images.githubusercontent.com/4243148/71780122-f9d50380-2fbe-11ea-8a57-b40ac3862957.png)
 
 
-
+[hcanhab2-Installation](https://github.com/hcanIngo/openHCAN/tree/master/hcanhab2_mqtt)
 
 Seit OpenHab2 ist am Ende der Installation noch folgender manueller Schritt ueber PaperUI notwendig: Aktivierung von "Include Lagacy 1.x Bindings".
 
