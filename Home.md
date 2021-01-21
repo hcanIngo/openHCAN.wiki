@@ -2,6 +2,12 @@
 
 Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
+<!--- erst einkommentieren wenn bisschen was an Aenderungen zusammen gekommen ist ;)
+# New @ 2021:
+- telican
+  * Control Mode Heizung: Eingabe der Dauer (bei therm und manuell) auch in Stunden möglich
+--->
+
 # New @ 2020:
 - Ansteuerung des Device [ws2812b](ws2812b) (RGB LED Band) ueber MQTT / [OpenHab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab): 
   * hcan4mqttpc um ws2812b-Komandos erweitert
