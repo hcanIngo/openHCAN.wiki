@@ -284,18 +284,23 @@ bequem bedienen:
     
 Folgende Befehle sind zur Zeit implementiert:
 
-    | Befehl                                           | Aktion                                                                                                                                                 
-    | ------                                           | ------                                                                                                                                             
-    | lampe                                            | zeigt eine Liste aller Lampen und deren Status an   
-    | lampe `<name>` `<status>`                        | schaltet die Lampe; status = ein,aus,0,1,on.off 
-    | reedkontakt                                      | zeigt eine Liste aller Reedkontakte und deren Status an       
-    | rolladen                                         | zeigt eine Liste aller Rollaeden und deren Position an  
-    | rolladen `<name>` `<pos>`                        | laesst den Rolladen auf die Position fahren; position im Bereich [0..100] 100% = oben
-    | heizung                                          | zeigt eine Liste aller Heizkoerper und deren Daten an     
-    | heizung `<name>` aus                             | schaltet die Heizung aus  
-    | heizung `<name>` manuell `<stellgrad>` `<dauer>` | schaltet die Heizung in den manuellen Modus; stellgrad = [1..100], dauer = Dauer in Minuten  
-    | heizung `<name>` therm `<soll-Temp>` `<dauer>`   | schaltet die Heizung in den Thermostat-Modus; dabei ist die Soll-Temperatur (als Fliesskomma-Wert mit ".") und die Dauer (in Minuten) anzugeben
-    | heizung `<name>` auto                            | schaltet die Heizung in den Automatik-Modus 
+    | Befehl                                             | Aktion                                                                                                                                                 
+    | ------                                             | ------                                                                                                                                             
+    | lampe                                              | zeigt eine Liste aller Lampen und deren Status an   
+    | lampe `<name>` `<status>`                          | schaltet die Lampe; status = ein,aus,0,1,on.off 
+    | reedkontakt                                        | zeigt eine Liste aller Reedkontakte und deren Status an       
+    | rolladen                                           | zeigt eine Liste aller Rollaeden und deren Position an  
+    | rolladen `<name>` `<pos>`                          | laesst den Rolladen auf die Position fahren; position im Bereich [0..100] 100% = oben
+    | heizung                                            | zeigt eine Liste aller Heizkoerper und deren Daten an     
+    | heizung `<name>` aus                               | schaltet die Heizung aus  
+    | heizung `<name>` manuell `<stellgrad>` `<dauer>`   | schaltet die Heizung in den manuellen Modus; stellgrad = [1..100], dauer = Dauer in Minuten  
+    | heizung `<name>` manuell `<stellgrad>` `<dauer>` h | schaltet die Heizung in den manuellen Modus; stellgrad = [1..100], dauer = Dauer in Stunden  
+    | heizung `<name>` therm `<soll-Temp>` `<dauer>`     | schaltet die Heizung in den Thermostat-Modus; dabei ist die Soll-Temperatur (als Fliesskomma-Wert mit ".") und die Dauer (in Minuten) anzugeben
+    | heizung `<name>` therm `<soll-Temp>` `<dauer>` h   | schaltet die Heizung in den Thermostat-Modus; dabei ist die Soll-Temperatur (als Fliesskomma-Wert mit ".") und die Dauer (in Stunden) anzugeben
+    | heizung `<name>` auto                              | schaltet die Heizung in den Automatik-Modus 
+
+Bei den Befehlen fuer Heizung therm und manuell wird die Dauer in Stunden interpretiert, wenn auf den Wert ein "h" oder "std" folgt. Mit oder ohne Leerzeichen dazuwischen. 
+Die Dauer ohne einen Zusatz wird weiterhin als Minuten interpetiert.
 
 Bei der Eingabe wird der Befehl (z.B. 'heizung') und danach der Name der Heizung
 per Druck auf die Tab-Taste automatisch vervollstaendigt (wie bei der bash).
