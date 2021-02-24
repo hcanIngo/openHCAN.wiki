@@ -35,6 +35,10 @@ Die Dateien sehen alle gleich aus. Mit diesem Inhalt ("USER" durch den Benutzern
     WantedBy=multi-user.target
 
 Durch die Option `Restart=always` wird der einzelne Dienst immer automatisch neugestartet, wenn er nicht durch `systemctl stop ...` beendet wurde.  
+**Tipp**: Um raus zu finden wo ein Programm installiert ist, gibt es den Befehl: "whereis":  
+
+    whereis hcand
+    hcand: /usr/sbin/hcand
 
 Speziell bei hcanswd kann man noch diese Eigenschaften unter "[Unit]" einfuegen:  
 
