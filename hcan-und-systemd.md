@@ -79,16 +79,74 @@ Autostart dekativieren:
 
     systemctl disable <DIENSTNAME>.service
 
-## Alles auf Einmal
-Alternativ kann man bei allen Befehlen oben auch hcan* verwenden. Sofern alle Dienstnamen mit hcan beginnen
-Also z.B.:
+## fuer Faule, zum kopieren:
 
-    systemctl enable hcan*
-    systemctl disable hcan*
-    systemctl start hcan*
-    systemctl status hcan*
-    systemctl restart hcan*
-    systemctl stop hcan*
+    cat << EOF > /etc/systemd/system/hcand.service
+    [Unit]
+    Description=OpenHCAN: hcand
+    After=hcansocketd.service
+    [Service]
+    Type=simple
+    ExecStart=/usr/sbin/hcand
+    User=root
+    Restart=always
+    RestartSec=5s
+    [Install]
+    WantedBy=multi-user.target
+    EOF
+    
+    cat << EOF > /etc/systemd/system/hcanaddressd.service
+    [Unit]
+    Description=OpenHCAN: hcanaddressd
+    After=hcand.service
+    [Service]
+    Type=simple
+    ExecStart=/usr/sbin/hcanaddressd
+    User=root
+    Restart=always
+    RestartSec=5s
+    [Install]
+    WantedBy=multi-user.target
+    EOF
+    
+    cat << EOF >/etc/systemd/system/hcansocketd.service
+    [Unit]
+    Description=OpenHCAN: hcansocketd
+    After=hcand.service
+    [Service]
+    Type=simple
+    ExecStart=/usr/sbin/hcansocketd
+    User=root
+    Restart=always
+    RestartSec=5s
+    [Install]
+    WantedBy=multi-user.target
+    EOF
+    
+    cat << EOF >/etc/systemd/system/hcantime.service
+    [Unit]
+    Description=OpenHCAN: Telican in Timed mode
+    After=hcand.service
+    [Service]
+    Type=simple
+    ExecStart=/usr/bin/telican --timed
+    User=root
+    Restart=always
+    RestartSec=5s
+    [Install]
+    WantedBy=multi-user.target
+    EOF
+
+    systemctl daemon-reload
+    systemctl enable hcand.service
+    systemctl enable hcanaddressd.service
+    systemctl enable hcansocketd.service
+    systemctl enable hcantime.service
+    
+    systemctl start hcand.service
+    systemctl start hcanaddressd.service
+    systemctl start hcansocketd.service
+    systemctl start hcantime.service
 
 ## weitere Infos
 Mehr Infos zu systemd und den Diensten gibts z.B. im [Ubuntuusers Wiki](https://wiki.ubuntuusers.de/wiki/tags/systemd/) 
