@@ -49,6 +49,7 @@
       * [Bootloader](bootloader)
       * canix
       * [controller1612](https://github.com/hcanIngo/openHCAN/blob/master/firmwares/controllerboard/devices/README.md)
+      * [ws1812-modul](ws1812-modul)
       * [userpanel](userpanel)
       * [Devices](device)
     * [Patches](patch/index)
