@@ -2,11 +2,24 @@
 
 Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
-<!--- erst einkommentieren wenn bisschen was an Aenderungen zusammen gekommen ist ;)
 # New @ 2021:
+### Verbesserungen, Erweiterungen, Bugfixes
 - telican
   * Control Mode Heizung: Eingabe der Dauer (bei therm und manuell) auch in Stunden möglich
---->
+  * Control Mode Heizung: Fehlerabhandlung verbessert
+  * Paramter --resolve: versucht so viele Infos wie moeglich im Klartext auszugeben
+  * EDS Befehl hint: gibt bei EDS Optionen die als Bits eingeben werden Hinweise (z.B. bei den FeatureBits)
+  * telican validiert nun die eds.xml beim einlesen
+  * Paramter -x / --xml: Möglichkeit eine bestimmte installation.xml Datei zu laden
+  
+
+- Buildvorgang:
+  * Die Hex File Groesse wird nun schon beim Buildvorgang ueberprueft und der Build wird ggf. abgebrochen.
+  
+- Firmware Controllerboard:
+  * Heizung: Div. kleine Verbesserungen/Bugfixes
+  * Heizung: Die Ventilpflege kann nun auch bei ausgeschalteter Heizung laufen. Aktivierbar über ein FeatureBit
+
 
 # New @ 2020:
 - Ansteuerung des Device [ws2812b](ws2812b) (RGB LED Band) ueber MQTT / [OpenHab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab): 
