@@ -123,18 +123,18 @@ die Interpretation der Frames zu unterbinden, kann ''--numeric''
 verwendet werden.  
 
 Der Dump Mode gibt auch die Syslogmeldungen aus. Da diese ja auch als CAN Frames versendet werden.  
-Diese sind aber hier schlechter lesbar als im --syslog Modus.  
-Um diese teilweise sehr ausführlichen Syslogmeldungen im Dump Modus zu unterdruecken gibt es die Option "--dump-no-syslog"  
+Diese sind aber hier schlechter lesbar als im ''--syslog'' Modus.  
+Um diese teilweise sehr ausführlichen Syslogmeldungen im Dump Modus zu unterdruecken gibt es die Option ''--dump-no-syslog''  
 
     $ telican --dump-no-syslog
     0328 -> 0036 :SFP HES HEIZUNG_WAERMEBEDARF_INFO id:137 value:0
     0418 -> 0036 :SFP HES 1WIRE_TEMPERATURE gruppe:26 temp_hi:1 temp_lo:29
 
 
-### Option --resolve
+### Option ''--resolve''
 
-Nicht immer hat man alle Board/Gruppen IDs im Kopf. Dann kann man mit den der Option --resolve diese Infos aus der installation.xml holen  
---resolve funktioniert zusammen mit den Optionen: --templog, --syslog, --dump or --dump-no-syslog
+Nicht immer hat man alle Board/Gruppen IDs im Kopf. Dann kann man mit den der Option ''--resolve'' diese Infos aus der installation.xml holen  
+''--resolve'' funktioniert zusammen mit den Optionen: ''--templog'' ''--syslog'' ''--dump'' ''--dump-no-syslog''
 z.B.:
 
     $ telican -D
@@ -237,11 +237,13 @@ unter anderem fuer das [EDS](EDS) an:
     print `<n>`           EDS: Zeigt die Felder des Blocks `<n>` an
     edit `<n>`            EDS: Editiert den Block `<n>`
     set `<field>` `<v>`   EDS: Setzt das Feld `<field>` auf den Wert `<v>`
+    int `<field>`         EDS: Gibt erleuternde Infos fuer das Feld `<field>` aus, soweit vorhanden
     create `<blocktype>`  EDS: Legt einen neuen Block an
     delete `<n>`          EDS: Loescht den mit `<n>` spez. Block
     defragment            EDS: Defragmentiert das EEPROM
     Format                EDS: (!) Formatiert das EEPROM (!) 
     show conf             EDS: Zeigt alle Bloecke an 
+    show all `<x>`        EDS: Zeigt alle Bloecke vom Typ `<x>` an
 
 Einzelheiten beschreibt die [EDS Seite](EDS). Spezielle Befehle des 
 Controller-1612 sind:
@@ -375,6 +377,16 @@ Datei */etc/hcan/installation.xml* existieren. Die DTD dazu liegt in
           `</board>`
     `</haus>`
  
+Mit dem Paramter ''-x'' bzw. ''--xml'' laesst sich eine bestimmte xml als installation.xml laden.  
+Es wird ein absoluter Pfad erwartet. z.B.:  
+
+    $ telican -x /etc/hcan/installation_UG.xml
+    $ telican -x /etc/hcan/installation_EG.xml
+    $ telican -x /etc/hcan/installation_minimal.xml
+    $ telican -x /etc/hcan/installation_komplett.xml
+    usw...
+
+
 Fuer Scripte lassen sich die Befehle Unix-typisch per stdin einfuettern:
 
     $ echo "lampe hobbyraum ein" | telican
