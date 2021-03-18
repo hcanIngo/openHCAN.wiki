@@ -4,7 +4,7 @@ Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
 # New @ 2021:
 ### Verbesserungen, Erweiterungen, Bugfixes
-- telican
+- [telican](telican)
   * Control Mode Heizung: Eingabe der Dauer (bei therm und manuell) auch in Stunden möglich
   * Control Mode Heizung: Fehlerabhandlung verbessert
   * Paramter --resolve: versucht so viele Infos wie moeglich im Klartext auszugeben
@@ -17,7 +17,7 @@ Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
   * Die Hex File Groesse wird nun schon beim Buildvorgang ueberprueft und der Build wird ggf. abgebrochen.
   
 - Firmware Controllerboard:
-  * Heizung: Div. kleine Verbesserungen/Bugfixes
+  * [Heizung](heizung): Div. kleine Verbesserungen/Bugfixes
   * Heizung: Die Ventilpflege kann nun auch bei ausgeschalteter Heizung laufen. Aktivierbar über ein FeatureBit
 
 
