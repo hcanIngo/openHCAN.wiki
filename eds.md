@@ -159,6 +159,33 @@ Bedienfeldes:
     char[17] line1 'Start/Stop'
     EDS/{taster_page}@366 > 
 
+### show all
+
+Funktioniert wie ''show conf'' filtert aber auf einen bestimmten Block Typ  
+z.B.  
+
+    > show all powerport
+    # EDS-Address: 39
+    create powerport
+      set port 0
+      set feature 12
+      set gruppe0 134
+      set gruppe1 129
+      set gruppe2 255
+      set timer 158
+      set mute 255
+    exit
+    # EDS-Address: 77
+    create powerport
+      set port 2
+      set feature 12
+      set gruppe0 130
+      set gruppe1 129
+      set gruppe2 255
+      set timer 1
+      set mute 255
+    exit
+
 # EDS ID Vergabe
 
 Das *type* Feld ist 1 Byte gross, d.h. es sind EDS Typen von 1..254 moeglich.
