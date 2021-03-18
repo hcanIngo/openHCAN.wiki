@@ -130,6 +130,35 @@ Um diese teilweise sehr ausführlichen Syslogmeldungen im Dump Modus zu unterdru
     0328 -> 0036 :SFP HES HEIZUNG_WAERMEBEDARF_INFO id:137 value:0
     0418 -> 0036 :SFP HES 1WIRE_TEMPERATURE gruppe:26 temp_hi:1 temp_lo:29
 
+
+### Option --resolve
+
+Nicht immer hat man alle Board/Gruppen IDs im Kopf. Dann kann man mit den der Option --resolve diese Infos aus der installation.xml holen  
+--resolve funktioniert zusammen mit den Optionen: --templog, --syslog, --dump or --dump-no-syslog
+z.B.:
+
+    $ telican -D
+    0348 -> 0036 :SFP HES HEIZUNG_WAERMEBEDARF_INFO id:140 value:20 
+    0418 -> 0036 :SFP HES HEIZUNG_WAERMEBEDARF_INFO id:15 value:40
+    0428 -> 0036 :SFP HES 1WIRE_TEMPERATURE gruppe:11 temp_hi:1 temp_lo:91 
+    0428 -> 0036 :SFP HES 1WIRE_TEMPERATURE gruppe:12 temp_hi:1 temp_lo:25
+
+    $ telican -D --resolve
+    "C1416 Ergeschoss" -> "MULTICAST" :SFP HES HEIZUNG_WAERMEBEDARF_INFO id:140 value:20 
+    "C1416 Dachgeschoss" -> "MULTICAST" :SFP HES HEIZUNG_WAERMEBEDARF_INFO id:15 value:40
+    "C1612 Keller" -> "MULTICAST" :SFP HES 1WIRE_TEMPERATURE gruppe:11 temp_hi:1 temp_lo:91 
+    "C1612 Keller" -> "MULTICAST" :SFP HES 1WIRE_TEMPERATURE gruppe:12 temp_hi:1 temp_lo:25
+
+    $ telican --templog
+    group: 45 temp: 21.125
+    group: 40 temp: 18.875
+    group: 11 temp: 21.8125
+
+    $ telican --templog --resolve
+    group: 45 name: "Kinderzimmer" temp: 21.125
+    group: 40 name: "Schlafzimmer" temp: 18.875
+    group: 11 name: "Wohnzimmer" temp: 21.8125
+
 ## Verbindung zu einem Board (board connection)
 
 Fuer spezielle Dinge ist zuerst eine Verbindung zu einem [Board](board)
