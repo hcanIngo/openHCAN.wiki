@@ -116,6 +116,24 @@ _Kontext handelt; der Bezeichner in geschweiften Klammern ist der Objekt- oder_
 _Block-Typ, also in diesem Falle ein Taster. Hinter dem Klammeraffen steht die_
 _Adresse bzw.  das sogn. Handle._
 
+### hint
+
+Zeigt fuer Felder die Bitweise eingegeben werden Hinweise an.  
+Aktuell implementiert beim ''day_pattern'' in der Zeitzone und ''feature'' bei div. Devices.  
+z.B.
+
+    EDS/{zeitzone}@227 > hint day_pattern
+    # bit 7                                |--------- Sonntag
+    # bit 6                                ||-------- Samstag
+    # bit 5                                |||------- Freitag
+    # bit 4                                ||||------ Donnerstag
+    # bit 3                                |||||----- Mittwoch
+    # bit 2                                ||||||---- Dienstag
+    # bit 1                                |||||||--- Montag
+    # bit 0                                ||||||||-- nicht verwendet
+    # uint8_t                day_pattern 0b11111110 (254)
+    EDS/{zeitzone}@227 > set day_pattern 0b11000000
+
 ### delete
 
 Loescht einen EDS Block. Als Parameter muss die Adresse angegeben werden.
@@ -158,6 +176,12 @@ Bedienfeldes:
     char[17] line0 'Garten-Tor'
     char[17] line1 'Start/Stop'
     EDS/{taster_page}@366 > 
+
+Felder die Bitweise eingegeben werden, können auch in Binaerschreibweise eingegeben werden (siehe Befehl ''hint''):
+
+    set day_pattern 0b11000000
+
+Theoretisch koennte man aber auch andere Felder in Binaerschreibweise angeben ;-)
 
 ### show all
 
