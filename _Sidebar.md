@@ -8,6 +8,7 @@
 
 *  Tutorials
     * [Entwicklungsumgebung installieren](entwicklungsumgebung_installieren)
+    * [Entwicklungsumgebung installieren Bullseye, Armbian 21](Entwicklungsumgebung_installieren_Armbian_21)
     * [Inbetriebnahme Kurzanleitung](inbetriebnahme_kurz)
     * [Inbetriebnahme des Starterkits](inbetriebnahme)
     * [Lampenschaltungen](lampenschaltungen)
