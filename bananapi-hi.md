@@ -52,6 +52,9 @@ Prinzipiell scheint der SN65HVD230 am Banana Pi wesentlich zuverlässiger zu fun
 
 Auf dem Bananapi werden noch die benötigten hcan-Dienste [installiert](installationDesHcan4linuxd). Fertig. Der Dienst [hcansocketd](hcanhid) ist der hcanhid-Ersatz.
 
+# Betriebssystem: Armbian 21.08 (Debian 11 - Bullseye)
+[hier](Entwicklungsumgebung_installieren_Armbian_21)
+
 # Betriebssystem: Bananian
 
 Eine Anleitung wie man den Kernel unter Bananian CAN "beibringt" gibts [hier](AnleitungCan4LinuxKernelErstellen)
