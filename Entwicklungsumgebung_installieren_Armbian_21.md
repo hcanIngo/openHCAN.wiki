@@ -4,8 +4,7 @@
 ## Aktuelle HCAN-Quellen holen und die Buildumgebung installieren
 
 ### Armbian 21.08 (Bananapi)
-* Vorbereitung siehe hier: openHCAN/pi/Armbian_vorbereiten.txt und openHCAN/pi/Systemd/Makefile
-*  sudo apt-get install git
+* Vorbereitung siehe hier: openHCAN/pi/Armbian_vorbereiten.txt
 *  git clone https://github.com/hcanIngo/openHCAN.git
 *  sudo apt-get install pkg-config indent xalan g++ libboost-dev libboost-program-options-dev libboost-regex-dev libreadline-dev libxml++2.6-dev clang sshpass gcc-avr avr-libc avrdude avarice gdb-avr
 
