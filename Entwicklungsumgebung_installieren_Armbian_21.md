@@ -14,3 +14,4 @@
 
 *  cd openHCAN
 *  make
+*  openHCAN/pi/Systemd/installBpi.sh ausfuehren
