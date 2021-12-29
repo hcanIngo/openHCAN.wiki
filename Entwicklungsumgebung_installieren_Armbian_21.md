@@ -12,4 +12,4 @@
 
 *  cd openHCAN
 *  make
-*  Falls der Bananapi eingerichtet werden soll hilft: openHCAN/pi/Systemd/installBpi.sh
+*  openHCAN/pi/Systemd/installBpi.sh
