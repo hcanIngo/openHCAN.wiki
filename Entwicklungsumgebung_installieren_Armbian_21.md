@@ -12,4 +12,4 @@
 
 *  cd openHCAN
 *  make
-*  ./pi/Systemd/installBpi.sh
+*  ./pi/Systemd/installBpi.sh  ->  alles
