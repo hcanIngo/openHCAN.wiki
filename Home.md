@@ -2,10 +2,10 @@
 
 Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
-# New @ 2022:
+# Neu in 2022:
 hcan2mqtt-client (hcan4mqttha) mit HA-MQTT-Discovery.
 
-# New @ 2021:
+# Neu in 2021:
 ### Verbesserungen, Erweiterungen, Bugfixes
 - [telican](telican)
   * Control Mode Heizung: Eingabe der Dauer (bei therm und manuell) auch in Stunden möglich
@@ -24,20 +24,20 @@ hcan2mqtt-client (hcan4mqttha) mit HA-MQTT-Discovery.
   * Heizung: Die Ventilpflege kann nun auch bei ausgeschalteter Heizung laufen. Aktivierbar über ein FeatureBit
 
 
-# New @ 2020:
+# Neu in 2020:
 - Ansteuerung des Device [ws2812b](ws2812b) (RGB LED Band) ueber MQTT / [OpenHab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab): 
   * hcan4mqttpc um ws2812b-Komandos erweitert
   * Generierung der OpenHab-Konfigurationsdateien fuer ws2812b 
 - Anhebung auf die OpenHAB2-Version: 2.5.0 (Download: openHAB 2.5.0 Stable Runtime)
 
-# New @ 2019:
+# Neu in 2019:
 - Naechstes Release kommt unter GPLv3
 - Device [ws2812b](ws2812b) (RGB LED Band) eingebaut
 - telican Bugfixes und Erweiterung
 - Firmware Bugfixes
 - neues Tool [hcan-protocol](hcan-protocol-tool)
 
-# New @ 2018:
+# Neu in 2018:
 - Unter den Hardwarebeschreibungen sind nun auch die eagle-Dateien zu finden
 - [hcanhab](https://github.com/hcanIngo/openHCAN/wiki/hcanhab) - OpenHAB2-Integration: Anpassung an OpenHAB-Version 2.3.0 
 - Release-Kandidat v4.0rc
@@ -48,7 +48,7 @@ hcan2mqtt-client (hcan4mqttha) mit HA-MQTT-Discovery.
 - Aufräumarbeiten / Bugfixes
 - Grafische Aufbereitung einer UI-Konfiguration
 
-# New @ 2017:
+# Neu in 2017:
 - EDS-Konfigurationsanpassung fuer das [Device Zentralheizungspumpe](https://github.com/hcanIngo/openHCAN/wiki/zentralheizungspumpe)!
 - Unterstuetzung zur Installation der zentralen Funktionen auf einem PI (Bananapi)
 - Statische Codeanalyse ueber das Haupt-Makefile
@@ -61,7 +61,7 @@ hcan2mqtt-client (hcan4mqttha) mit HA-MQTT-Discovery.
 - Installationsverbesserung (z.B. wird hcan-discover nun mit installiert  und  es wurde auf die Verwendung der Umgebungsvariablen HCAND_ADDRESS umgestellt)
 - Anleitung: [Entwicklungsumgebung installieren](entwicklungsumgebung_installieren) (Ubuntu 17.04 - 32 Bit)
 
-# New @ 2016:
+# Neu in 2016:
 - Kindersicherung: mute (de-/aktivieren) fuer die Devices [powerport](powerport) und [rolladen](rolladen). **Achtung:** Die Konfiguration der beiden Devices ist erweitert!
 - Anleitung: [Entwicklungsumgebung installieren](entwicklungsumgebung_installieren) (unter Ubuntu 16.04)
 - hcan4mqttc: HCAN-MQTT-Client (can4linux <-> mqtt)
@@ -69,20 +69,20 @@ hcan2mqtt-client (hcan4mqttha) mit HA-MQTT-Discovery.
 - C1612-Server-Update: tuxgraphics TCP/IP stack Version 5.7 auf 5.10 angehoben (DHCP-Korrektur)
 - Redesign fuer das Device [rolladen](rolladen)
 
-# New @ 2015:
+# Neu in 2015:
 - hcan4linuxd: [Bananapi als Hostinterface](bananapi-hi) (Hostinterfaces-Ersatz)
 - Openhab-Integration: [hcanhab](hcanhab), unter Verwendung des [C1612-Server](C1612-Server) 
 - [SMD-C1612-Controllerboard](controller_1612_smd)
 - [Unterputz-Rolladenboard](rolladenboard)
 - Neues Device analogComparator
 
-# New @ 2014:
+# Neu in 2014:
 - DCF77-Modul für das C1612-Board [DCF77](DCF77)
 - F_CPU-Patch zur Verwendung unterschiedlicher Quarze am C1612-Board [F_CPU](F_CPU)
 - [C1612-Controllerboard IO-Erweiterung](C1612-IO-Erweiterung)  (ports-Device)
 - Web-App und C1612-Server [hcanweb](hcanweb)
 
-# New @ 2013:
+# Neu in 2013:
 - libhcandata: Implementiert Frame-Logging in HCAN Dump Files
 - [hcanswd](hcanswd): HCAN Storage Writer Daemon; zustaendig, um Frames zu loggen
 - [hcandq](hcandq): HCAN Data Query; ein Abfragetool, mit dem man die geloggten Frames gefiltert abrufen kann; ein Anwenungsbeispiel sind Temperatur-Graphiken
@@ -107,7 +107,7 @@ hcan2mqtt-client (hcan4mqttha) mit HA-MQTT-Discovery.
     * HCAND_ADDRESS Environment Variable gibt die IP-Adresse des Rechners an, auf dem hcand und hcanaddressd laufen
     * telican Control-Modus: es koennen nun die Stati von Lampen, Reedkontakten, Rollaeden und Heizungen abgefragt und Lampen, Rollaeden und Heizungen gesteuert werden
 
-# New @ 2010-2012:
+# Neu in 2010-2012:
  * Funktionserweitungen für: 
    * [powerport](powerport)
    * [zeitschaltuhr](zeitschaltuhr)
