@@ -2,6 +2,9 @@
 
 Das openHCAN - HCAN Wiki enthaelt die Haupt-Dokumentation (neben dem Quelltext).
 
+# New @ 2022:
+hcan2mqtt-client (hcan4mqttha) mit HA-MQTT-Discovery.
+
 # New @ 2021:
 ### Verbesserungen, Erweiterungen, Bugfixes
 - [telican](telican)
