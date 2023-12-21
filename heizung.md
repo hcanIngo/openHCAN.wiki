@@ -58,6 +58,7 @@ Beispiele fuer elektrothermischer Stellantriebe:
 | feature        |     | Feature Byte, welches spezielle Konifgurationen ermoeglicht          | default: 0              |
 |                | 0   | bei 1: Heizung meldet bei Waermebedarf doppelten Bedarf (2 HK!)      |                         |
 |                | 1   | bei 1: Ventilpflege laeuft auch wenn die Heizung nicht auf AUS steht |                         |
+|                | 2   | bei 2: PID-Regler statt 2-Punkt-Regler verwenden                     |                         |
 | hysterese      |     | Auto/Thermostat-Modus: Sollwert-Ein-/Ausschalt-Hysterese in 1/16°C   | 1..7, default: 3        |
 | reedX          |     | Reedkontakte von Fenstern im beheizten Raum                          | 1..255; Ersatzwert: 255 |
 
