@@ -45,7 +45,7 @@ Den Banana Pi BPI-M1+ erkennt man grossen "A20" Schriftzug auf dem Chip in der M
  | Pin 8 - Rs: 10 k zu Pin 2 | -                 |
 
 CAN-Transceiver Breakout-Board, z. B.: 
-"SN65HVD230 CAN bus transceiver communication module For Arduino". Oder selbst löten :-)  
+"SN65HVD230 CAN bus transceiver communication module For Arduino" (z.B. CAN waveshare). Oder selbst löten :-)  
 Prinzipiell scheint der SN65HVD230 am Banana Pi wesentlich zuverlässiger zu funktionieren als z.B. der MCP2551.
 
 Auf dem Bananapi werden noch die benötigten hcan-Dienste [installiert](installationDesHcan4linuxd). Fertig. Der Dienst [hcansocketd](hcanhid) ist der hcanhid-Ersatz.
