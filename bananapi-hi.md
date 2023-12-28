@@ -48,16 +48,12 @@ CAN-Transceiver Breakout-Board, z. B.:
 "SN65HVD230 CAN bus transceiver communication module For Arduino". Oder selbst löten :-)  
 Prinzipiell scheint der SN65HVD230 am Banana Pi wesentlich zuverlässiger zu funktionieren als z.B. der MCP2551.
 
-# Betriebssystem: Armbian 5.34 (Debian 9 - Stretch)
-
 Auf dem Bananapi werden noch die benötigten hcan-Dienste [installiert](installationDesHcan4linuxd). Fertig. Der Dienst [hcansocketd](hcanhid) ist der hcanhid-Ersatz.
 
-# Betriebssystem: Armbian 21.08 (Debian 11 - Bullseye)
+## Betriebssystem: Armbian 21.08 (Debian 11 - Bullseye)
 [hier](Entwicklungsumgebung_installieren_Armbian_21)
 
-# Betriebssystem: Bananian
 
-Eine Anleitung wie man den Kernel unter Bananian CAN "beibringt" gibts [hier](AnleitungCan4LinuxKernelErstellen)
 
 # Anhang
 
