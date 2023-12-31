@@ -125,6 +125,7 @@ Der ATmega644 bietet im Vergleich zum ATmega32 die doppelte Kapazität an RAM un
 # Schaltpläne
 ![controller-1612-v04-seite1](https://user-images.githubusercontent.com/4243148/45916949-b8beeb80-be6e-11e8-8f56-f231da18923e.png)
 ![controller-1612-v04-seite2](https://user-images.githubusercontent.com/4243148/45916950-b8beeb80-be6e-11e8-819c-f94118ae6fc1.png)
+**Achtung im Schaltplan ist ein Fehler, C6 und C7 sollten vertauscht sein. Siehe auch Datenblatt vom LM2574.**
 
 ![hcan-controller-1612-v04-layout](https://user-images.githubusercontent.com/4243148/45916953-b9f01880-be6e-11e8-8fbd-51cbad3bf56c.png)
 
