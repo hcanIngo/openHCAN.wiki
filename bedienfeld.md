@@ -125,6 +125,7 @@ Uebrigens: Bei den Konfigurationen der Bedienfelder hilft [mkuserpanelconf](mkus
 
 ![userpanel-v01-seite1](https://user-images.githubusercontent.com/4243148/45916957-bb214580-be6e-11e8-96e2-344a217ad417.png)
 ![userpanel-v01-seite2](https://user-images.githubusercontent.com/4243148/45916958-bb214580-be6e-11e8-9f9d-1d1349cf8720.png)
+**Achtung im Schaltplan ist ein Fehler, C6 und C7 sollten vertauscht sein. Siehe auch Datenblatt vom LM2574.**
 ![userpanel-v01-seite3](https://user-images.githubusercontent.com/4243148/45916959-bbb9dc00-be6e-11e8-9517-b481078c4112.png)
 
 [eagle-bedienpanel-v01.zip](https://github.com/hcanIngo/openHCAN/files/2407751/eagle-bedienpanel-v01.zip)
