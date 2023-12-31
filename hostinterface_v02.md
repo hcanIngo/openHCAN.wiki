@@ -49,5 +49,6 @@ man das udev-System passend [einrichten](hcanhid-udev).
 ![hcan-hi-v02-seite-1](https://cloud.githubusercontent.com/assets/4243148/12049710/2bb04a30-aeeb-11e5-9db8-88848b8a9080.png)
 
 ![hcan-hi-v02-seite-2](https://cloud.githubusercontent.com/assets/4243148/12049712/2bb1cc48-aeeb-11e5-86f0-3ab019fa640a.png)
+**Achtung im Schaltplan ist ein Fehler, C13 und C14 sollten vertauscht sein. Siehe auch Datenblatt vom LM2574.**
 
 [eagle-hi-v02.zip](https://github.com/hcanIngo/openHCAN/files/2407758/eagle-hi-v02.zip)
